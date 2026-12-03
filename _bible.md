@@ -367,3 +367,41 @@ Tento dodatek přebíjí starší údaje výše tam, kde se liší:
 - **Retrospektivní zkratka „tři noci na gauči"** (kap. 16, kóda) = domácí
   gauč; 4 dny u Pavla se v retrospektivách nepočítají — záměr, nechat.
 - **Číslo 386** (silvestrovský výkaz) je v textu záměrně nedefinované.
+
+---
+
+## 9. DODATEK — kánon po kompletním přepisu (prepis/01–25, prosinec 2026)
+
+Platí pro `prepis/` a `_finalni.md`; přebíjí vše výše.
+
+- **Číslování:** 1–24 + Posledně. 12 = Salon, 7 = Záznamy.
+- **Loft:** čtvrté patro bývalé tiskárny v Holešovicích, bez výtahu. Pod ním
+  byt č. 3 (Adam, od léta roku 1 někdo cizí). Od léta roku 2 ho Nela půjčuje
+  přes spolek „Irena"; správkyně Bára (23). Na zvonku páska IRENA.
+- **Klíče:** Saša je má od dubna roku 1; od Trhliny zvoní; v září roku 2 je
+  nechá na pultu.
+- **Tomášova fotka kabelu:** od června roku 1 přibitá čtyřmi hřebíčky mezi
+  oknem a rohem. Sklenice od okurek: popelník, později pastelky.
+- **Časová osa roku 1:** duben Pokřtiny, teambuilding; květen Tomáš, Adam,
+  Vítek, trojka; červen ticho, Terka, konec června Druhá strana; červenec
+  Přiznání, Gauč, Nela+Vítek spolu; srpen Salon; září Lenka, Karla; říjen
+  Simona, sestěhování Nely a Vítka (Tusarova), konec října focení; listopad
+  Střecha, Vítek do Berlína, Trhlina; prosinec Průsak, Matka, Noc doma.
+  **Rok 2:** leden ztracený projekt, „dneska ne"; únor workshop; březen
+  nabídka loftu, Tomášova výstava; červen Sicílie; červenec výpověď, spolek;
+  září kóda, desáté výročí.
+- **Martin:** v červenci roku 1 zarezervoval byt na Palmovce (5 000 Kč) a
+  pátý den to zrušil; Saša se to dozví až na workshopu. Poslouchá Root.
+  Futsal a squash s Pavlem.
+- **Osmička:** vznikla v červenci „z ničeho", aby nemusel přestat (kap. 24).
+- **Práce:** David žádal posun bonusů 400 tis. do ledna, Saša odmítla;
+  v lednu projekt dostal Libor Žák. Hana to nebyla. Saša v červenci roku 2
+  podala výpověď, od října jinde.
+- **Tomáš:** od září roku 1 půl úvazku v Brně; výstava „Prázdná místa"
+  v březnu roku 2 (Dukelských hrdinů); Sašina záda 2/5 prodána do Vídně.
+- **Lenka:** 12 let v Praze, teď Brno; čekala u rozloučení Nelu.
+- **Lucie:** 37, zvukařka, Berlín, má dceru; „na pusu ne".
+- **Karla:** hůl, čeká na výměnu kyčle; vyká, říká „ste".
+- **Vypuštěno:** Radek z Vídně, číslo 386, sen o zástrčce, Petřina nabídka
+  z jiné firmy, žena z metra.
+- **Otevřené:** děti (kap. 24), matka a „ubrousek", David.
