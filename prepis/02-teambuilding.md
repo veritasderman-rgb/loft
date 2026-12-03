@@ -2,7 +2,7 @@
 
 Hotel byl v Říčanech, nebo v Kolodějích, nikdy jsem si to nezapamatovala. Parkoviště, příjezdová cesta mezi břízami, čtyřicet minut do Prahy ve čtvrtek večer a hodina v pátek ráno.
 
-Firemní teambuilding. Dvě noci, tři hodiny přednášek o firemní kultuře a potom den aktivit, z nichž každá někoho potichu hodnotila: bowling (kdo je soutěživý), grilování (kdo se umí bavit), kvíz (kdo ví věci a potřebuje, aby se to vědělo). Jezdila jsem každý rok a každý rok jsem si na parkovišti řekla, že příště zůstanu doma. Šéf tomu říkal *reprezentovat finance*, jako by čísla potřebovala obličej. Dělala jsem jim ho, protože jsem nikdy nepřišla na dost dobrý důvod, proč ne.
+Firemní teambuilding. Dva dny a noc mezi nimi: tři hodiny přednášek o firemní kultuře a k tomu aktivity, z nichž každá někoho potichu hodnotila: bowling (kdo je soutěživý), grilování (kdo se umí bavit), kvíz (kdo ví věci a potřebuje, aby se to vědělo). Jezdila jsem každý rok a každý rok jsem si na parkovišti řekla, že příště zůstanu doma. Šéf tomu říkal *reprezentovat finance*, jako by čísla potřebovala obličej. Dělala jsem jim ho, protože jsem nikdy nepřišla na dost dobrý důvod, proč ne.
 
 David Horák si mě našel ve frontě u recepce.
 
@@ -12,11 +12,11 @@ Modrá košile z dobré bavlny, vous zastřižený tak, aby vypadal, že se o n�
 
 Dělali jsme spolu tři roky. On v obchodě, dobrý v číslech, která se hodí obchodníkům, a slabý v těch, která zajímají mě. Potkávali jsme se, kolik bylo nutné: kvartální review, občas dotaz, jednou za čtvrt roku prezentace u Kováře, kde jsme seděli vedle sebe a nemluvili.
 
-„Sašo." Naklonil se, aby nemusel zvyšovat hlas. „Máš dvěstěčtrnáctku?"
+„Sašo.“ Naklonil se, aby nemusel zvyšovat hlas. „Máš dvěstěčtrnáctku?“
 
-„Dvěstětřináctku."
+„Dvěstětřináctku.“
 
-„Škoda." Usmál se způsobem, který mohl být vtip i nabídka. David ten úsměv rozdával jako vzorek zdarma. Nic vás nestojí si ho vzít, a pak už jste tak trochu v jednání.
+„Škoda.“ Usmál se způsobem, který mohl být vtip i nabídka. David ten úsměv rozdával jako vzorek zdarma. Nic vás nestojí si ho vzít, a pak už jste tak trochu v jednání.
 
 Vzala jsem si kartu a šla nahoru.
 
@@ -26,29 +26,29 @@ Přednášel konzultant z Bratislavy. Měl hezkou slovenštinu, ošklivý flipch
 
 O přestávce se David vyskytl u kávovaru ve stejnou chvíli jako já. Nepozval mě, neptal se. Prostě tam byl a čekal, jestli ho pošlu pryč. Většina lidí neposílá.
 
-„Co na to říkáš?"
+„Co na to říkáš?“
 
-„Standard."
+„Standard.“
 
-„Taky bych řek." Zamíchal si kafe dřevěnou špachtlí. „Ale Honza to objednat musel, HR potřebuje vykázat, že se investuje do kultury." Podíval se na mě přes kelímek. „Slyšel jsem, žes koupila byt v Holešovicích."
+„Taky bych řek.“ Zamíchal si kafe dřevěnou špachtlí. „Ale Honza to objednat musel, HR potřebuje vykázat, že se investuje do kultury.“ Podíval se na mě přes kelímek. „Slyšel jsem, žes koupila byt v Holešovicích.“
 
-Zvedla jsem oči. „Od koho?"
+Zvedla jsem oči. „Od koho?“
 
-„Od Hany z personálního. Prej loft." Pokrčil rameny. „Lidi mluvěj."
+„Od Hany z personálního. Prej loft.“ Pokrčil rameny. „Lidi mluvěj.“
 
 Řekla jsem to doma u večeře jedinému člověku. Zřejmě jsem to řekla i Petře u oběda, když se ptala, proč jsem v pátek nebyla na telefonu, a Petra sedí s Hanou. Lež pro Martina si za tři týdny našla cestu přes personální do obchodu a teď stála u kávovaru a prohlížela si mě.
 
-„Loft," opravila jsem ho. „Ne byt."
+„Loft,“ opravila jsem ho. „Ne byt.“
 
-„V tom je rozdíl?"
+„V tom je rozdíl?“
 
-„V bytě se bydlí."
+„V bytě se bydlí.“
 
-„A v loftu?"
+„A v loftu?“
 
 Neodpověděla jsem dost rychle a on si toho všiml. Viděla jsem, jak přeladil.
 
-„Večer se griluje," řekl mým zádům. „Sedni si ke mně."
+„Večer se griluje,“ řekl mým zádům. „Sedni si ke mně.“
 
 ---
 
@@ -56,11 +56,11 @@ Sedla jsem si k němu. Věděla jsem, co dělám, a nezakázala jsem si to.
 
 Stan, reproduktory, hudba, která nevadila nikomu. David vytáhl z kožené tašky placatku.
 
-„Talisker. Je do kouře, nevím, jestli to máš ráda."
+„Talisker. Je do kouře, nevím, jestli to máš ráda.“
 
 Pila jsem ho jednou, před čtyřmi lety v Edinburghu, sama u hotelového baru, protože se mi po večeři s kolegy nechtělo na pokoj. Chutnal jako spálená rašelina a já si tehdy říkala, že aspoň něco na té cestě je doopravdy.
 
-„Mám," řekla jsem.
+„Mám,“ řekla jsem.
 
 Pili jsme z plastových kelímků a kolem nás běželo grilování se vším, co k němu patří: řeči o práci, co se tváří, že nejsou o práci, smích o číslo větší než vtip, pár lidí, kteří pijí rychleji než ostatní. Při třetím kelímku jsem si všimla, že David počítá. Doléval mi bez ptaní. Posunul se o dlaň blíž. Ztišil hlas, takže jsem se musela naklonit. Drobné kroky, každý se dal vzít zpátky, každý se dal zapřít. Postup jsem znala. Takhle se zvedají ceny.
 
@@ -92,19 +92,19 @@ Nechybí. Aspoň to už jsem věděla. Jenže vyškrtnutá možnost není odpov�
 
 David přišel ke kávovaru v devět.
 
-„Tak jak bylo?"
+„Tak jak bylo?“
 
-S Davidem se muselo mluvit jasně. „Příjemný. Jednorázově."
+S Davidem se muselo mluvit jasně. „Příjemný. Jednorázově.“
 
 Mrkl, jednou, jako když systém dostane vstup, se kterým nepočítal. Lidi mu obvykle dávali jiný scénář.
 
-„Jo?"
+„Jo?“
 
-„Jo."
+„Jo.“
 
-Chvíli stál. Pak přikývl s klidem člověka, který umí ztrátu převést do nákladů a jít dál. „Okej. Tak v pondělí v devět na poradě."
+Chvíli stál. Pak přikývl s klidem člověka, který umí ztrátu převést do nákladů a jít dál. „Okej. Tak v pondělí v devět na poradě.“
 
-„V pondělí."
+„V pondělí.“
 
 Měla jsem být ráda, že to nekomplikuje. Cestou na pokoj mi ale došlo, co jsem udělala po účetní stránce: pustila jsem si do práce člověka, který o mně ví něco, co neví můj muž. David si hodnotu položek pamatuje. Nic s tím neudělal a třeba nikdy neudělá. Jen budu od teď na kvartálních prezentacích sedět vedle někoho, komu jsem dala do ruky kartu.
 
@@ -116,7 +116,7 @@ Ve středu jsem jela do loftu. Sedla jsem si na parapet a zapálila si, zbývaly
 
 Holešovická tma není černá. Přístav a koleje svítí zdola a obloha nad nimi je do oranžova, ale v rozích se drží stíny. Kabel v tom svém nebyl skoro vidět. Věděla jsem, kde je.
 
-Myslela jsem na sdílené hodnoty, to mi z Bratislavana zůstalo. Jestli s Martinem nějaké sdílíme, nebo jen sdílíme provoz. Moje hodnoty byly firemní: přesnost, efektivita, výsledek. To soukromé jsem v pětadvaceti vyřídila jedním správným rozhodnutím a od té doby ho jen spravuju. Správně vybraný muž, správná škola, správná práce. Čistý audit.
+Myslela jsem na sdílené hodnoty, to mi z Bratislavana zůstalo. Jestli s Martinem nějaké sdílíme, nebo jen sdílíme provoz. Moje hodnoty byly firemní: přesnost, efektivita, výsledek. To soukromé jsem v šestadvaceti vyřídila jedním správným rozhodnutím a od té doby ho jen spravuju. Správně vybraný muž, správná škola, správná práce. Čistý audit.
 
 Otevřela jsem zápisník. Pod *Co mi chybí?* jsem připsala:
 
@@ -130,7 +130,7 @@ Koupila jsem burgundské, dražší, než kupuju domů, sedla si v loftu na deku
 
 Po hodině jsem notebook zaklapla. Ze studu ne. Točila se mi hlava z toho, jak dlouhý je seznam věcí, které jsem si nikdy nedovolila ani pojmenovat.
 
-Dopila jsem sklenku a dívala se do rohu. Ten večer jsem nic nerozhodla. Jen jsem poprvé nehledala odpověď a nechala otázku, ať si tam visí.
+Dopila jsem hrnek a dívala se do rohu. Ten večer jsem nic nerozhodla. Jen jsem poprvé nehledala odpověď a nechala otázku, ať si tam visí.
 
 ---
 
@@ -138,18 +138,18 @@ Adama jsem potkala na schodech v pátek ráno.
 
 Nesl krabici přelepenou páskou, na boku fixou KITCHEN. Další stály na odpočívadle, BOOKS a OTHER. Přitiskl se ke zdi, aby mě pustil.
 
-„Pardon. Ještě dvě a jsem pryč."
+„Pardon. Ještě dvě a jsem pryč.“
 
-„To nevadí. Stěhujete se sem?"
+„To nevadí. Stěhujete se sem?“
 
-„Jo, do trojky." Kývl hlavou k podlaze pod námi. „Vy jste ta z loftu nahoře?"
+„Jo, do trojky.“ Kývl hlavou k podlaze pod námi. „Vy jste ta z loftu nahoře?“
 
 To *vy* mě zarazilo. Mohlo mu být pětadvacet, na předloktí tetování, na nohou ty placaté boty bez podrážky. Kluk, co tyká každému.
 
-„Saša."
+„Saša.“
 
-„Adam." Chtěl mi podat ruku, všiml si jí a otřel si ji o kraťasy. Přes dlaň měl červené pruhy od pásky. „Sorry. Lepí to."
+„Adam.“ Chtěl mi podat ruku, všiml si jí a otřel si ji o kraťasy. Přes dlaň měl červené pruhy od pásky. „Sorry. Lepí to.“
 
-„To nic."
+„To nic.“
 
 Protáhla jsem se kolem něj a šla nahoru. Odemkla jsem, postavila se doprostřed místnosti a ještě chvíli mi to znělo v uších. *Ta z loftu nahoře.* Řekl to, jako by loft bylo něco, čím člověk je.
