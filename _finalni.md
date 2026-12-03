@@ -2548,7 +2548,7 @@ Formálně se to obhájit dalo. To na tom bylo to chytré. Nebyl to podvod, jen 
 
 Čtyři sta tisíc. V dubnu jsem ležela pod Martinem a hledala čtyřicet. Tehdy to byla chyba ve vzorci. Teď mi někdo nabízel, abych ji udělala schválně, a oba jsme věděli, čím se platí.
 
-Seděla jsem nad tím dvacet minut. Zkoušela jsem si představit, že to pustím. Nikdo by to nepoznal. Jenže já bych věděla, že jsem to pustila proto, že někdo ví, co jsem dělala loni v dubnu v jednom hotelu a kam jezdím po pátcích. A potom už by to tak šlo pokaždé.
+Seděla jsem nad tím dvacet minut. Zkoušela jsem si představit, že to pustím. Nikdo by to nepoznal. Jenže já bych věděla, že jsem to pustila proto, že někdo ví, co jsem dělala v dubnu v jednom hotelu a kam jezdím po pátcích. A potom už by to tak šlo pokaždé.
 
 *Davide, bonusy patří do Q4, věcně vznikly v prosinci. Nechávám je tam. S.*
 
@@ -2572,7 +2572,7 @@ Odcupitala. Stála jsem s kelímkem pod ventilací, která suše hučela, a to *
 
 Doma Martin krájel kuřecí prsa. Brokolice, česnek. Od července to jídlo nevařil a teď ho udělal bez komentáře, a já to pochopila tak, že se smí zase jíst.
 
-Sedla jsem si na linku a řekla mu všechno. Hanu, Davida, mail. I tu noc v hotelu loni v dubnu, kterou jsem v létě ze seznamu vynechala. Nůž se na prkénku zastavil. Potom se zase rozjel.
+Sedla jsem si na linku a řekla mu všechno. Hanu, Davida, mail. I tu noc v hotelu v dubnu, kterou jsem v létě ze seznamu vynechala. Nůž se na prkénku zastavil. Potom se zase rozjel.
 
 Dokrájel. Neotočil se hned.
 
