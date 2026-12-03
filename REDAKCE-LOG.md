@@ -1255,3 +1255,120 @@ větné vrstvy (klišé/smysly/rytmus) nad novým textem, až autor řekne.
 Vše po commitech na větvi `claude/story-editing-authenticity-2t0ttv`
 (PR #18–21 + tento). `git log --oneline` = mapa zásahů po vrstvách;
 `git revert <hash>` vrací jednotlivé vrstvy. Originály v kořeni netknuté.
+
+---
+
+## KOMPLETNÍ PŘEPIS (prepis/01–25) — 2026-12-03
+
+**Zadání autora:** projít celou povídku a všechny psací skilly, analyzovat slabá
+a silná místa a přepsat celek od začátku do konce pro co nejlepší čtenářský
+zážitek. Je to jiný režim než vrstvená redakce: jeden průchod, jedna ruka,
+nový text. Proto neplatí pravidlo „jedna vrstva na průchod"; nedestruktivnost
+platí dál.
+
+**Kde co je:** nový text v `prepis/01–25`, z něj sestaven `_finalni.md`.
+`revize/01–25` (předchozí kanonická verze) i kořenové originály zůstaly
+netknuté. Předchozí `_finalni.md` je v gitu (commit 79ff676).
+`dist/LOFT.epub|mobi` jsou stále ze STARÉ verze: v tomto prostředí není
+calibre, e-knihu je třeba přegenerovat přes `tools/build_ebook.sh`.
+
+**Rozsah:** 37 462 → 32 699 slov. Zkrácení jde skoro celé na vrub škrtů
+dovysvětlení a zdvojených point, ne scén.
+
+### Analýza před přepisem
+
+**Silné (zachováno, často skoro doslova):** Sašin hlas a účetní slovník;
+konkrétnost první třetiny (Malm za 3 999, camelky, čtyřicet tisíc); Hledáček;
+Přiznání (kuře, „I built the fucking bed", čajový monolog, „Hezká fotka");
+Gauč (tři možnosti, „inventura"); záchrana ženy v Salonu a „tebe jsem nečet
+devět let"; Trhlina („čteš mi docházku", „zazvoň"); Matka (ubrousek, táta
+a ptáci, svetr místo saka); „To je cena. Beru ji."; němý kabel na konci.
+
+**Slabé (hlavní diagnóza):** text po každém silném obrazu sám sebe vyložil.
+Skoro každá kapitola končila epigramem nebo účetním překladem toho, co čtenář
+právě viděl. K tomu:
+1. střed (Lenka–Pouta–Pohled–Střecha) byl řada samostatných lekcí bez kauzality;
+2. pracovní hrozba (Hana/David) byla setup bez následku;
+3. Tomáš po Pohledu zmizel do souhrnu;
+4. Sašina náprava vůči Nele nic nestála a Nela neměla vlastní čin;
+5. vedlejší postavy mluvily jedním moudrým hlasem (krátce, klidně, s pointou);
+6. vypravěčský rejstřík kolísal: kap. 1–16 spisovně s hovorovými prvky,
+   kap. 17, 21, 23, 24 celé v obecné češtině;
+7. motivy v přetlaku: „přesně/přesný" 57×, osmička 6×, tramvaj do výhybky 4×,
+   figura „Ne X. Y." v každé kapitole;
+8. věcné chyby: Terka „v říjnu" (byla v červnu), Střecha „konec listopadu"
+   a Trhlina „pár dní po ní v listopadu", na Sicílii „poslední večer" a po něm
+   „druhej den do Agrigenta", kóda začínala flashbackem o rok zpátky.
+
+### Dramaturgické zásahy (nové dějové skutečnosti)
+
+| kap. | zásah | proč |
+|---|---|---|
+| 5 | Tomáš před Nelou řekne „Saša má loft"; Nela: „Má. To má." | seed Trhliny, lež má svědka |
+| 7 | konec: Saša přitluče Tomášovu fotku do zdi (čtyři hřebíčky, nakřivo) | čin místo výkladu „mimo nomenklaturu"; fotka pak hraje v 8, 10, 25 |
+| 8 | „ozvi se, kdyby něco" je scéna (mezi mailem Kovářovi a tabulkou); Nela to ráno jednou větou vrátí | selhání je vidět, ne jen přiznané |
+| 9 | Nela nechá Vítkovi ruku na hrudi o chvíli déle; Saša si toho všimne a nic nevyvodí | seed Nela+Vítek |
+| 11 | Martin byl na prohlídce bytu na Palmovce; na „zůstals" odpoví „zatím" | zůstat není zadarmo |
+| 12 | žena v šedých šatech u schodů (= Hana) | seed Průsaku |
+| 13 | Lenka čekala Nelu. Saša je vykázána na schody (rozloučení bez diváka, bez sexu). Od Vítka se dozví, že je s Nelou od července. Neleně nenapíše. | kauzalita do Trhliny; Saša poprvé není střed; selhání činem |
+| 14 | po scéně se Simonou Martin: „mě takhle nečteš… pořád se jen dívám" | tlak na manželství, motor pro 15 a 16 |
+| 15 | Martin jde na focení „naučit se dívat"; Tomáš ohlásí výstavu; „je hezkej, to jsi mi neřekla" | navazuje na 14; setup 23 |
+| 16 | Lucie má vlastní život (špunty na krku, telefon dceři, „na pusu ne", ráno zvučí); Radek vypuštěn; Saša v autě: „Tak co, chutnal Berlín?"; v loftu stojí čtyři kartony | Lucie není funkce; žárlivost má ošklivý tvar; seed Trhliny |
+| 17 | přidán Vítek jako druhý Nelin účet („dva měsíce čekám, jestli se zeptáš"); Irenin guláš a čtrnáct hodin spánku; Saša slíbí zavolat v neděli | Trhlina jinak ponechána |
+| 18 | David mailem žádá posun bonusů (400 tisíc) do ledna; Saša odmítne | hrozba dostává tvar a volbu |
+| 21 | Saša přijde o vedení projektu („v pátek odpoledne hůř k zastižení"); Hana: „Já to nebyla."; Saša zazvoní a Nela řekne „dneska ne"; večer Saša vydrží o sobě mlčet | následek v práci; respekt k Nele poprvé stojí |
+| 22 | Martin před cizími lidmi: rezervace bytu, pět tisíc, měření lednice | osobní tření místo obecné Q&A; kapitola o třetinu kratší |
+| 23 | místo ženy z metra Tomášova výstava: Sašina záda s červenou tečkou, koupil sběratel z Vídně | konkrétní dozvuk Tomáše |
+| 24 | účet roku delší a tvrdší; otevřená otázka dětí; Saša poprvé kreslí osmičku Martinovi a zeptá se, kde ji vzal; Martin s odmítnutím loftu nesouhlasí až do konce | finále dýchá, konflikt se nerozpouští |
+| 25 | kóda v září roku 2: Adam chce pomoct s kaucí (40 tisíc); Saša dala v červenci výpověď; Nela loft neprodala, půjčuje ho přes spolek „Irena"; v loftu žije cizí holka; Saša nechá klíče na pultu | Nelin vlastní čin; cena v práci; konec činem |
+
+### Škrty
+
+- Lenčin a Vítkův sex před Sašou (kap. 13): nahrazen vykázáním na schody.
+  Není to změkčení: scéna byla tichá a smutná a dramaticky méně účinná než
+  zavřené dveře. Sašina nepatřičná tělesná reakce zůstala („Tělo je svině").
+- Radek z Vídně a jeho „kabel bez zástrčky" (kap. 16): náhodná ozvěna symbolu.
+- Sen o zástrčce, Vítkovy zprávy z Berlína, Karlin lednový telefonát (kap. 21).
+- Karlino „mně to trvalo padesát let, vám napoprvé" (kap. 14): nahrazeno
+  praktickou radou napsat Simoně druhý den.
+- Číslo 386 a rozvahové nadpisy ze silvestrovského výkazu (kap. 20).
+- Průchod ročními dobami v kódě; vnitřní odpověď „Vím." po „Ahoj".
+- Refrény „Ne X. Y.", „přesně" (57 → 24), ležatá osmička (6 → 4 výskyty,
+  poslední s vysvětlením původu), tramvaj do výhybky (4 → 0; zůstává
+  skřípění dvanáctky v oblouku).
+
+### Hlasy
+
+- **Vypravěčka:** sjednoceno na spisovnou češtinu s hovorovými prvky; obecná
+  čeština jen v přímé řeči.
+- **Tomáš:** mluví přes fotografii, nedokončuje, „visí blbě a drží to".
+- **Vítek:** kuchyň a jídlo, pomalu, bez teorie („jako když někomu vaříš naposled").
+- **Nela:** rychlá, sprostá, přesná; „květináč", „Airbnb", „i když jsi někdy kráva".
+- **Karla:** vyká, „ste", suchá, s holí a kyčlí; rady jsou praktické.
+- **Lenka:** Brno („šalina", „hexnšus"), věcná.
+- **Lucie:** česky s berlínskými vsuvkami, hlasitá, neformální.
+- **Adam:** mladší a neohrabanější, říká důležité věci omylem.
+- **Martin:** krátké věty, IT přirovnání, suchý humor, anglicky jen v afektu.
+
+### Číslování
+
+Kapitoly „třetí a půl", „sedmá a tři čtvrtě" atd. přečíslovány na 1–24
++ „Posledně". Kap. 12 přejmenována z „Rozpuštění" na „Salon", „Záznamy I"
+na „Záznamy".
+
+### K ROZHODNUTÍ AUTORA
+
+Přepis přidal fakta, která v předchozí verzi nebyla. Každé jde vrátit
+samostatně; uvádím ta, u kterých si nejsem jistý autorským záměrem:
+
+1. **Sašina výpověď** (kap. 25). Předchozí verze nechávala pracovní hrozbu
+   otevřenou bez následku. Menší varianta: nechat jen ztracený projekt (kap. 21)
+   a v kódě výpověď vypustit.
+2. **Otázka dětí** (kap. 19 a 24). Vyrůstá z matčiny věty o babičce, kterou
+   původní text měl; na Sicílii zůstává otevřená.
+3. **Vrácené klíče** (kap. 25). Log dřív označil „klíče do kapsy" za silné
+   místo. Nový konec je důslednější vůči „Neberu ho", ale je to změna gesta.
+4. **Lenka bez sexu** (kap. 13), viz výše.
+5. **Spolek „Irena"** místo loftu ponechaného „zatím, jak je".
+6. **Loft je ve čtvrtém patře bývalé tiskárny bez výtahu** a za 8 milionů:
+   konkretizace, kterou původní text neměl.

@@ -1,6 +1,6 @@
 ## 13. Lenka
 
-Vítek zavolal v úterý dopoledne, v září, kdy už se v kanceláři svítilo od čtyř. Na stole mi stydla káva.
+Vítek zavolal v úterý dopoledne, v půlce září. Na stole mi stydla káva.
 
 „Čau. Mám prosbu." Takhle jsem ho neslyšela. Zněl jako někdo, kdo něco týden nosil v kapse a teď to vyndává.
 

@@ -114,7 +114,7 @@ Seděla jsem v práci nad měsíční uzávěrkou, v jednom okně rozepsaný mai
 
 Odeslala jsem to a vrátila se ke Kovářovi.
 
-Neozvala se. Já taky ne. Měla jsem ten týden strap-on v hlavě a Tomáše na zdi a říkala jsem si, že kdyby něco, ozve se.
+Neozvala se. Já taky ne. Měla jsem ten týden uzávěrku na stole a Tomáše na zdi a říkala jsem si, že kdyby něco, ozve se.
 
 ---
 

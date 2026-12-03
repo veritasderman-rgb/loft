@@ -5,3629 +5,3743 @@
 ---
 
 
-## Kapitola první: Pokřtiny
+## 1. Pokřtiny
 
 Postel jsme smontovali v neděli odpoledne.
 
-Přesněji: smontoval ji Martin. Já jsem seděla na parapetu, kouřila a dělala, že ho při tom potřebuju.
+Tedy: smontoval ji Martin. Já seděla na parapetu, kouřila a dělala, že ho při tom potřebuju.
 
-Koupil Malm z IKEA — bílý, rozkládací, se šuplíkama pod rámem, model za tři tisíce devět set devadesát devět, protože za čtyři tisíce je HEMNES a HEMNES stál vedle a Martin nevidí důvod platit víc tam, kde levnější funguje stejně. Vybral ho za vteřinu. Martin nesnáší rozhodování v situacích, kde všechny možnosti vypadají stejně dobře — a IKEA je celá postavená z takových situací, proto se v ní pohybuje jako voják v poli, který už ten terén zná.
+Koupil Malm z IKEA, bílý, se šuplíky pod rámem, za tři tisíce devět set devadesát devět. Vedle stál Hemnes za čtyři a půl a Martin nevidí důvod platit víc tam, kde levnější věc dělá totéž. Vybral ho za vteřinu. Nesnáší rozhodování mezi možnostmi, které vypadají stejně dobře, a IKEA je z takových možností postavená celá, takže jí prochází jako člověk, který má mapu a nehodlá se zdržet.
 
-Říkám mu to devět let. *Vybíráš věci, jako bys odškrtával položky.* Říkám to jako kompliment, protože to tak zní, a jako výčitku, protože to tak myslím, a Martin slyší vždycky jen tu první půlku. To je dohoda, kterou jsme spolu nikdy neuzavřeli a přitom dodržujeme.
+Říkám mu to devět let: vybíráš věci, jako bys odškrtával položky. Říkám to jako poklonu, protože tak to zní, a jako výčitku, protože tak to myslím. Martin slyší vždycky tu první půlku. Je to dohoda, kterou jsme nikdy neuzavřeli a oba ji dodržujeme.
 
-Montoval dvě hodiny a dvanáct minut. Vím to přesně, protože jsem ten čas měřila — ne schválně, jen ze zvyku, controlling ze mě udělal člověka, který měří i to, co nikoho nezajímá. Seděla jsem na parapetu okna a kouřila a sledovala, jak postupuje zleva doprava, protože schéma postupuje zleva doprava. Jednou střelil do špatného otvoru, zaklel mezi zuby — potichu, ale slyšela jsem ho, slyším Martina i přes místnost —, vzal telefon, zvětšil si diagram, pochopil, co udělal, a opravil to. Bez paniky, bez dramatu, s metodou.
+Montoval dvě hodiny a dvanáct minut. Vím to, protože jsem to měřila. Ne schválně. Controlling ze mě udělal člověka, který měří i to, co nikoho nezajímá. Postupoval zleva doprava, jak postupuje návod. Jednou zašrouboval do špatného otvoru a zaklel mezi zuby, potichu, ale já Martina slyším přes celou místnost. Vzal telefon, zvětšil si obrázek, pochopil, kde udělal chybu, a opravil ji.
 
-Devět let jsem tu metodu obdivovala. Pak jsem ji přestala vnímat. Teď mi připadá jako klimatizace v autě: funguje, takže si jí nevšímáte, a všimnete si jí, až když přestane.
+Tu metodu jsem roky obdivovala. Pak jsem ji přestala vnímat, jako klimatizaci v autě: všimnete si jí, až když přestane.
 
-Cigarety byly nový. Tedy starý a nový zároveň. Kouřila jsem do osmadvaceti — poslední tři roky balíček denně — a pak jsem ze dne na den přestala, protože jsem si spočítala, kolik mě to ročně stojí, a to číslo se mi nelíbilo. Sedm let jsem nekouřila. Sedm čistých let, jeden po druhém odškrtnutých, až do toho dubna na benzínce. A pak jsem v dubnu zastavila na benzínce na Strossmayerově a koupila Camel Light, protože nic jiného neměli, a já jsem ani nechtěla zrovna Camel, chtěla jsem mít v ruce důvod dívat se z okna místo na lidi.
+Cigarety byly nové. Staré a nové. Kouřila jsem do osmadvaceti, poslední tři roky krabičku denně, a pak jsem si jednou spočítala, kolik mě to ročně stojí, a to číslo se mi nelíbilo. Sedm let nic. Až letos v dubnu jsem zastavila na benzínce u Strossmayerova náměstí a koupila camelky, protože nic jiného neměli. Nechtěla jsem zrovna camelky. Chtěla jsem mít v ruce důvod dívat se z okna místo na lidi.
 
-Nechutnaly mi, jak to u Camelů bývá. O to nešlo. Šlo o ten pohyb — vytáhnout, zapálit, vydechnout —, o to, že na pět minut mám co dělat s rukama a očima, aniž bych musela být užitečná. V práci takové přemýšlení neuznávám. Neúčelné, bez výstupu, nezúčtovatelné. V loftu jsem si ho dovolila. V loftu jsem si dovolila spoustu věcí, které jsem si jinde nedovolila.
+Nechutnaly mi. O chuť nešlo. Šlo o ten pohyb, vytáhnout, zapálit, vydechnout, a o pět minut, kdy mám co dělat s rukama a nemusím být užitečná. V práci by mi takové přemýšlení neprošlo: bez výstupu, nezúčtovatelné. V loftu jsem si ho dovolila.
 
 ---
 
 Loft nebyl můj.
 
-To je první věc, kterou musím říct, protože tehdy jsem ji říkala obráceně.
+Musím to říct hned, protože tehdy jsem to říkala obráceně.
 
-Patřil Nele. Zdědila ho po tetě Ireně — Ireně, kterou jsem nikdy nepoznala, scénografka, sedmdesátá léta, žena, co podle Nely „bydlela ve třech bytech a v žádném" a milovala lidi způsobem, který se do oddacího listu nevejde. Irena umřela na podzim a nechala Nele tenhle prostor v Holešovicích, pár pater nad ulicí, a Nela ho nevěděla k čemu. Nechtěla ho prodat. Nechtěla v něm bydlet. Tak ho nechala otevřený a půjčovala mi klíče, kdykoli jsem si řekla.
+Patřil Nele. Zdědila ho po tetě Ireně, scénografce, kterou jsem nikdy nepoznala a která podle Nely „bydlela ve třech bytech a v žádným" a měla ráda lidi způsobem, co se nevejde do oddacího listu. Irena umřela loni na podzim a nechala Nele jednu velkou místnost ve čtvrtém patře bývalé tiskárny v Holešovicích. Nela nevěděla, co s ní. Prodat ji nechtěla, bydlet v ní taky ne. Tak ji nechala být a půjčovala mi klíče, kdykoli jsem si řekla.
 
-A já jsem tam začala chodit.
+Začala jsem tam chodit. Nejdřív jednou za čtrnáct dní, pak každý týden. Pak jsem si tam začala nosit věci: staré křeslo z bazaru na Vinohradech, lampu z výprodeje, deku na podlahu pro případ, že bych si chtěla lehnout. Chtěla jsem si lehnout pořád. Začátkem dubna mi Nela na prahu, s lahví v ruce, podala vlastní svazek. „Máš klíče, choď si, kdy chceš. Stejně tam nikdo není."
 
-Nejdřív jednou za čtrnáct dní. Pak jednou týdně. Pak jsem si tam nosila věci — staré křeslo z Vinohrad, co vypadalo, jako by přežilo několik dekoratérských revolucí a zachovalo si přitom důstojnost; lampu z výprodeje v Normannu; deku na podlahu pro případ, že bych si chtěla lehnout, a já jsem si chtěla lehnout pořád. V dubnu mi Nela na prahu, s lahví v ruce, dala vlastní svazek: *máš klíče, choď tam, kdy chceš, stejně tam nikdo není.* A pak jsem si řekla, že potřebuju postel, a místo abych řekla Nele, řekla jsem Martinovi.
+A potom jsem si usmyslela, že tam potřebuju postel, a místo Nele jsem to řekla Martinovi.
 
 Martinovi jsem řekla, že jsem koupila prostor v Holešovicích.
 
-Řekl: *jako investici?*
+„Jako investici?" zeptal se.
 
-Řekla jsem: *jako investici.*
+„Jako investici."
 
-Nebyla to pravda a nebyla to úplně lež — záleží, jak to počítáte. Investice je něco, od čeho čekáte výnos. Já jsem od toho loftu výnos čekala. Jen ne ten, který by Martin uměl zaúčtovat, a tak jsem mu dala slovo, kterému rozumí, a on ho přijal, protože Martin přijímá slova, kterým rozumí, a neptá se po těch, kterým by nerozuměl.
+Záleží, jak to počítáte. Investice je něco, od čeho čekáte výnos, a já od loftu výnos čekala. Jen ne takový, jaký by Martin uměl zaúčtovat. Dala jsem mu slovo, kterému rozumí, a on ho vzal, protože Martin bere slova, kterým rozumí, a po těch ostatních se neptá.
 
-Takže když přivezl Malm a montoval ho na betonové podlaze v Nelině loftu a věřil, že staví postel do bytu, který jeho žena koupila jako investici — stavěl ji do cizího. Do prostoru, který nepatřil ani jednomu z nás. Věděla jsem to a mlčela jsem, a to mlčení byl první kámen něčeho, co jsem tehdy ještě neuměla pojmenovat.
-
----
-
-V rohu vlevo, skoro u stropu, visel kabel.
-
-Elektrický, s plastovou izolací narůžovělou prachem. Bez zástrčky, bez žárovky, bez jediného důvodu tam být. Vedl odněkud nikam. Někdo ho při některé z přestaveb zapomněl odpojit a nikdo jiný ho nepovažoval za dost důležitý na to, aby ho sundal, a tak tam zůstal viset jako interpunkční znaménko ve větě, kterou už nikdo nedočte.
-
-Všimla jsem si ho hned napoprvé — ten první večer, co jsem si odemkla Nelinými klíči a stála v prázdném prostoru sama. Nela mi předtím do telefonu odříkala, co tu je, jako by mi prodávala byt, který sama nechce: *vysoký stropy, původní okna, ta světelnost je úplně jiná než jinde, elektriku bude potřeba předělat, je tam starej rozvod.* A já jsem chodila po betonu a poslouchala ji jen na půl ucha, protože jsem celou dobu koukala na ten kabel — jedinou věc v té místnosti, která se nesnažila být k něčemu.
-
-Kabel se o nic nesnažil. To mě na něm dostalo. Byl tam prostě proto, že byl, bez funkce, bez ospravedlnění, a nikomu se neomlouval. Firemní audit by ho odepsal jedním řádkem: *majetek bez ekonomické hodnoty, doporučeno k vyřazení.* A přesto visel dál.
+Takže když tu neděli klečel na betonu a utahoval imbusem rám, byl přesvědčený, že staví postel do bytu, který jeho žena koupila z úspor. Stavěl ji do cizího. Věděla jsem to a kouřila jsem na parapetu.
 
 ---
 
-Martin dotáhl poslední šroub, vstal, otřel si ruce o džíny.
+V levém rohu, skoro u stropu, visel kabel.
 
-„Hotovo." Obešel postel, zkontroloval rohy, vyzkoušel přední panel šuplíku, jestli dojede. Dojel. Byl spokojený tím tichým, úplným způsobem, jakým je spokojený řemeslník, který odvedl práci a ví to. „Vypadá dobře, ne?"
+Elektrický, v izolaci, která bývala bílá a prachem zrůžověla. Bez zástrčky, bez objímky. Vedl ze zdi asi metr dolů a tam končil. Někdo ho při některé přestavbě zapomněl odpojit a nikomu dalšímu nestál za štafle.
 
-Podívala jsem se na postel. Bílá, symetrická, naprosto správná. V katalogu mi přišla jako příslib — ten klišovitý příslib, co si člověk namluví, když nakupuje do nového prostoru: *tady to bude jiný. Tady budu jiná.* Teď to byla postel z IKEA, která bude dělat to, co postele dělají.
+Všimla jsem si ho hned první večer, co jsem tu stála sama. Nela mi předtím do telefonu odříkala, co v loftu je, tónem člověka, který prodává byt, o který sám nestojí: vysoký stropy, původní okna, světlo jinde takový nenajdeš, elektrika se bude muset předělat. Chodila jsem po betonu, poslouchala ji na půl ucha a dívala se na tu jedinou věc v místnosti, která se nesnažila k něčemu být.
 
-„Jo," řekla jsem. „Vypadá dobře."
+Kdybych ho dostala do inventury, odepsala bych ho jedním řádkem. Majetek bez ekonomické hodnoty, doporučeno k vyřazení. Visel tam dál.
 
-„Máš hlad? Můžem si něco objednat—"
+---
 
-„Ne." Zarazila jsem se. Chtěla jsem říct: *radši bych zjistila, jestli to místo udělalo, co jsem od něj čekala.* Ale to by se vysvětlovalo špatně a Martinovi obzvlášť. „Vyzkoušíme ji?"
+Martin dotáhl poslední šroub, vstal a otřel si ruce o džíny.
 
-Tomu obratu jsem nikdy nerozuměla — *vyzkoušíme ji* —, jako bychom testovali spotřebič, jako by šlo o nosnost. Ale řekla jsem to, protože jsem to říct chtěla a zároveň jsem doufala, že nová postel v novém prostoru udělá z lidí novou verzi jich samých.
+„Hotovo." Obešel postel, zalomcoval rohem, vyzkoušel šuplík, jestli dojede. Dojel. „Vypadá dobře, ne?"
+
+Podívala jsem se. Bílá, symetrická, správná. V obchodě mi připadala jako slib, ten hloupý, který si člověk dává, když nakupuje do nového místa: tady to bude jiné, tady budu jiná. Teď to byla postel z IKEA.
+
+„Jo. Vypadá dobře."
+
+„Máš hlad? Můžem si něco objednat."
+
+„Ne." Chtěla jsem říct, že bych radši zjistila, jestli to místo udělá, co od něj čekám, ale to se vysvětluje špatně a Martinovi obzvlášť. „Vyzkoušíme ji?"
+
+Tomu obratu jsem nikdy nerozuměla. Vyzkoušet postel, jako by šlo o nosnost. Řekla jsem to stejně, protože jsem doufala, že nová postel v novém prostoru udělá z dvou lidí jejich novější verzi.
 
 Neudělala.
 
-Svlékli jsme se každý na své straně, jako vždycky. Martin skládá oblečení i ve chvíli, kdy ho skládat nemusí — tričko z IT konference, rok 2019, přehnul přes opěradlo křesla rukávy dovnitř. Lehla jsem si a on si lehl na mě a věděl přesně, co dělá, protože se to za devět let naučil a od té doby to neměnil. Vzal mě v pořadí, které kdysi fungovalo a které od té doby považuje za fungující, protože když něco jednou prošlo, Martin to neauditoval znovu. Ruka sem, ústa sem, koleno tam. Byl pozorný — to jsem mu nikdy nemohla brát. Pozorný tělem.
+Svlékli jsme se každý na své straně. Martin skládá oblečení i tehdy, když ho skládat nemusí; tričko z IT konference 2019 přehodil přes opěradlo křesla rukávy dovnitř. Lehla jsem si, on si lehl na mě a věděl, co dělá, protože se to před devíti lety naučil a od té doby nebyl důvod na tom něco měnit. Ruka sem, ústa sem, koleno tam. Byl pozorný, to mu nemůžu vzít. Pozorný tak, jak je pozorný k návodu.
 
-Ležela jsem pod ním a cítila ho v sobě a myslela na čísla.
+Ležela jsem pod ním, cítila ho v sobě a myslela na čísla.
 
-Byl konec čtvrtletí a jedna položka ve výkazu neseděla. Čtyřicet tisíc. Malá částka, v rozpočtu šumění, ale neseděla, a já jsem nevěděla proč, a ta nevědomost mě hryzala víc než kterákoli jiná věc toho dne. Cítila jsem Martinovi na krku zaschlou montážní vůni — kov, lepenka, pot — a říkala si, že se bude muset osprchovat, a zároveň jsem v hlavě procházela řádky výkazu od šestého dolů a hledala, kde se ztratily ty čtyři desítky. *Kdybych si vzala notebook a šla na to od salda zpátky—*
+Končil kvartál a v mém výkazu neseděla jedna položka. Čtyřicet tisíc. V rozpočtu té velikosti šum, ale neseděla a já nevěděla proč, a to mě ten den hryzalo víc než cokoli jiného. Martin voněl montáží, kovem, lepenkou a potem. Řekla jsem si, že by se měl osprchovat, a přitom jsem v hlavě projížděla řádky od šestého dolů a hledala, kde se mi těch čtyřicet ztratilo. Kdybych si vzala notebook a šla na to od salda zpátky…
 
-Martin zrychlil, zasténal, zastavil se.
+Martin zrychlil, vydechl mi do vlasů, zůstal ležet.
 
-Pět vteřin ticha.
+„Bylo to dobrý," řekl po chvíli.
 
-„Bylo to dobrý," řekl.
+„Jo. Bylo."
 
-„Jo," řekla jsem. „Bylo."
+Nelhala jsem. Bylo to to, co vždycky: v pořádku, čisté, hotové. Devět let odpovídám, že to bylo dobré, a devět let je to pravda zaokrouhlená nahoru.
 
-Nelhala jsem. To je na tom to nejhorší. Nebylo to špatné. Bylo to přesně to, co to vždycky bylo — kompetentní, čisté, hotové —, a já jsem zjistila, že přesně to mi vadí. Že už devět let odpovídám *bylo to dobrý* a devět let to není lež, je to zaokrouhlení.
+Vstal, šel si umýt ruce, vždycky si jde umýt ruce. Vrátil se v boxerkách, lehl si vedle mě a vzal telefon.
 
-Martin vstal, šel do koupelny, umyl si ruce — vždycky si umyje ruce, je čistotný — a vrátil se v boxerkách, lehl si vedle mě a vzal do ruky telefon. Pusu měl trochu otevřenou, ten výraz, co dělá, když hledá wifi.
-
-„Jak se jmenuje ta wifi?"
+„Jak se jmenuje wifina?"
 
 „LOFT_01. Heslo loft2024."
 
-„Jo." Napsal to. Připojilo se. Za čtyři minuty dýchal pravidelně.
+„Jo." Naťukal to. Za čtyři minuty dýchal pravidelně.
 
 ---
 
 Vstala jsem a šla k oknu.
 
-Holešovice v neděli večer. Slunce zapadalo někde za panelákama nalevo a nechávalo na obloze pruhy — oranžový, šedý, jeden tenký zelenkavý, jaký bývá jen na jaře. Jeřáby v přístavu stály bez hnutí, jako vždycky, jako by čekaly na instrukce, které nepřijdou. Dole projela tramvaj a vydala ten svůj zvuk: trochu skřípání, trochu zpěvu, kov, který si zpívá pod nosem. Za ty měsíce jsem se k tomu zvuku přiučila tak, že mi začal připadat jako můj. První zvuk v životě, o kterém jsem si řekla, že je můj.
+Holešovice v neděli večer. Slunce zapadalo někde za paneláky vlevo a nechávalo po sobě pruhy, oranžový, šedý a jeden tenký nazelenalý, jaký bývá jen na jaře. Jeřáby v přístavu stály, jako by čekaly na pokyn, který už nikdo nevydá. Dole projela dvanáctka a v oblouku zaskřípala a zazpívala zároveň, kov, co si brouká. Za ty měsíce jsem si na ten zvuk zvykla tak, že mi připadal můj. Nevzpomínám si na žádný jiný zvuk, o kterém bych si to kdy pomyslela.
 
-Opřela jsem dlaň o sklo. Bylo studené — venku se dělalo jaro, ale okno si pamatovalo zimu a vracelo mi ji do ruky. Na skle zůstal otisk dlaně, lehce zaprášený.
+Opřela jsem dlaň o sklo. Venku bylo jaro, ale okno si ještě pamatovalo zimu. Když jsem ruku sundala, zůstal na skle otisk.
 
-*Tvoje rozhodnutí,* pomyslela jsem si.
+Stála jsem nahá v cizím bytě, kde spal můj muž na posteli, kterou postavil v dobré víře, a věděla jsem o tom všem víc než on. Nebylo mi z toho silněji. Bylo mi jako účetní, která našla chybu v cizí knize a neví, komu ji nahlásit.
 
-Ne Martinovo. Ne manželské. Moje.
+Martina jsem si vzala v pětadvaceti. Nepřišlo mi to tehdy jako rozhodnutí, spíš jako součet. Slušný, spolehlivý, bude doma. Prošlo to bez jediné výhrady. Jenže audit nezkoumá, jestli jste šťastní. Zkoumá, jestli sedí čísla, a naše seděla devět let na korunu.
 
-Jenže jsem nevěděla, jaké to rozhodnutí je. Stála jsem u okna v cizím loftu, kde spal můj manžel na posteli, kterou postavil v přesvědčení, že je naše, a já jsem o tom všem věděla víc než on a necítila se kvůli tomu silnější. Cítila jsem se jako účetní, která našla chybu v cizí knize a neví, komu ji nahlásit.
+Otočila jsem se. Martin spal na zádech, jednu ruku na břiše. Spí dobře, protože nedělá věci, ze kterých by se nespalo. Vždycky jsem si říkala, že to na něm obdivuju. Ten večer mi to poprvé nepřipadalo jako ctnost, spíš jako úzký rozsah.
 
-Martina jsem si vzala v pětadvaceti. Tehdy mi rozhodnutí nepřišlo jako rozhodnutí — přišlo jako počítání. Kolona A, kolona B, výsledek. Správný člověk ve správný čas, slušný, spolehlivý, přítomný. Vzít si Martina prošlo auditem hladce, bez jediné výhrady revizora. Problém je, že audit nekontroluje, jestli jste šťastní. Kontroluje, jestli čísla sedí. A naše čísla seděla. Devět let seděla na korunu.
-
-Otočila jsem se. Martin spal. Spí dobře, protože nedělá věci, ze kterých by se nespalo — a to jsem na něm vždycky obdivovala, nebo jsem si to aspoň říkala, protože to znělo jako něco, co se obdivuje. Teď, ve tmě toho loftu, mi to poprvé připadlo míň jako ctnost a víc jako úzký rozsah.
-
-Kabel v rohu byl ve stínu, mimo dosah posledního světla z okna.
+Kabel byl ve stínu, kam poslední světlo z okna nedosáhlo.
 
 ---
 
-Ráno uvařil dvě kávy.
-
-Jednu přinesl mně — bez cukru, s troškou mléka, přesně jak ji piju. Devět let a pamatuje. Tohle je ta část manželství, kterou máte rádi a která zároveň nestačí.
+Ráno uvařil dvě kávy. Tu moji přinesl k oknu: bez cukru, s trochou mléka. Devět let a nikdy to nespletl.
 
 „Jak ses vyspala?"
 
 „Dobře."
 
-Devět let mu odpovídám *dobře* a devět let to není úplně lež. Je to zaokrouhlení.
-
-„Já taky." Vzal telefon, mrkl do mailu. „Porada v devět, viď."
+„Já taky." Mrkl do mailu. „V devět máš poradu, viď."
 
 „Vím."
 
-„Jo." Dopil. „Jedu na futsal s Pavlem. Budu kolem sedmé."
+„Jo. Já mám večer futsal s Pavlem. Budu kolem sedmý."
 
-A pak udělal něco, co neudělal nikdy.
+U dveří se zastavil, což nedělá. Díval se na parapet. Místo popelníku jsem tam měla sklenici od okurek a v ní tři vajgly. Díval se na ni o vteřinu déle, než se člověk dívá na věc, která ho nezajímá. Potom se podíval na mě.
 
-U dveří se zastavil. Podíval se na popelník na parapetu — sklenici od okurek, kterou jsem si tam nosila, protože v loftu žádný popelník nebyl —, na tři vajgly Camelů složené přes sebe. Díval se na to o vteřinu déle, než se člověk dívá na věc, která ho nezajímá. Pak se podíval na mě.
-
-Čekala jsem otázku. *Ty zase kouříš?* Devět let by ji položil. Měl na ni právo, byla správná, logická, položila by ji většina manželů.
-
-Nepoložil ji.
+Čekala jsem otázku. Ty zase kouříš? Měl na ni právo, byla logická, zeptal by se každý.
 
 „Tak v sedm," řekl a zavřel za sebou.
 
-A já jsem zůstala stát uprostřed cizího loftu se svou kávou a poprvé mě napadlo, že Martin možná vidí víc, než ukazuje. Že to mlčení nebyla nevšímavost, ale volba — stejná, jakou jsem před chvílí dělala já, když jsem mlčela o tom, čí ten loft je.
+Stála jsem s hrnkem uprostřed místnosti a poprvé mě napadlo, že Martin možná vidí víc, než dává najevo. A že mlčet umíme oba.
 
-Bylo to první ráno, kdy mi Martin přišel zajímavý. Po devíti letech.
+Po devíti letech mi přišel zajímavý. Trvalo to asi tak dlouho, než mi vystydlo kafe.
 
 ---
 
-Odjel v devět. Já zůstala.
+Zůstala jsem ještě hodinu. Sedla jsem si na parapet a vyklepla z krabičky cigaretu. Zbývaly čtyři. Dole vytahovali rolety na večerce, někdo vlekl popelnici přes obrubník. Tramvaj, další tramvaj.
 
-Sedla jsem si na parapet, vzala cigaretu — zbyly mi čtyři —, zapálila a dívala se na Holešovice, jak se probouzejí do všedního dne. Dole se otevíraly rolety obchůdku na rohu. Někdo vynesl popelnice. Tramvaj, další tramvaj.
+Kouřila jsem a přerovnávala si těch čtyřicet tisíc. A napadlo mě něco, co v práci dělám běžně a doma nikdy: když mi číslo nevychází potřetí, přestanu ho přepočítávat a jdu se podívat na zadání. Většinou je chyba tam.
 
-Kouřila jsem a v hlavě jsem si přerovnávala tu jednu nesedící položku. Čtyřicet tisíc, které se ztratily mezi řádky. A napadlo mě, teď jasněji než kdy dřív, že chyba není ve výpočtu. Že je v zadání. Že jsem celé roky znovu a znovu počítala odpověď na otázku, kterou nikdo nepoložil správně, a divila se, že mi nevychází.
-
-V práci to umím. Když mi něco nesedí, nepřepočítávám to potřetí. Otočím list a zeptám se, jestli je dobře položená otázka.
-
-V životě jsem to neuměla nikdy.
-
-Možná to bylo totéž.
-
-Zbyly mi čtyři cigarety. Typ člověka, kterým jsem byla v pětatřiceti, by tu otázku odložil, dokouřil a jel na poradu. Já jsem dokouřila a na poradu jela taky.
-
-Ale otázku jsem si tentokrát nechala otevřenou. Nezaúčtovala jsem ji. Nechala jsem ji viset, narůžovělou prachem, bez zástrčky, v rohu, kde na ni padne pohled, kdykoli zvednu hlavu.
+Vytáhla jsem z kabelky zápisník, ten malý z konference, co jsem dva roky nosila prázdný, a napsala na první stránku:
 
 *Co mi chybí?*
 
-Vyšla jsem z loftu, zamkla cizími klíči a jela počítat cizí čísla.
+Podívala jsem se na to. Nic chytřejšího mě nenapadlo, tak jsem to tam nechala.
+
+Típla jsem cigaretu do sklenice, zamkla Nelinými klíči a jela počítat cizí čísla.
 
 
-## Kapitola druhá: Teambuilding
+## 2. Teambuilding
 
-Hotel Říčany. Nebo Koloděje — nikdy jsem to přesně nevěděla, vím jen, že to byl hotel za Prahou s parkovištěm a příjezdovou cestou lemovanou stromy a že je odtud do města čtyřicet minut ve čtvrtek večer a hodina v pátek ráno. To jsou jediné relevantní údaje z pohledu controllingu.
+Hotel byl v Říčanech, nebo v Kolodějích, nikdy jsem si to nezapamatovala. Parkoviště, příjezdová cesta mezi břízami, čtyřicet minut do Prahy ve čtvrtek večer a hodina v pátek ráno.
 
-Firemní teambuilding. Dvě noci, tři hodiny přednášek o firemní kultuře a pak čtyřiadvacet hodin volnočasových aktivit, z nichž každá měla strategický účel zamaskovaný jako zábava: týmový bowling (kdo je soutěživý), grilovačka (kdo je sociální), kvíz (kdo ví věci a kdo to o sobě potřebuje dát najevo). Tyhle formáty jsem absolvovala každý rok a každý rok si při příjezdu řekla, že příště zůstanu doma.
-
-Nikdy jsem nezůstala. Šéf to nazýval *reprezentovat finance*, jako by čísla potřebovala obličej, a já jsem ten obličej dělala, protože jsem nikdy nepřišla na pádný důvod, proč ne.
+Firemní teambuilding. Dvě noci, tři hodiny přednášek o firemní kultuře a potom den aktivit, z nichž každá někoho potichu hodnotila: bowling (kdo je soutěživý), grilování (kdo se umí bavit), kvíz (kdo ví věci a potřebuje, aby se to vědělo). Jezdila jsem každý rok a každý rok jsem si na parkovišti řekla, že příště zůstanu doma. Šéf tomu říkal *reprezentovat finance*, jako by čísla potřebovala obličej. Dělala jsem jim ho, protože jsem nikdy nepřišla na dost dobrý důvod, proč ne.
 
 David Horák si mě našel ve frontě u recepce.
 
-Stál za mnou o dvě místa. Věděla jsem to, ještě než jsem se otočila — ten typ pohledu má teplotu, cítíte ho na krku jako dech z otevřených dveří. Otočila jsem se a byl tam. A nebylo mi to nepříjemné, a *to* mi bylo nepříjemné.
+Stál o dva lidi za mnou a já to věděla dřív, než jsem se otočila. Ten druh pohledu má teplotu, cítíte ho na krku jako průvan z pootevřených dveří. Otočila jsem se. Nebylo mi to nepříjemné, a právě to mi nepříjemné bylo.
 
-Modrá košile z dobré bavlny, vous na tři dny zastřižený tak, aby vypadal, že o něj nikdo nepečuje. Hodinky, co stály víc než moje tři výplaty — nerozeznám značku, rozeznám cenu. Proteinový koktejl z termosky s logem, přestože jsme zrovna vystoupili z aut. David byl muž, který bral vlastní tělo jako provozní aktivum: pravidelně ho servisoval, sledoval jeho výnosnost a počítal s tím, že se mu investice vrátí. Většinou se mu vracela. A ta strategie mu fungovala. Věděl to.
+Modrá košile z dobré bavlny, vous zastřižený tak, aby vypadal, že se o něj nikdo nestará. Hodinky, u kterých nepoznám značku, jen cenu. V ruce termoska s proteinovým koktejlem, ačkoli jsme sotva vylezli z aut. David zacházel s vlastním tělem jako s provozním majetkem: pravidelný servis, sledovaná výkonnost, očekávaná návratnost. Většinou se mu vracela.
 
-Pracovali jsme spolu tři roky. On v obchodě — teritoriální, výsledkový, dobrý v číslech, co se hodí obchodníkům, mizerný v číslech, co se hodí mně. Naše světy se protínaly přesně tolik, kolik musely: kvartální review, občasná konzultace, jednou za čtvrtletí prezentace pro Kováře, kde jsme seděli vedle sebe a nemluvili spolu.
+Dělali jsme spolu tři roky. On v obchodě, dobrý v číslech, která se hodí obchodníkům, a slabý v těch, která zajímají mě. Potkávali jsme se, kolik bylo nutné: kvartální review, občas dotaz, jednou za čtvrt roku prezentace u Kováře, kde jsme seděli vedle sebe a nemluvili.
 
-„Saša." Naklonil se dopředu, aby nemusel mluvit nahlas. „Máš pokoj 214?"
+„Sašo." Naklonil se, aby nemusel zvyšovat hlas. „Máš dvěstěčtrnáctku?"
 
-„213."
+„Dvěstětřináctku."
 
-„Škoda." Usmál se způsobem, který mohl znamenat *vtip* nebo *vážně* nebo obojí — David ten úsměv používal jako obchodník vzorek zdarma. Nic vás nestojí si ho vzít a pak už jste tak trochu v jednání.
+„Škoda." Usmál se způsobem, který mohl být vtip i nabídka. David ten úsměv rozdával jako vzorek zdarma. Nic vás nestojí si ho vzít, a pak už jste tak trochu v jednání.
 
-Vzala jsem si kartu od pokoje a šla nahoru.
+Vzala jsem si kartu a šla nahoru.
 
 ---
 
-Přednášky byly o tom, o čem přednášky o firemní kultuře vždycky jsou — o synergii, o sdílených hodnotách, o tom, jak se firma od konkurence neliší produktem, ale *přístupem*. Konzultant byl z Bratislavy, měl pěknou slovenštinu a ošklivý flipchart a říkal věci pravdivé v abstraktní rovině a bezcenné v praxi. Seděla jsem vzadu a dělala si poznámky — ne že by stálo za co, ale dělat si poznámky je způsob, jak nepřítomnost vypadá soustředěně, a já jsem potřebovala vypadat soustředěně, protože jsem na to celé nemyslela.
+Přednášel konzultant z Bratislavy. Měl hezkou slovenštinu, ošklivý flipchart a říkal věci, se kterými se nedalo nesouhlasit a nedalo se s nimi nic dělat. Synergie. Sdílené hodnoty. Seděla jsem vzadu a psala si poznámky, protože člověk, který si píše, vypadá soustředěně, a já byla jinde. V loftu. U otázky na první stránce zápisníku.
 
-Myslela jsem na loft. Na ten kabel. Na otázku, kterou neumím položit tak, aby měla odpověď.
+O přestávce se David vyskytl u kávovaru ve stejnou chvíli jako já. Nepozval mě, neptal se. Prostě tam byl a čekal, jestli ho pošlu pryč. Většina lidí neposílá.
 
-O přestávce šel David ke kávovaru stejným směrem jako já. Nepozval mě — jen se vyskytl vedle. To byl jeho styl: neptal se, jestli smí, prostě tam byl a čekal, jestli ho pošlu pryč. Většina lidí neposílá.
-
-„Co říkáš na prezentaci?"
+„Co na to říkáš?"
 
 „Standard."
 
-„Taky." Zamíchal kafe, ukousl koláček. „Ale Honza ji musel objednat. HR potřebuje vidět, že se investuje do kultury." Pauza, do které se vešel pohled. „Slyšel jsem, žes koupila byt v Holešovicích."
+„Taky bych řek." Zamíchal si kafe dřevěnou špachtlí. „Ale Honza to objednat musel, HR potřebuje vykázat, že se investuje do kultury." Podíval se na mě přes kelímek. „Slyšel jsem, žes koupila byt v Holešovicích."
 
-Zvedla jsem oči od kelímku. „Od koho?"
+Zvedla jsem oči. „Od koho?"
 
-„Od Hany z HR. Prý loft." Pokrčil rameny. „Lidi mluvěj."
+„Od Hany z personálního. Prej loft." Pokrčil rameny. „Lidi mluvěj."
 
-Lidi mluvěj. Tři slova, a v nich jsem poprvé uslyšela, že to, co jsem řekla Martinovi, už nepatří jen Martinovi a mně. Řekla jsem manželovi lež o investici a ta lež si našla cestu do HR a z HR k obchoďákovi, který si mě právě teď u kávovaru přeměřoval, a chytila se zrovna toho slova, které bylo pravdivé. *Loft.*
+Řekla jsem to doma u večeře jedinému člověku. Zřejmě jsem to řekla i Petře u oběda, když se ptala, proč jsem v pátek nebyla na telefonu, a Petra sedí s Hanou. Lež pro Martina si za tři týdny našla cestu přes personální do obchodu a teď stála u kávovaru a prohlížela si mě.
 
 „Loft," opravila jsem ho. „Ne byt."
 
-„Rozdíl?"
+„V tom je rozdíl?"
 
-„Byt máš. Loft je tvůj." Řekla jsem to dřív, než jsem to domyslela, a hned mě mrzelo, že jsem mu dala něco pravdivého.
+„V bytě se bydlí."
 
-David si mě chvíli prohlížel — přeladil na jiné pásmo, viděla jsem to. „Filozofický."
+„A v loftu?"
 
-„Praktický. Záleží na úhlu." Dopila jsem. „Jdu zpátky."
+Neodpověděla jsem dost rychle a on si toho všiml. Viděla jsem, jak přeladil.
 
-„Večer grilovačka," řekl mým zádům. „Sedni si vedle mě."
-
----
-
-Grilovačka měla stan s reproduktory a něco s bítem, co bylo neutrálně přijatelné. Sedla jsem si vedle Davida — ano, sedla, věděla jsem, co dělám, a dělání jsem si to nezakazovala — a on vytáhl z kožené tašky placatici.
-
-„Talisker," řekl. „Rašelinatej."
-
-„Vím."
-
-„Máš to ráda?"
-
-Zamyslela jsem se doopravdy, ne ze zdvořilosti. Talisker jsem pila jednou, před čtyřmi lety v Edinburghu, u baru sama po večeři s kolegy, protože jsem nechtěla zpátek na pokoj. Tehdy mi ta rašelina připadala jako důkaz, že Skotsko je skutečné místo.
-
-„Mám ráda věci, co chutnají, i když je spolkneš," řekla jsem.
-
-Podíval se na mě jinak. Jako obchodník, který v nudné nabídce zahlédl jednu položku, co by mohla mít marži.
-
-„Hezky řečený."
-
-Pili jsme a kolem probíhala firemní grilovačka se vším, co k ní patří — řeči o projektech, co nejsou práce, ale skoro jsou; smích nad věcmi vtipnými na čtvrtinu toho, jak vypadají; pár lidí, co pijí rychleji než zbytek. Znám to nazpaměť. A při třetí sklenici jsem si všimla, že David počítá. Ne nápadně. Doléval mi bez ptaní, posunul se o dlaň blíž, snížil hlas o půl tónu — drobné kroky, každý vratný, každý popřitelný, dokud nepřijde ten, který už vratný není.
-
-A já jsem ten bod viděla přicházet a nechala ho přijít. Nesvedl mě. Rozhodla jsem se já. Jen jsem se rozhodla tím líným způsobem, kdy si necháte rozhodnutí udělat okolnostmi a pak řeknete, že se to *stalo*.
+„Večer se griluje," řekl mým zádům. „Sedni si ke mně."
 
 ---
 
-Chodba hotelu, čtvrt na dvanáct. Šli jsme k němu, ne ke mně — a to jsem si pohlídala. Do svého pokoje bych ho nepustila, protože pustit někoho do vlastních dveří znamená, že tam pak zůstane on, ne ty, a že odcházet musíš ty. Od něj jsem mohla kdykoli vstát a odejít pár dveří po chodbě do svého. I v tom líném rozhodování mi zůstal kus controllingu: nechala jsem si otevřená zadní vrátka v podobě vlastní karty od pokoje 213.
+Sedla jsem si k němu. Věděla jsem, co dělám, a nezakázala jsem si to.
 
-Cestou po chodbě jsem si namlouvala, že je to experiment. Namlouvat si to bylo součástí experimentu.
+Stan, reproduktory, hudba, která nevadila nikomu. David vytáhl z kožené tašky placatku.
 
-Sex s Davidem byl funkční.
+„Talisker. Je do kouře, nevím, jestli to máš ráda."
 
-To není eufemismus. Uměl to. Svlékl mě beze studu a beze spěchu, jako někdo, koho látka dávno nezdržuje, klekl si mezi má kolena a rozevřel mi je dlaněmi — ne hrubě, prakticky, jako když se otevírá složka. Pak mě lízal. Dlouho a metodicky, jazykem zploštěle přes klitoris a pak špičkou kolem dokola, tempo stupňované po krocích jako sazba podle splátkového kalendáře, dva prsty ve mně zahnuté nahoru přesně na ten bod, o kterém se píše v lepších článcích. Cítila jsem, jak jsem mokrá, a cítila jsem k té vlastní reakci zvláštní odstup — tělo dělalo, co tělo dělá, a já se na to dívala z patra jako revizor na cizí účet, který sedí, ale nepatří mi. Udělal mě ústy, věcně. Řekla jsem *ještě* spíš ze slušnosti k provozu než z potřeby.
+Pila jsem ho jednou, před čtyřmi lety v Edinburghu, sama u hotelového baru, protože se mi po večeři s kolegy nechtělo na pokoj. Chutnal jako spálená rašelina a já si tehdy říkala, že aspoň něco na té cestě je doopravdy.
 
-Pak si natáhl kondom — sám, rychle, přidržoval si ho u kořene, protože i v tom byl systematický — otočil mě na břicho, zvedl mi boky a vešel do mě zezadu jednou plynulou ranou. Byl tvrdý a vytrvalý a tak akorát velký, aby to bylo znát, a šukal mě v pravidelném, vypočítaném tempu, jednou rukou zaklesnutý v mém kříži, druhou střídavě na zadku. Držela jsem se prostěradla, koukala do čela postele a počítala. Doopravdy. V hlavě mi běžel ten nesedící výkaz — čtyřicet tisíc ztracených mezi řádky — zatímco do mě zezadu narážel kolega z obchodu, a obojí mělo úplně stejnou teplotu. Udělala jsem se ještě jednou, krátce, stažením, které se mnou nemělo co dělat, jako když škubne sval, na který si někdo dlouho sahal. Pak se udělal on, zaúpěl mi do lopatek, zatlačil naposled a znehybněl. A bylo po inventuře.
+„Mám," řekla jsem.
 
-Sedl. A nic mi to neřeklo.
+Pili jsme z plastových kelímků a kolem nás běželo grilování se vším, co k němu patří: řeči o práci, co se tváří, že nejsou o práci, smích o číslo větší než vtip, pár lidí, kteří pijí rychleji než ostatní. Při třetím kelímku jsem si všimla, že David počítá. Doléval mi bez ptaní. Posunul se o dlaň blíž. Ztišil hlas, takže jsem se musela naklonit. Drobné kroky, každý se dal vzít zpátky, každý se dal zapřít. Postup jsem znala. Takhle se zvedají ceny.
 
-David byl celou dobu přítomný tělem a nepřítomný vším ostatním — byl u svého zážitku, ne u mě, sledoval vlastní výkon jako graf. A já jsem dělala přesně totéž: byla jsem u toho, jak to pozoruju, ne u toho, co se děje. Dva lidi, každý zabraný do své vlastní nepřítomnosti, a mezi nimi tělo, které funguje.
-
-Funkční. Proběhlo.
-
-V pět ráno jsem vstala, umyla se v jeho koupelně hotelovým mýdlem, co vonělo bezpohlavně jako vždycky, oblékla se potmě a odešla pár dveří po chodbě do svého pokoje, než se hotel probudil. Koberec na chodbě tlumil kroky tak dokonale, že po mně nezůstala stopa.
+Viděla jsem, kam to vede, a nechala jsem to dojít. Nesvedl mě. Rozhodla jsem se sama, jen tím líným způsobem, kdy člověk nechá rozhodnout okolnosti, aby potom mohl říkat, že se to *stalo*.
 
 ---
 
-U snídaně jsem seděla u okna, jedla vejce se zeleninou a koukala na les za parkovištěm.
+Čtvrt na dvanáct, chodba ve druhém patře. Šli jsme k němu. To jsem si pohlídala: do svého pokoje bych ho nepustila, protože z vlastního pokoje se odejít nedá. Od něj jsem mohla kdykoli vstát a jít o čtyři dveře dál. V kapse jsem žmoulala kartu od dvěstětřináctky.
 
-Přemýšlela jsem. Ne o Davidovi — ten byl pro tyhle účely hotový, vyúčtovaný. Přemýšlela jsem o sobě. Proč jsem to udělala a co mi to dalo.
+Cestou jsem si říkala, že je to experiment.
 
-Na druhou otázku: skoro nic. Technicky dobré, citově nulové.
+Sex s Davidem byl funkční. Nemyslím to jako eufemismus. Uměl to. Svlékl mě beze spěchu, jako někdo, koho zipy dávno nezdržují, klekl si mezi má kolena a rozevřel mi je dlaněmi, prakticky, jako když se otevírá šanon. Lízal mě dlouho a metodicky, jazykem naplocho a potom špičkou dokola, tempo zvyšoval po stupních, dva prsty ve mně ohnuté přesně tam, kam radí lepší články. Byla jsem mokrá a dívala jsem se na to jakoby z galerie: tělo dělalo, co těla dělají, a já u toho stála jako revizor u cizího účtu, který sedí. Udělal mě pusou. Řekla jsem *ještě*, spíš ze slušnosti.
 
-Na první: chtěla jsem vědět, co mi chybí. Jestli mi chybí *tohle* — cizí tělo, dobré v řemesle, vzrušení z toho, že je zakázané.
+Kondom si nasadil sám a rychle. Otočil mě na břicho, nadzvedl mi boky a vešel do mě zezadu jedním plynulým pohybem. Byl tvrdý a vytrvalý a šukal mě v pravidelném tempu, jednu ruku zaklesnutou v mém kříži. Držela jsem se prostěradla, dívala se do čela postele a v hlavě mi běžel výkaz. Čtyřicet tisíc. Kolega z obchodu do mě zezadu narážel a ta ztracená částka měla úplně stejnou teplotu jako on. Udělala jsem se ještě jednou, krátce, stahem, který se mnou neměl moc společného, asi jako když cukne sval, na který někdo dlouho tlačil. Potom se udělal on, zafuněl mi mezi lopatky, zatlačil naposled a znehybněl.
 
-Teď jsem věděla, že mi tohle nechybí.
+Inventura proběhla. Stav souhlasil.
 
-A pořád jsem nevěděla, co mi chybí. Posunula jsem se o jednu vyloučenou možnost dál a vyloučená možnost není odpověď, je to jen kratší seznam.
+Leželi jsme vedle sebe a David zkontroloval hodinky. Uvědomila jsem si, že celou dobu sledoval svůj výkon jako graf. A já zase sledovala, jak to sleduju. Dva lidi, každý zabraný do vlastní nepřítomnosti, a mezi nimi těla, co fungují.
+
+V pět jsem vstala, umyla se hotelovým mýdlem, které nevonělo po ničem, oblékla se potmě a přešla čtyři dveře. Koberec na chodbě spolkl každý krok.
+
+---
+
+U snídaně jsem seděla u okna nad míchanými vajíčky a dívala se na les za parkovištěm.
+
+O Davidovi jsem nepřemýšlela, ten byl vyúčtovaný. Přemýšlela jsem, proč jsem to udělala. Chtěla jsem vědět, jestli mi chybí tohle: cizí tělo, které umí řemeslo, a k tomu trocha zakázaného.
+
+Nechybí. Aspoň to už jsem věděla. Jenže vyškrtnutá možnost není odpověď, je to jen kratší seznam.
 
 David přišel ke kávovaru v devět.
 
-„Jak bylo?"
+„Tak jak bylo?"
 
-Podívala jsem se na něj a řekla to jasně, protože s Davidem se jasně muselo: „Příjemný. Jednorázově."
+S Davidem se muselo mluvit jasně. „Příjemný. Jednorázově."
 
-Zamrkal — jednou, krátce, jako když systém zpracuje s neočekávaným vstupem. Čekal jiný scénář. Lidi mu většinou dávali jiný scénář.
+Mrkl, jednou, jako když systém dostane vstup, se kterým nepočítal. Lidi mu obvykle dávali jiný scénář.
 
 „Jo?"
 
 „Jo."
 
-Postál. Pak přikývl s tím klidem člověka, který umí přepočítat ztrátu na náklad a jít dál. „Okay. Tak v pondělí v devět na poradě."
+Chvíli stál. Pak přikývl s klidem člověka, který umí ztrátu převést do nákladů a jít dál. „Okej. Tak v pondělí v devět na poradě."
 
-„Tak v pondělí," souhlasila jsem.
+„V pondělí."
 
-Uzavřel to na poradu v pondělí. Měla jsem mu být vděčná, že to nekomplikuje. Místo toho mi došlo, že jsem si do pracovního světa pustila člověka, který teď ví věc, kterou neví Martin — a David je člověk, co hodnotu položek nezapomíná. Nic s tím neudělal. Ale od té chvíle jsem na čtvrtletních prezentacích seděla vedle někoho, komu jsem dala kartu do ruky.
+Měla jsem být ráda, že to nekomplikuje. Cestou na pokoj mi ale došlo, co jsem udělala po účetní stránce: pustila jsem si do práce člověka, který o mně ví něco, co neví můj muž. David si hodnotu položek pamatuje. Nic s tím neudělal a třeba nikdy neudělá. Jen budu od teď na kvartálních prezentacích sedět vedle někoho, komu jsem dala do ruky kartu.
 
-Domů jsem jela v pondělí odpoledne. Martin se zeptal, jak bylo. Řekla jsem: standard, jsem unavená, jdu spát. Usnula jsem ve dvě odpoledne a spala do rána, a byl to nejlepší spánek za měsíc.
-
----
-
-Ve středu jsem šla do loftu sama.
-
-Sedla jsem si na parapet s cigaretou — zbyly tři, vzala jsem jednu — a dívala se na kabel.
-
-Noci v Holešovicích mají vlastní druh tmy. Světla doků a tramvají svítí zezdola a dělají obloze tu oranžovou záři průmyslových čtvrtí, ale stíny zůstávají: stíny rohů, stíny pod parapety, stín v levém horním rohu, kde visí kabel. V té tmě nebyl skoro vidět. Věděla jsem, kde je.
-
-Přemýšlela jsem o synergii a sdílených hodnotách a o tom, jestli vůbec nějaké hodnoty sdílím s Martinem, nebo jen sdílíme provoz. Měla jsem tehdy dojem, že moje hodnoty jsou firemní — efektivita, preciznost, výsledek — a že to soukromé jsem celé delegovala na jedno správné rozhodnutí v pětadvaceti a od té doby ho jen spravuju. Správně sis vybrala muže. Správně jsi studovala. Správně sis pořídila prostor. Správné vstupy, čistý audit, správný výsledek.
-
-Jenže správnost je nejlíp zamaskovaná forma prázdna. Projde revizí a uvnitř není nic.
-
-Vytáhla jsem zápisník — ten malý, co ležel v peněžence na kartě, dostala jsem ho na konferenci a nikdy nepoužila. Papír měl dobrou gramáž; to je jediný luxus, který si na papírnictví dovolím. Napsala jsem:
-
-*Co mi chybí?*
-
-A pod to:
-
-*Vyloučeno: David. Vyloučeno: že je to o cizím těle. Zbytek seznamu prázdný.*
-
-Dívala jsem se na to. Pak jsem zápisník zavřela.
+Domů jsem jela v pátek odpoledne. Martin se zeptal, jak bylo. Řekla jsem, že standard, že jsem utahaná a jdu si lehnout. Usnula jsem ve čtyři a spala do rána. Nejlepší spánek za měsíc, a to mě na celé věci zarazilo nejvíc.
 
 ---
 
-Vrátila jsem se za týden. Martin byl v Brně na konferenci, tři dny.
+Ve středu jsem jela do loftu. Sedla jsem si na parapet a zapálila si, zbývaly tři.
 
-Koupila jsem víno — dobré burgundské, ne do zásoby, na pití — sedla si na podlahu s dekou a notebookem a začala číst.
+Holešovická tma není černá. Přístav a koleje svítí zdola a obloha nad nimi je do oranžova, ale v rozích se drží stíny. Kabel v tom svém nebyl skoro vidět. Věděla jsem, kde je.
 
-Nevěděla jsem přesně, co hledám, takže jsem začala obecně. Otevřené vztahy. Sexuální autonomie. Jak ženy zacházejí s tím, co chtějí, když to chtít nemají dovolené. Pak konkrétněji: polyamorie, výměna párů, BDSM, erotika jako forma sebepoznání. Četla jsem cizí příběhy a u některých mi tělo odpovědělo dřív než hlava — krátké, tiché *ano*, někde pod hrudní kostí, slovník, kterému jsem ještě nerozuměla, ale poznala jsem, že je můj.
+Myslela jsem na sdílené hodnoty, to mi z Bratislavana zůstalo. Jestli s Martinem nějaké sdílíme, nebo jen sdílíme provoz. Moje hodnoty byly firemní: přesnost, efektivita, výsledek. To soukromé jsem v pětadvaceti vyřídila jedním správným rozhodnutím a od té doby ho jen spravuju. Správně vybraný muž, správná škola, správná práce. Čistý audit.
 
-Po hodině jsem notebook zavřela. Ne ze studu. Ze závrati — z toho, jak velký je seznam věcí, které jsem si nikdy nedovolila ani pojmenovat, natož chtít.
+Otevřela jsem zápisník. Pod *Co mi chybí?* jsem připsala:
 
-*Nevíš, co hledáš, protože jsi to nikdy nezažila,* pomyslela jsem si. *A nezažila jsi to, protože jsi nikdy nehledala.*
+*Vyloučeno: David. Vyloučeno: že jde o cizí tělo. Zbytek seznamu prázdný.*
 
-Nebylo to rozhodnutí. Nebyl to plán. Byl to první večer, kdy jsem nehledala odpověď, ale dovolila si otázku.
+---
+
+Za týden jel Martin na tři dny do Brna na konferenci.
+
+Koupila jsem burgundské, dražší, než kupuju domů, sedla si v loftu na deku s notebookem a začala číst. Nevěděla jsem, co hledám, takže jsem začala zeširoka. Otevřené vztahy. Co dělají ženy s tím, co chtějí, když to chtít nemají. Potom konkrétněji, fóra, zpovědi, cizí příběhy psané ve tři ráno bez diakritiky. U některých mi tělo odpovědělo dřív než hlava. Krátké, tiché *jo* někde pod hrudní kostí, u věcí, u kterých bych to do sebe neřekla.
+
+Po hodině jsem notebook zaklapla. Ze studu ne. Točila se mi hlava z toho, jak dlouhý je seznam věcí, které jsem si nikdy nedovolila ani pojmenovat.
+
+Dopila jsem sklenku a dívala se do rohu. Ten večer jsem nic nerozhodla. Jen jsem poprvé nehledala odpověď a nechala otázku, ať si tam visí.
 
 ---
 
 Adama jsem potkala na schodech v pátek ráno.
 
-Stěhoval krabice — těžké, lepenka přelepená páskou, KITCHEN a BOOKS a OTHER načmárané fixem. Stěhoval se do bytu pod loftem. Zastavil se na úzkém schodišti, aby mě pustil.
+Nesl krabici přelepenou páskou, na boku fixou KITCHEN. Další stály na odpočívadle, BOOKS a OTHER. Přitiskl se ke zdi, aby mě pustil.
 
-„Pardon. Ještě jednu."
+„Pardon. Ještě dvě a jsem pryč."
 
-„To nevadí." Zastavila jsem se taky. „Stěhujete se?"
+„To nevadí. Stěhujete se sem?"
 
-„Jo, tady dole." Hlavou ukázal pod nás. „Vy jste ta z loftu nahoře?"
+„Jo, do trojky." Kývl hlavou k podlaze pod námi. „Vy jste ta z loftu nahoře?"
 
-Trochu mě zarazilo to *vy* — vypadal na pětadvacet, tetování na předloktí, boty bez podpatku, kluk, co tyká skoro všem. „Saša."
+To *vy* mě zarazilo. Mohlo mu být pětadvacet, na předloktí tetování, na nohou ty placaté boty bez podrážky. Kluk, co tyká každému.
 
-„Adam." Podal mi ruku, pak si jí všiml — měl ji od pásky oleptanou, červené pruhy přes dlaň. „Sorry."
+„Saša."
+
+„Adam." Chtěl mi podat ruku, všiml si jí a otřel si ji o kraťasy. Přes dlaň měl červené pruhy od pásky. „Sorry. Lepí to."
 
 „To nic."
 
-Pustila jsem ho s krabicemi a šla nahoru. Odemkla jsem Nelinými klíči, postavila se doprostřed prostoru, který nebyl můj, a poprvé mě napadlo, že jsem za poslední měsíc poznala víc cizích mužů než za předchozích devět let dohromady — a že jediný, koho jsem si přivedla domů do hlavy, je ten kluk od pásky, co se mě zeptal, jestli jsem *ta z loftu nahoře*, jako by loft byl něco, čím člověk je.
+Protáhla jsem se kolem něj a šla nahoru. Odemkla jsem, postavila se doprostřed místnosti a ještě chvíli mi to znělo v uších. *Ta z loftu nahoře.* Řekl to, jako by loft bylo něco, čím člověk je.
 
 
-## Kapitola třetí: Hledáček
+## 3. Hledáček
 
-Tomáš Brejcha mi napsal v úterý odpoledne a já jsem ten telefon držela v ruce o tři vteřiny dýl, než bylo normální.
+Tomáš Brejcha mi napsal v úterý odpoledne a já držela telefon v ruce o tři vteřiny déle, než je normální.
 
-Viděla jsem ho předtím jednou. Patřil do skupiny fotografů, co nám každé čtvrtletí fotili katalog — produkty, lidi, eventy —, a on byl ten, co fotil prostory. Přišel bez asistenta, kdy ostatní táhli kufry na kolečkách, a pracoval potichu, a já jsem si ho tehdy nevšimla. Spíš jsem si až dodatečně všimla, že jsem si ho nevšimla, a to je úplně jiná věc.
+Viděla jsem ho předtím jednou. Patřil k fotografům, co nám každý rok fotili katalog, a byl to ten na interiéry. Přišel tehdy bez asistenta, zatímco ostatní za sebou tahali kufry na kolečkách, a pracoval tak potichu, že jsem si ho nevšimla. Dodatečně jsem si všimla, že jsem si ho nevšimla, a to je něco jiného.
 
-Napsal: *Dobrý den, mám zájem o focení v loftu. Viděl jsem ten prostor v katalogu jednoho architekta. Je váš? Mohl bych se přijít podívat?*
+*Dobrý den, hledám prostor na focení a jeden architekt mi ukázal snímky bývalé tiskárny v Holešovicích. Prý tam máte loft. Je váš? Mohl bych se přijít podívat?*
 
 Odepsala jsem: *Je můj. Co hledáte?*
 
-*Pracuju na projektu o soukromých prostorách. Prázdná místa, ne byty. Místa, co nejsou plná, ale mají paměť. Mohli bychom se sejít?*
+Lhala jsem cizímu člověku stejnou lež jako vlastnímu muži a šlo to už bez zadrhnutí.
 
-Tomu mailu jsem věnovala víc pozornosti než celodennímu reportingu. Četla jsem ho dvakrát, třikrát, a podruhé mi přejel takový ten drobný mráz po zádech, co nedává smysl — pár vět od cizího chlapa o prázdných místech, a mně se něco stáhlo hluboko v podbřišku. Tělo to vědělo dřív než já.
+*Dělám sérii o prázdných místech. Ne byty. Místa, kde skoro nic není, ale něco si pamatujou. Šlo by to?*
 
-Odepsala jsem: *V pátek odpoledne.*
+Tomu mailu jsem věnovala víc pozornosti než celému dennímu reportingu. Přečetla jsem ho třikrát. Pár vět od cizího chlapa o prázdných místech, a mně se něco stáhlo v podbřišku.
+
+*V pátek v šest.*
 
 ---
 
-Přišel v šest. Batoh — starý, kožený, bez loga —, jeden fotoaparát, jeden objektiv navíc v kapse bundy, nic víc. Tmavé vlasy, vzadu trochu delší, světlé oči, co se nedaly přišpendlit k jedné barvě — šedé, zelené, podle světla, a v tu hodinu v loftu byly zelené jako lahvové sklo proti slunci. Byl o pár let mladší než já. Třicet, jednatřicet. Odhadla jsem to na první pohled a hned vedle toho odhadu mi v hlavě naskočila věta, za kterou jsem se zastyděla dřív, než dozněla: *je mladej a já bych chtěla vědět, jak vypadá, když nad ním ztratíš kontrolu.*
+Přišel v šest. Starý kožený batoh, jeden foťák, v kapse bundy objektiv navíc. Tmavé vlasy, vzadu delší, a oči, u kterých jsem se nemohla rozhodnout pro barvu; v tu hodinu v loftu byly zelené jako lahev proti světlu. O pár let mladší než já. Třicet, jednatřicet. Odhadla jsem to napoprvé a hned za tím odhadem mi hlavou proběhla věta, za kterou jsem se zastyděla dřív, než dozněla: *chtěla bych vidět, jak vypadá, když se přestane ovládat.*
 
-Vstoupil do loftu a zastavil se.
+Vešel a zůstal stát.
 
-Nedíval se na mě. Díval se na prostor — na okna, na cihly, na to šikmé podvečerní světlo, co dělalo na betonu protáhlé stíny. Stál tam dlouho, minutu možná víc, jenom díval. Jako by poslouchal.
+Na mě se nedíval. Díval se na okna, na cihly, na šikmé světlo, které po betonu natahovalo stíny. Stál tak minutu, možná déle. Vypadalo to spíš jako poslouchání.
 
-A já jsem stála kousek za ním a dívala se na něj, jak se dívá, a poprvé za hodně dlouho jsem si připadala neviditelná tím dobrým způsobem — že můžu zírat a nikdo mě nepřistihne. Měl pěkná záda. Pěknej zátylek. Ruce fotografa, dlouhé prsty, a mně bylo pětatřicet a stála jsem ve vlastním tajemství a v hlavě jsem si ho už svlékala.
+Stála jsem kus za ním a dívala se, jak se dívá. Dlouho jsem si nepřipadala neviditelná tím dobrým způsobem, kdy můžete zírat a nikdo vás nepřistihne. Měl hezká záda. Hezký zátylek. Dlouhé prsty. Bylo mi pětatřicet, stála jsem ve vlastním tajemství a v duchu jsem ho svlékala.
 
 „Je to dobrý," řekl konečně.
 
 „Co?"
 
-„Tohle." Mávl rukou neurčitě, na celek. „To světlo. Jak tady funguje. Nemá ho každý místo."
+„Tohle." Mávl rukou po celé místnosti. „Jak to světlo leze dovnitř. To se nedá udělat, to tam buď je, nebo není."
 
-„Průmyslová okna," řekla jsem a slyšela, že mám hlas o stupínek níž, než jsem ho pustila z pusy. „Původní."
+„Původní okna," řekla jsem a slyšela, že mám hlas o stupeň níž, než jsem ho pustila z pusy.
 
-„Vidím." Přistoupil ke zdi a položil na ni celou dlaň, plochou, ne jen prsty. Jako by zkoušel, jestli je teplá. „Stará cihla. Kolik let?"
+Přešel ke zdi a položil na ni dlaň, celou, naplocho, jako by zkoušel, jestli hřeje. „Kolik jí je?"
 
-„Aspoň sto, říkali."
+„Přes sto, prej."
 
-„To je znát. Stará cihla má jiný zvuk. Jinak rezonuje." Pohladil tu zeď. Doopravdy ji pohladil, a já jsem v tom dotyku najednou stála já — představila jsem si tu dlaň na vlastním boku tak živě, že jsem musela odvrátit oči k oknu.
+„To je znát." Přejel po cihlách k rohu a zase zpátky. Pohladil zeď. Představila jsem si tu dlaň na vlastním boku tak živě, že jsem se musela podívat z okna.
 
-Prošel pomalu podél zdi, pak ke stropu, k tomu trámu, pak se zastavil v levém rohu a zůstal stát. Díval se nahoru. Na kabel.
+Prošel podél stěny, zaklonil hlavu k trámu a v levém rohu se zastavil.
 
 „Ten kabel."
 
 „Jo."
 
-„Je tady schválně?"
+„To je schválně?"
 
-„Ne. Přišel s loftem."
+„Ne. Byl tu."
 
 „A necháváte ho tam."
 
 „Jo."
 
-Neřekl nic. Vzal foťák a začal kabel fotit. Fotil ho dýl než zdi a okna — minut pět, šest, z různých úhlů, různá nastavení —, a já jsem stála a sledovala, jak jiný muž v mém tajném prostoru věnuje takovou trpělivou, soustředěnou pozornost něčemu zbytečnému, a žárlila jsem. Žárlila na ten kabel, tak hloupě a doslova, že jsem se musela kousnout do tváře, aby mi to nebylo vidět. Chtěla jsem, aby se tak díval na mě.
+Neřekl nic. Sundal krytku z objektivu a začal ho fotit. Fotil ho déle než okna a zdi, pět, šest minut, z podřepu, ze židle, kterou si přitáhl. Cizí muž v mém tajném bytě věnoval tolik trpělivosti něčemu zbytečnému, a já na ten kabel žárlila. Hloupě a doslova. Kousla jsem se do tváře, aby to na mně nebylo vidět.
 
-Fotil hodinu. Metodicky — podlaha, zdi, okno, strop, kabel —, a občas se mě na něco zeptal: jestli mi to nevadí, jestli může přitáhnout křeslo, jestli jde okno otevřít víc. Mluvil klidně, svým normálním tempem, hlasem, kterým mluvíte, když jste sami.
+Fotil hodinu. Podlaha, zdi, okno, strop. Občas se na něco zeptal: jestli může posunout křeslo, jestli jde okno otevřít víc. Mluvil se mnou hlasem, jakým člověk mluví, když je sám.
 
-Mluvil ke mně jako k prostoru. A já jsem chtěla být prostor, který tak ohmatává očima.
+Na konci se otočil.
 
-Na konci se ke mně otočil.
-
-„Nebylo to divný?" zeptal se.
+„Nebylo vám to blbý?"
 
 „Co?"
 
-„Že tady stojíte a kouká po vás cizí chlap."
+„Stát hodinu ve vlastním bytě a koukat, jak vám ho někdo ohmatává."
 
-Měla jsem říct ne. Řekla jsem: „Spíš jsem zvědavá, co vidíte."
+Měla jsem říct, že ne. Řekla jsem: „Spíš jsem zvědavá, co v něm vidíte."
 
-Usmál se — malý úsměv, ne ten výkonový, co říká *koukejte, jak jsem sympatický*. Prostě mu přišlo zajímavý, co jsem řekla. A pak na mě pohlédl naplno, poprvé celý večer přímo do očí, a ten pohled měl tu samou trpělivou, vsávající pozornost, jakou věnoval staré cihle a kabelu, a mně se podlomilo něco v kolenou.
+Usmál se, málo, jen že ho ta odpověď zaujala. A pak se na mě podíval, poprvé za celý večer rovně, se stejnou pozorností, jakou předtím věnoval cihlám. Něco mi povolilo v kolenou.
 
-„Vidím místo, co čeká, až se rozhodne, čím chce být," řekl. „To je vzácný. Místa, co se rozhodla, jsou nudná."
+„Místo, co se ještě nerozhodlo, čím bude," řekl. „Těch moc není. Většina míst už je něčím a tím to končí."
 
-Zabalil foťák. „Mohl bych se vrátit? Jednu věc bych chtěl chytit v ranním světle."
+Zapnul batoh. „Mohl bych ještě jednou? Ráno. Chtěl bych ten roh, když na něj jde slunce zboku."
 
-„Vraťte se," řekla jsem, a v duchu dodala, ať se vrátí a udělá konečně něco, kvůli čemu se mi ten večer stahuje břicho.
+„Přijďte."
 
-Odešel. Já zůstala. Sedla jsem si na parapet, zapálila si — zbyly dvě —, a všimla jsem si, že jsem mokrá. Jen z toho, jak se ten chlap díval na zeď. Zasunula jsem si ruku pod sukni, opřela hlavu o studené sklo a udělala si to sama, rychle a vztekle, s jeho zelenýma očima pod víčky, a ani to mi nestačilo. S Davidem to byl experiment. Tohle byl hlad, a hlad se nedá vyúčtovat.
+Odešel. Sedla jsem si na parapet, zapálila si, zbývaly dvě, a zjistila jsem, že jsem mokrá. Z toho, jak se chlap díval na zeď. Vyhrnula jsem si sukni, opřela hlavu o studené sklo a udělala si to rukou, rychle a vztekle. Nestačilo to. S Davidem to byl experiment. Tohle byl hlad, a ten jsem neměla kam zaúčtovat.
 
 ---
 
-Vrátil se v sobotu ráno. V sedm přesně — ne v šest padesát, ne v sedm pět. Přinesl dvě kávy v papírových kelímcích z podniku na rohu, co otevírá v šest pro chlapy z přístavu.
+Vrátil se v sobotu v sedm. Na minutu. Nesl dva papírové kelímky z bufetu na rohu, kde otevírají v šest pro chlapy z přístavu.
 
-„Nevěděl jsem, jestli pijete," řekl. „Ale tipnul jsem si, že jo."
+„Nevěděl jsem, co pijete. Tak jsem vzal dvě stejný, bez cukru, s mlíkem zvlášť." Vytáhl z kapsy dvě ty malé smetany v plastu. „Kdyžtak."
 
-„Správně. Bez cukru."
+„Trefil jste to."
 
-„To jsem netipnul. To jsem věděl." Podal mi kelímek a já jsem se při tom dotkla jeho prstů a oba jsme to věděli a oba jsme to nechali být.
+Podal mi kelímek. Dotkla jsem se přitom jeho prstů, oba jsme to zaznamenali a oba jsme to nechali být.
 
-Fotil dvě hodiny. Ranní světlo bylo tvrdší, přímější, a kabel v něm byl vidět líp než kdy jindy. Přitáhl stativ doprostřed místnosti a fotil ho zepředu, s oknem a ránem za ním.
+Fotil dvě hodiny. Ranní světlo šlo zboku a bylo tvrdší. Postavil stativ doprostřed místnosti a mířil do rohu.
 
-„Víte, co mě na něm baví?" řekl po chvíli, aniž odlepil oko od hledáčku.
+„Víte, co mě na něm baví?" řekl, oko pořád u hledáčku.
 
 „Co?"
 
-„Není na správným místě. Kdybych ten záběr skládal, dal bych ho jinam. Ale on je tam, kde je, a to ten záběr dělá. Věci, co nejsou na svým místě a stejně sedí." Spustil foťák, otočil hlavu a podíval se na mě. „Mám pro takový věci slabost."
+„Že visí blbě. Kdybych si to stavěl sám, dám ho jinam, víc ke středu. Jenže on je tam, kde je, a celý to drží." Narovnal se a podíval se na mě. „Mám slabost pro věci, co jsou blbě a sedí."
 
-Stáli jsme v tom ranním světle dva metry od sebe a vzduch mezi námi byl hustý jako před bouřkou. Věděla jsem, že stačí jeden krok. Věděla jsem, že kdyby ten krok udělal on, udělala bych zbytek.
+Stáli jsme dva metry od sebe. Stačil krok. Kdyby ho udělal on, udělala bych zbytek.
 
-Neudělal ho. Jenom se na mě díval tím svým způsobem, dokud mi nehořely tváře, a pak řekl tiše: „Měl bych jít." A šel, a já jsem za ním zavřela dveře a opřela se o ně zády a nadávala mu i sobě, protože tohle protahování bylo naschvál.
+Neudělal ho. Díval se na mě, dokud mi nezačaly hořet tváře, a pak řekl potichu: „Měl bych jít."
 
-Fotky přišly ve čtvrtek. Čtyřiadvacet snímků, černobílých. Loft na nich byl jiné místo — totéž místo, viděné z hloubky, kterou jsem v něm nikdy neuviděla. Byla jsem na dvou — moje záda, ruka na parapetu —, a o ani jedné jsem nevěděla. Vyfotil mě, aniž jsem to tušila. Nebo jsem to tušila a zapomněla. Kabel byl na sedmi.
+Zavřela jsem za ním, opřela se zády o dveře a nadávala jemu i sobě. Tohle natahování bylo schválně. Jen jsem nevěděla, čí.
+
+Fotky poslal ve čtvrtek. Čtyřiadvacet černobílých snímků. Loft na nich vypadal jako místo, které znám a nikdy jsem ho neviděla. Na dvou jsem byla já: záda, ruka na parapetu. Nevěděla jsem ani o jedné. Kabel byl na sedmi.
 
 Napsala jsem: *Jsou nádherný.*
 
-Za hodinu odepsal: *Vrátil bych se. Ne kvůli projektu. Bylo by to okay?*
+Za hodinu: *Přišel bych ještě. Ne kvůli fotkám. Jestli to není přes čáru.*
 
-Seděla jsem s tím mailem a věděla, co píšu, ještě než jsem to napsala.
+Věděla jsem, co napíšu, dřív, než jsem to napsala.
 
-*Jo. Ve středu. V šest.*
-
-*Budu tam.*
+*Středa. V šest.*
 
 ---
 
-Přišel přesně v šest. Batoh přes rameno jako vždycky — ale tentokrát jsem věděla, že nepřišel fotit.
+Přišel v šest s batohem přes rameno. Otevřela jsem a chvíli jsme se na sebe dívali přes práh.
 
-Otevřela jsem a chvíli jsme se na sebe dívali beze slova. V tom tichu nebylo nic nejistého. Oba jsme věděli, proč tu je, a oba jsme to ještě chvíli neřekli nahlas.
-
-„Nevím přesně, proč jsem vám psala," řekla jsem, a byla to lež, kterou jsme oba poznali.
+„Já vlastně nevím, proč jsem vám odepsala," řekla jsem. Byla to lež a poznali jsme ji oba.
 
 „Já jo," řekl.
 
 „Vážně?"
 
-„Ne." Usmál se. „Ale nevadí mi to nevědět."
+„Ne." Usmál se. „Ale nevadí mi to."
 
-Sedli jsme si na podlahu, na tu deku, co tam ležela od první noci. Přinesla jsem víno, dobré burgundské, a nalila, a ruka se mi netřásla, ale jen proto, že jsem ji nutila se netřást. Pili jsme a mluvili — o loftu, o Holešovicích, o tom, kdy fotka lže a kdy řekne víc pravdy než skutečnost —, a celou dobu se mezi námi ta věc napínala, slovo po slovu, doušek po doušku, blíž a blíž, dokud nezbylo dost vzduchu na vyhýbání.
+Sedli jsme si na deku. Nalila jsem burgundské do hrnků od čaje, protože sklenice jsem v loftu pořád neměla. Ruka se mi netřásla jen proto, že jsem jí to nedovolila. Mluvili jsme o Holešovicích, o tom, že tu čtyři roky bydlel, než se přestěhoval na Žižkov, o tom, kdy fotka lže. Celou dobu se mezi námi něco utahovalo, o závit za každou větou.
 
-„Co byste chtěla?" zeptal se najednou. Tišeji. „Tady. Co byste chtěla mít."
+„Co byste tady chtěla?" zeptal se najednou a ztišil hlas. „Od toho místa. Co má dělat."
 
-Na tu otázku obvykle odpovídám odbočkou. *Nevím přesně. Je to složitý. Záleží na úhlu.* Správné odpovědi v tom smyslu, že nelžou, a zároveň způsoby, jak se otázce vyhnout.
+Na takové otázky mám tři odpovědi. *Těžko říct. Je to složitější. Záleží na úhlu pohledu.* Žádná z nich není lež a všechny slouží k tomu, abych nemusela odpovědět.
 
-Tentokrát jsem se mu podívala do těch zelených očí a řekla pravdu.
+„Chtěla bych u něčeho být celá," řekla jsem. „A teď hned bych chtěla, abys mě přestal takhle slušně mučit a sáhl na mě."
 
-„Chtěla bych se cítit přítomná. A teď hned bych chtěla, abys mě přestal tak slušně mučit a konečně se mě dotkl."
+Chvíli se nehnul. Potom postavil hrnek na beton, vzal mě za bradu a přejel mi palcem po spodním rtu, tam a zpátky. Vzala jsem ten palec mezi rty dřív, než jsem si to rozmyslela. Zadrhl se mu dech.
 
-Ticho. Plné, ne prázdné.
-
-Něco se mu v obličeji změnilo — ne překvapení, spíš úleva, jako když konečně pustíte zadržovaný dech. Položil sklenku stranou. Vzal mě dlaní za bradu, pomalu, a palcem mi přejel po spodním rtu, jednou, dolů a zpátky, a já jsem ten palec bez přemýšlení vtáhla mezi rty a olízla, a slyšela jsem, jak se mu zadrhl dech.
-
-„Takže přítomná," řekl tiše, skoro pobaveně, ale hlas měl chraplavý. „Tak já tě udělám tak přítomnou, že zapomeneš, jak se jmenuješ."
+„Tak celá," řekl. Mělo to znít pobaveně, ale chraptěl.
 
 ---
 
-Líbal mě, jako kdyby měl všechen čas světa a zároveň jako by hořel — pomalu, hluboko, jazykem, ruku zabořenou do mých vlasů, druhou už pod svetrem, na žebrech, na prsu, palcem přes bradavku přes podprsenku, dokud nestála a nebolela. Svlékl mi svetr přes hlavu a odhodil ho, rozepnul podprsenku jedním pohybem a chvíli se jen díval, vsával mě očima stejně, jako vsával tu cihlu, a já jsem se pod tím pohledem necítila vystavená, cítila jsem se viděná.
+Líbal mě pomalu a hluboko, jednu ruku ve vlasech, druhou už pod svetrem, na žebrech, na prsu, palcem přes bradavku skrz látku, dokud nebolela. Přetáhl mi svetr přes hlavu, rozepnul podprsenku a díval se. Stejně, jako se díval na tu zeď. Čekala jsem, že se budu chtít zakrýt. Nechtěla jsem.
 
-„Lehni si," řekl. A já, co celý život rozhoduju za druhé, jsem si lehla na záda na tu deku, beton studený přes vlnu, a poslechla.
+„Lehni si."
 
-Svlékl mi sukni, kalhotky stáhl pomalu, palci přes boky, a roztáhl mi kolena dlaněmi. „Bože," řekl tiše, díval se. „Ty seš úplně mokrá. Takhle dlouho?"
+Celý život rozhoduju za druhé. Lehla jsem si na záda na deku, beton pod ní studil i přes vlnu.
 
-„Od pátku," přiznala jsem a styděla jsem se a nestyděla, obojí naráz.
+Stáhl mi sukni, kalhotky sroloval palci přes boky a rozevřel mi kolena. „Ty jo," řekl tiše. „Ty seš úplně mokrá. Jak dlouho už?"
 
-Sklonil se a olízl mě — jednou, plochým jazykem, odzdola nahoru, a já jsem nadskočila a zaúpěla a chytila se okraje deky. Nedělal to jako David, ne jako řemeslo s grafem. Dělal to jako někdo, kdo poslouchá — kroužil jazykem kolem klitorisu, pak ho vzal do rtů a sál, sledoval, kdy zadržím dech, kdy zvednu boky, a šel za tím, ne za nějakým návodem. Zajel do mě dvěma prsty, zahnul je nahoru, a druhou rukou mi přitlačil břicho dolů, abych mu neutekla.
+„Od pátku."
 
-„Drž se," řekl mi mezi nohy. „Drž se čehokoliv. Budeš to potřebovat."
+Sklonil se a olízl mě, jednou, celou plochou jazyka. Trhla jsem sebou a chytila se okraje deky. Nedělal to jako David, podle grafu. Dělal to jako někdo, kdo poslouchá: kroužil, vzal mě do rtů a sál, a hlídal si, kdy zadržím dech a kdy zvednu boky, a šel za tím. Vklouzl do mě dvěma prsty a druhou rukou mi přitlačil břicho, abych mu neutekla.
 
-Chytila jsem se deky tak, že se mi vlákno zarylo pod nehet, a on mě lízal a prstil zároveň, rytmus prstů a jazyka do sebe zapadl, a první orgasmus přišel rychleji, než jsem stačila chtít se bránit — krátký, ostrý, stáhlo mě to celou kolem jeho prstů, a já jsem vykřikla do ticha loftu a vůbec mě nenapadlo se ztišit.
+„Něčeho se chyť," řekl mi mezi stehna. „Budeš to potřebovat."
 
-Nepřestal. „Ještě," řekl. Zrychlil prsty a sál dál, a mně se ten druhý hrnul rovnou na patách prvního, z hlubšího místa, a já jsem ho prosila — doopravdy prosila, slyšela jsem se, *prosím, prosím, ano* — a on zvedl na vteřinu hlavu, oči mokré od mě, a řekl: „Pros dál. Líbí se mi, jak prosíš," a já jsem prosila, a udělala jsem se podruhé tak, že se mi zatmělo před očima a stehna se mi roztřásla kolem jeho hlavy.
+Zaryla jsem prsty do deky, až se mi vlákno zadřelo pod nehet. První orgasmus přišel dřív, než jsem se stačila začít bránit, krátký a ostrý. Vykřikla jsem do prázdné místnosti a ani mě nenapadlo se ztišit.
 
-Pak si klekl mezi má kolena, rozepnul si kalhoty, a já jsem se zvedla na lokty a chtěla ho vidět, a byl tvrdý a já jsem po něm sáhla, obemkla ho prsty, palcem přes vlhkou špičku, a on zaklel a nechal mě to chvíli dělat, díval se mi do očí, a pak mi ruku odsunul. „Až budu chtít. Teď chci být v tobě."
+Nepřestal. „Ještě." Druhý se hrnul hned za prvním, odněkud hlouběji, a já prosila. Slyšela jsem se: *prosím, prosím, jo*. Zvedl na vteřinu hlavu, bradu mokrou ode mě. „Pros dál. Sluší ti to." Udělala jsem se podruhé tak, že se mi zatmělo před očima a stehna se mi kolem jeho hlavy rozklepala.
 
-Vešel do mě pomalu, celý, jedním dlouhým tlakem, a oba jsme u toho vydechli, jako bychom to drželi celý týden. Byl velký tak, že jsem ho cítila do hloubky, kam David nedosáhl, ne protože by tam neměl tělo, ale protože tam neměl pozornost. Tomáš tam byl celý. Začal se hýbat pomalu, hluboko, jednou rukou opřený vedle mé hlavy, druhou na mé tváři, a díval se mi do očí, a to bylo to nesnesitelné — že se mi přitom díval do očí a nedovolil mi zavřít je a odejít někam dovnitř, jak to dělám.
+Klekl si a rozepnul si kalhoty. Zvedla jsem se na lokty, chtěla jsem ho vidět. Sáhla jsem po něm, obemkla ho, přejela palcem přes vlhkou špičku. Zaklel a chvíli mě nechal, díval se mi přitom do očí. Pak mi ruku odsunul. „Potom. Teď chci do tebe."
 
-„Zůstaň se mnou," řekl, když mi víčka klesla. „Koukej na mě. Chci tě vidět, když se uděláš na mým ptákovi."
+Vešel do mě pomalu a celý a oba jsme vydechli, jako bychom ten vzduch drželi od pátku. Opřel se loktem vedle mé hlavy, druhou dlaň mi položil na tvář a začal se hýbat, hluboko, beze spěchu. A díval se na mě. To bylo to nesnesitelné. Když je toho na mě moc, zavřu oči a odejdu někam dovnitř, dělám to celý život. On mi to nedovolil.
 
-Sprostá věta, a rozsvítila mě celou. Přirážel hloub a tvrdě, deka se sunula po betonu, lopatky mi drhly o tu jednu studenou cihlu, a já jsem ho přitom celou dobu měla v očích, jeho zelený oči nade mnou, a třetí orgasmus přišel jinak než ty dva předtím — pomalu, zeširoka, ze všech stran zároveň, a v tu chvíli, ve vrcholu, kdy se mi sevřel celý vnitřek kolem něj a on zasténal a udělal se hluboko ve mně, mi vyhrkly slzy.
+„Zůstaň tady," řekl, když mi klesla víčka. „Koukej na mě. Chci tě vidět, až se uděláš na mým ptákovi."
 
-Ne z bolesti. Ne ze smutku. Z přetlaku — z toho, že tohle existuje a já o tom devět let nevěděla; že se dá být v jednom těle takhle celá; že mě někdo viděl až sem a neuhnul.
+Sprostá věta, a rozsvítila mě celou. Přirážel tvrději, deka se pod námi sunula po betonu, lopatky mi drhly o podlahu. Držela jsem se jeho očí. Třetí orgasmus nepřišel jako ty dva předtím. Šel pomalu a zeširoka, a když se kolem něj všechno ve mně sevřelo a on zasténal a udělal se, vyhrkly mi slzy.
 
-Tomáš se nezalekl. Nezeptal se, jestli mě bolí, neomlouval se, nepřestal. Zůstal ve mně, čelo opřené o moje, a nechal mě plakat a brečela jsem mu do úst, když mě líbal, a on ty slzy nesmazával ani nekomentoval. Jenom zůstal přítomný.
+Nic mě nebolelo a smutná jsem nebyla. Přetekla jsem. Tohle existuje a já o tom devět let nevěděla.
+
+Tomáš se nelekl. Nezeptal se, co se děje, neomlouval se. Zůstal ve mně, čelo na mém čele, a nechal mě brečet. Když mě líbal, brečela jsem mu do pusy. Slzy mi neutíral.
 
 ---
 
-Potom jsme leželi na dece, propletení, lepkaví, a strop nad námi a ten trám, co přežil přestavby. Dlouho jsme nemluvili a nemuseli.
+Potom jsme leželi na dece, zpocení a propletení, nad námi strop a trám.
 
-Kreslil mi prstem po vlhkém břiše neurčité tvary. Cítila jsem jeho srdce, jak zpomaluje.
+Prstem mi po břiše kreslil něco bez tvaru. Poslouchala jsem, jak mu zpomaluje srdce.
 
-„Ten kabel," řekl nakonec, hlavou ke stropu, „vypadá jako odpověď na otázku, kterou se nikdo ještě nezeptal."
+„Ten kabel," řekl ke stropu, „vypadá jako odpověď na něco, na co se ještě nikdo nezeptal."
 
-„Nebo otázka na odpověď," řekla jsem.
+„Nebo naopak."
 
-Mlčeli jsme dál. Pak jsem řekla věc, kterou jsem říct nechtěla a stejně řekla, protože jsem ji potřebovala mít venku dřív, než se do toho zamotám.
+Mlčeli jsme. A pak jsem řekla věc, kterou jsem říct nechtěla, ale potřebovala jsem ji mít venku dřív, než se do toho zapletu.
 
-„Nepronajmeš si tady ten prostor."
+„Tady z toho nic nebude."
 
-Otočil hlavu. „Co?"
+Otočil hlavu. „Prosím?"
 
-„Loft. Nepronajmeš si ho. Ani kdybys chtěl. Tohle místo musí zůstat takhle. Bez závazků. Bez toho, aby bylo čímkoli jiným, než čím je."
+„Z tohohle. Žádný čtvrtky, žádný kartáček v koupelně. Tohle místo musí zůstat takhle. Nic nikomu neslibuje."
 
-Chvíli mě studoval těma očima. Pak řekl: „Já jsem fotograf chvil, ne lidí. Chvíle mají svůj čas a pak skončí."
+Chvíli si mě prohlížel. „Já fotím chvíle, ne lidi," řekl. „Chvíle skončej a je to v pořádku."
 
-„A ty nechceš být ničí stav."
+„A nechceš být ničí stav."
 
-„Nechci být stav s nikým." Řekl to lehce, ale na vteřinu, na jedinou vteřinu, mu něco přejelo přes obličej, co tu lehkost usvědčilo ze lži, a já jsem to viděla a oba jsme předstírali, že ne.
+„S nikým." Řekl to lehce. Na vteřinu mu ale něco přeběhlo přes obličej a tu lehkost to usvědčilo. Viděla jsem to. Oba jsme dělali, že ne.
 
-Oblékl se, sebral batoh. Foťák z něj celý večer ani nevyndal — všimla jsem si toho až teď, batoh opřený u dveří, zip zatažený. U dveří se otočil.
+Oblékl se. Až teď jsem si všimla batohu: stál celý večer opřený u dveří, zip zatažený.
 
-„Tys dneska nefotil," řekla jsem.
+„Tys dneska nefotil."
 
-„Ne." Pověsil si batoh na rameno. „Fotím, abych si nechal věci, co se bojím ztratit. Dneska jsem si nechtěl nechat nic. Chtěl jsem to mít celý a pak pustit." Usmál se. „To bys měla vědět."
+„Ne." Hodil si ho na rameno. „Fotím věci, o který se bojím přijít. Dneska jsem si nechtěl nic nechávat."
 
 Odešel.
 
-Zůstala jsem ležet nahá na dece, mezi nohama mě hřál a štípal jeho otisk, a koukala jsem do stropu na ten kabel a poprvé jsem si nepřála, aby se na mě tak díval. Teď už se tak díval. A já jsem nevěděla, žárlit ještě, nebo se začít bát.
+Ležela jsem nahá na dece, mezi nohama mě po něm pálilo, a dívala se do rohu. Už jsem si nepřála, aby se na mě někdo díval jako na ten kabel. Stalo se to. Nevěděla jsem jen, jestli mám být ráda, nebo se začít bát.
 
 
-## Kapitola třetí a půl: Světlo odpoledne
+## 4. Světlo odpoledne
 
-Po Tomášovi jsem šla do loftu třikrát sama, a pokaždé jsem si nesla jeho otisk jako modřinu, na kterou si musíš sáhnout, abys věděla, že tam ještě je.
+Po Tomášovi jsem byla v loftu třikrát sama. Nosila jsem si ho v sobě jako modřinu, na kterou si člověk musí co chvíli sáhnout, aby věděl, že tam ještě je.
 
 Poprvé jsem pracovala.
 
-Přivezla jsem notebook a výkazy a termínový plán na Q3 a seděla u okna a počítala, protože v loftu se mi počítalo líp než v kanceláři. V kanceláři vždycky někdo něco potřebuje a přijde si pro to přesně ve chvíli, kdy držíte myšlenku za ocas. V loftu nepotřeboval nikdo nic. A tu nesedící položku — čtyřicet tisíc, co mě hryzaly od dubna — jsem našla v klidu třetí hodiny, kdy bylo světlo nízké a Holešovice ztichly. Chybné zaokrouhlení ve vzorci na sedmém listu. Drobnost, co posunula celý sloupec. Opravila jsem ji a uslyšela v hlavě ten klik, specifický klik rovnováhy, co nastane, když čísla konečně sednou.
+Přivezla jsem si notebook a podklady ke třetímu kvartálu a sedla si s nimi k oknu, protože v loftu se mi počítalo líp než v kanceláři. V kanceláři vždycky někdo něco potřebuje a přijde si pro to ve chvíli, kdy držíte myšlenku za ocas. Tady nepotřeboval nikdo nic. Těch čtyřicet tisíc, co mě hryzaly od dubna, jsem našla třetí hodinu, když se světlo položilo nízko a ulice dole ztichla. Chybné zaokrouhlení ve vzorci na sedmém listu. Drobnost, která posunula celý sloupec. Opravila jsem ji a součet dole přeskočil na správné číslo. Ten okamžik mám na své práci nejradši.
 
-A přistihla jsem se, jak mě napadá: proč tohle nejde dělat s tělem. Najít chybu v zadání a opravit ji a slyšet ten klik. Jenže tělo nepočítá ve sloupcích. Tělo si pamatovalo jednu jedinou věc ze středečního večera — jak se nade mnou Tomáš díval, když jsem se mu udělala —, a vrátila se mi ta vzpomínka přesně teď, nad opraveným výkazem, a já jsem musela zavřít notebook a chvíli jen dýchat, protože saldo se mi srovnalo na papíře a v těle se rozhodilo nadobro.
+Proč tohle nejde udělat s tělem, napadlo mě. Najít chybu ve vzorci, opravit, hotovo. Jenže tělo si ze středy pamatovalo jedinou věc, jak se nade mnou Tomáš díval, když jsem se mu udělala, a vrátilo mi ji zrovna teď, nad opraveným výkazem. Zaklapla jsem notebook a chvíli jen dýchala. Na papíře mi to konečně sedělo. Jinde se mi to rozsypalo.
 
-Pracovala jsem do sedmi. Pak jsem sbalila a jela domů k Martinovi, který se zeptal, jak bylo, a já řekla *fajn* a myslela na cizí ruce.
-
----
-
-Podruhé jsem nespala.
-
-Přišla jsem kolem jedné v noci. Doma se mi neleželo — Martin spal hluboce a rovně, tím spánkem člověka s čistým svědomím, a mně bylo zatěžko ležet vedle toho spáče a mít pod kůží takový neklid, jako bych spolkla živý drát. Vstala jsem potmě, oblékla se v koupelně, abych ho nevzbudila, a jela přes půlnoční Holešovice do cizího prostoru, který mi začal být bližší než vlastní postel.
-
-Loft byl tmavý, ale ne strašidelný — průmyslová okna pouští dovnitř ten holešovický přísvit, co nikdy úplně nevyhasne. Sedla jsem si na parapet a dívala se. Praha v jednu v noci, obloha nikdy doopravdy černá: trochu oranžová od lamp, modrá od oken, kde se ještě svítí, šedá od mraků přes měsíc.
-
-Nechávala jsem myšlenky přicházet a odcházet a nezpracovávala je, což pro mě byla skoro zvrhlost — jsem procesní člověk, myšlenky se zpracovávají, zařazují, uzavírají. Tady jsem je nechávala viset. A mezi nimi se pořád vracela jedna a tatáž, nahá a neodbytná: že jsem v pětatřiceti zjistila, co umí moje tělo, a že se to nedá odejmout, a že už nikdy nebudu ta žena, co ležela pod Martinem a počítala.
-
-Kolem druhé jsem jela domů a lehla si vedle Martina a poslouchala jeho dech a poprvé jsem si nepřála, aby se probudil. Přála jsem si, aby se neprobudil nikdy a já mohla mít tohle obojí — jeho klid a ten svůj drát — vedle sebe, aniž by jedno muselo zabít druhé.
+Pracovala jsem do sedmi. Potom jsem jela domů a Martin se zeptal, jak bylo, a já řekla *fajn* a myslela na cizí ruce.
 
 ---
 
-Potřetí byl pátek a já seděla na podlaze s dekou a četla, když dole začali jezdit skateboardisti.
+Podruhé jsem nemohla spát.
 
-V pátek odpoledne jich na parkovišti bývalo víc. Slyšela jsem kolečka na asfaltu — ten zvuk napůl rámus, napůl rytmus —, občasný pád, smích, jednoho, jak druhému radí: *ne takhle, takhle, vidíš? Vidím, ale neumím to.* Poslouchala jsem to na půl ucha a četla a bylo mi dobře, tím líným pátečním způsobem, kdy tělo ještě doznívá po týdnu a hlava se konečně vypnula.
+Martin spal rovně a hluboko a mně bylo zatěžko ležet vedle toho klidu s neklidem pod kůží, jako bych spolkla drát pod proudem. V jednu jsem vstala, oblékla se v koupelně, abych ho nevzbudila, a jela přes noční město do cizího bytu, který mi začínal být bližší než vlastní postel.
 
-Pak někdo zaklepal.
+Nerozsvítila jsem. Ta velká okna pouštějí dovnitř přísvit z přístavu, který nikdy úplně nezhasne. Sedla jsem si na parapet. Obloha nad Prahou není v noci černá, je do oranžova od lamp a místy do modra od oken, kde ještě někdo nespí.
 
-Adam. Skateboard v ruce, vlasy rozcuchané od pohybu, v obličeji zrudlý. Stál na prahu a tvářil se ostýchavě.
+Nechala jsem myšlenky chodit a nic s nimi nedělala, což mi připadalo skoro neslušné. Jsem procesní člověk. Myšlenka se zpracuje, zařadí, uzavře. Tady jsem je nechávala viset a jedna se pořád vracela: v pětatřiceti jsem zjistila, co moje tělo umí, a tohle se nedá zjistit jen napůl. Ta, co ležela pod Martinem a hledala v hlavě čtyřicet tisíc, už nebude.
 
-„Promiňte. Neslyšel jsem žádnej zvuk, nevěděl jsem, jestli tu jste. Jen jsem chtěl zkontrolovat, jestli vám dole nepřekážíme."
+Kolem druhé jsem jela zpátky. Lehla jsem si vedle něj a poslouchala, jak dýchá. Nepřála jsem si, aby se probudil. Přála jsem si mít obojí, jeho klid i svůj drát, a aby jedno nemuselo zabít druhé. Věděla jsem, že takhle se rozpočet nesestavuje.
 
-Díval se na mě tím způsobem, co neznal žádný výpočet — bez záměru, bez tepla u krku, jaké jsem znala od Davida nebo Tomáše. Jen upřímná starost, jestli je to v pořádku. A přesně proto, že tam ten záměr nebyl, jsem si všimla věcí, kterých bych si jinak nevšimla: že má pod propoceným tričkem ploché, mladé břicho; že mu na předloktí běží tetování, kruhy a čáry, neuměle a poctivě; že je mu pětadvacet a páchne asfaltem a venkovním vzduchem a potem a že ten pach není nepříjemný, naopak. Zaregistrovala jsem to celé v jediné vteřině a hned vedle toho přišla myšlenka, za kterou jsem se zastyděla: *takhle teď koukám na lidi. Otevřeli mě a já teď čtu těla, i ta, co číst nechci.*
+---
 
-„Ne," řekla jsem. „Vůbec nepřekážíte." A pak, nevím proč, ale vyšlo to samo: „Nechcete se posadit?"
+Potřetí byl pátek. Seděla jsem na dece s knížkou, když dole na parkovišti začali jezdit kluci na prknech.
 
-Podíval se za mě do loftu. „Jako — dovnitř?"
+V pátek jich bývalo víc. Kolečka po asfaltu, občas rána, smích, někdo někomu radil: „Ne takhle. Takhle, vidíš?" „Vidím, ale neumím to." Poslouchala jsem to na půl ucha a bylo mi dobře tím líným pátečním způsobem, kdy tělo ještě dojíždí týden a hlava už vypnula.
+
+Potom někdo zaklepal.
+
+Adam. Prkno pod paží, vlasy přilepené k čelu, obličej zrudlý.
+
+„Dobrej. Sorry, že ruším. Já jen, jestli vám tam dole neděláme bordel. Ono se to tu mezi barákama dost nese."
+
+Díval se na mě bez záměru. Žádná teplota na krku, jakou jsem znala od Davida, žádné zkoumání jako od Tomáše. Jen se zeptal. A právě proto jsem si všimla věcí, kterých bych si jinak nevšimla: plochého břicha pod propoceným tričkem, tetování na předloktí, kruhů a čar, trochu nakřivo. Že je mu pětadvacet a páchne asfaltem a potem a že mi to nevadí. Stihla jsem to celé za vteřinu a zastyděla se. Takhle teď koukám na lidi. Čtu těla, i ta, která mi nikdo nenabízí.
+
+„Neděláte," řekla jsem. A pak mi z pusy vypadlo: „Nechcete jít na chvíli dál?"
+
+Podíval se mi přes rameno. „Jako dovnitř?"
 
 „Jo."
 
-„Jsem zpocenej."
+„Jsem zpocenej jak prase."
 
 „To nevadí."
 
-Ještě vteřinu zaváhal, pak vešel opatrně, jako by se bál, že to celé sní. Prošel jen kousek, k oknu, a zadíval se dolů na parkoviště, na ty ostatní.
+Vešel opatrně, jako by mohl něco rozbít. Došel jen k oknu a zadíval se dolů na ostatní.
 
-„Tady je to jiný," řekl.
+„Ty jo. Odsud je to úplně jiný."
 
 „Jak jiný?"
 
-„Vidíte všechno. Dole vidíte jenom to, co máte rovnou před sebou. Odsud vidíte celej prostor." Ukázal ven. „Kde jsou v asfaltu dírky. Kde je... no, kde je lepší nájezd, kde se blbě zatáčí. Tohle by se mi hodilo dřív, než jsem si zlomil zápěstí."
+„Vidíte to celý. Dole vidíte jen to, co máte před prknem." Ukázal prstem. „Tamhle je v asfaltu záplata, o tu jsem si minulej tejden málem rozbil hubu. A tam se blbě točí, protože to padá k tomu kanálu. Tohle kdybych viděl loni, nezlomím si zápěstí."
 
 „Vy jste si zlomil zápěstí?"
 
-„Před rokem. Špatnej odhad." Pokrčil rameny. „Pak jsem si to přehrál shora a viděl chybu. Ale to už bylo pozdě."
+„Loni v létě. Šest tejdnů sádra." Zakroutil rukou, jako by zkoušel, jestli drží. „Kámoš to točil, tak jsem si to pak pustil. Úplně jasná chyba. Na tom videu."
 
-Uvařila jsem dva čaje — zelený, sypaný, hořký na druhý lok, stálý inventář loftu. Adam si sedl na podlahu, i když jsem nabídla křeslo, a to se mi líbilo. Rozhlížel se a oči mu padly na kabel.
+Uvařila jsem zelený čaj, sypaný, ten byl v loftu pořád. Nabídla jsem křeslo a on si sedl na zem, zády ke zdi, prkno vedle sebe jako psa. Rozhlížel se. Oči se mu zastavily v rohu.
 
-„Ten je váš?"
+„To je k čemu?"
 
-„Přišel s loftem."
+„K ničemu. Byl tu."
 
-„A necháváte ho tam? Proč?"
+„A proč to tam je?"
 
-„Protože mi připomíná, že ne všechno musí mít smysl," řekla jsem. „Visí tam bez funkce a je mu to jedno. Já tomu pořád ještě nedovedu."
+Chvíli jsem hledala odpověď, která by nezněla hloupě. „Protože nic nedělá a je mu to jedno. To já neumím."
 
-Přemýšlel viditelně — rysy se mu posunuly, oči zúžily. „To je dobrý. Moje máma by ho sundala první den."
+Zamyslel se, bylo to na něm vidět, celý obličej se mu u toho posunul. „Tak to moje máma by ho sundala první den."
 
 „Moje taky."
 
-Usmál se, otevřeně, bez ostří. A já jsem se přistihla, jak mu ten úsměv opětuju o stupínek vřeleji, než bylo nutné, a jak jsem na to hned dala pozor a stáhla se, protože tohle nebyl Tomáš a tohle nebyl loft pro tohle. Adam nebyl tělo, po kterém jsem mohla sáhnout. Adam byl něco jiného — a chvíli mi trvalo pochopit co.
+Zasmál se. Usmála jsem se zpátky o něco vřeleji, než bylo potřeba, všimla si toho a stáhla to. Tohle nebyl Tomáš. Adam nebyl tělo, po kterém můžu sáhnout. Byl něco jiného a chvíli mi trvalo, než jsem přišla na to co.
 
-„Já si jednou chci vzít vlastní prostor," řekl a obracel hrnek v dlaních. „Teď bydlím se spolubydlícíma. Tři, někdy čtyři, podle týdne. Jsou fajn. Ale občas chcete bejt sám, víte? Ne nutně samota. Jen prostor, kde nejste nikomu nic dlužnej."
+„Já bych jednou chtěl něco svýho," řekl a točil hrnkem v dlaních. „Teď jsme dole tři. Občas čtyři, když u Kuby spí holka. Oni jsou v pohodě. Ale někdy si chcete jen sednout a nikomu nic. Nemusíte jim zrovna vynýst koš nebo poslat půlku za internet. Prostě místo, kde nejste nikomu nic dlužnej."
 
-Zastavila jsem se s hrnkem na půl cesty k ústům.
+Zůstala jsem s hrnkem na půl cesty k puse.
 
-*Prostor, kde nejste nikomu nic dlužný.*
+Pětadvacet let. Řekl to mimochodem, mezi košem a internetem. Já se k tomu prodírala přes cizí postele.
 
-Pětadvacet let a řekl jako mimochodem to, k čemu já se prodírám přes cizí postele.
+„Jo," řekla jsem. „Tohle."
 
-„Přesně tohle," řekla jsem tiše.
+Nevšiml si, že řekl něco důležitého. Mluvil dál o prkně: že se to nedá naplánovat, že když u toho člověk myslí na to, co všechno se může podělat, podělá se to, protože je v hlavě a ne v nohách.
 
-„Skateboarding je podobnej," pokračoval. „Buď to máte, nebo ne. Neplánuje se, to prostě... jde to samo. Musíte bejt přítomná, jinak spadnete."
+„A když v nohách nejste?"
 
-„A to vám vyhovuje? To neplánování?"
+„Tak spadnete." Pokrčil rameny. „Ale ono to většinou bolí míň, než se toho bojíte. Teda kromě toho zápěstí."
 
-„Jo." Zamyslel se. „Nesnáším, když je věcí moc. Když je toho moc najednou, začnete myslet na to, co se může posrat, a pak se to posere, protože jste víc v hlavě než v těle." Podíval se na skateboard u nohou. „Tohle vás dostane do těla. Buď tam jste, nebo nejste."
+Dopil, vstal, sebral prkno. „Díky za čaj. Fakt."
 
-„A když nejste?"
+„Přijďte kdykoli." Došlo mi, jak to zní. „Tedy, já tu nejsem pořád. Ale kdyby se to trefilo."
 
-„Spadnete. Ale to bolí míň, než se bojíte."
+„Jasně. Kdyby se to trefilo."
 
-Vstal, sebral prkno. „Díky za čaj. A za tu přestávku."
-
-„Přijďte kdykoli." A hned mi došlo, jak to zní. „Nebo — já tu nejsem pořád. Ale když se trefíme—"
-
-„Chápu," řekl. „Bez plánování."
-
-Odešel. Slyšela jsem kroky na schodech, pak dole zvuk koleček, ten rollback a rozjezd.
+Slyšela jsem ho seběhnout schody a za chvíli zase kolečka.
 
 ---
 
-Zůstala jsem v loftu s dvěma prázdnými hrnky a s tím podivným klidem, co po Adamovi zůstal — jiný klid než po Tomášovi. Po Tomášovi jsem byla rozhozená a živá; po Adamovi vyrovnaná.
+Zůstaly po něm dva hrnky a klid, jiný než po Tomášovi. Po Tomášovi jsem byla rozhozená a živá. Teď jsem byla jen srovnaná.
 
-Kabel v rohu byl v pozdním odpoledním světle skoro zlatý — toho jsem si všimla teprve teď. Ve správnou hodinu měl i přes ten prach barvu staré mosazi.
+Slunce se dostalo do rohu. Kabel v tu hodinu, i s tím prachem, vypadal jako stará mosaz. Půl roku sem chodím a tohle jsem viděla poprvé.
 
-Tohle to bylo. Ne loft jako útěk, ne jako experiment, ne jako postel pro cizí muže. Loft jako prostor, kde jsem jenom Saša — bez výkazů, bez manžela, bez kamarádek, co něco potřebují, bez dluhu. A teprve když jsem to věděla, došlo mi to ostatní: že do téhle nedlužnosti si vodím cizí těla a pokaždé tím beru kus toho, co loft je. Že každý muž, kterého sem pustím, mi loft o trochu zaplní.
+Místo, kde nejsem nikomu nic dlužná. Bez výkazů, bez manžela, bez kamarádek, které něco potřebují. A hned vedle té věty stála druhá, méně pohodlná: do téhle nedlužnosti si vodím muže, a každý, koho sem pustím, tu po sobě něco nechá.
 
-Tehdy jsem si řekla, že to zvládnu mít obojí.
+Řekla jsem si, že zvládnu obojí.
 
-Zula jsem boty a šla bosá po betonu — studeném a upřímném, betonu, co o sobě netvrdí, že je čímkoli jiným než betonem — a stoupla si k oknu a dívala se ven a nemusela vědět nic.
+Zula jsem se a přešla bosá k oknu. Beton studil. Dole jeden z kluků konečně ustál to, co se celé odpoledne učil, a ostatní mu zatleskali prkny o zem.
 
 
-## Kapitola čtvrtá: Večeře
+## 5. Večeře
 
 Nela Pokorná byla moje nejstarší pražská kamarádka a jediný člověk, kterému jsem nikdy nemusela nic vysvětlovat.
 
-Potkaly jsme se v prvním zaměstnání — ona grafička, já analytička, dva roky jsme seděly naproti sobě přes open space a nepromluvily, protože jsme obě dělaly hlavou dolů a ani jedna nepředpokládala, že potřebuje víc. Pak si jednoho dne Nela vzala oběd, přisedla si ke mně a řekla: „Ty jíš vždycky sama, ne?" Řekla jsem: „Jo." A ona: „Já taky. Tak jezme spolu." Od té doby jsme jedly spolu.
+Poznaly jsme se v prvním zaměstnání. Ona grafička, já analytička, dva roky jsme seděly naproti sobě přes open space a nepromluvily. Pak si jednou vzala tác, přisedla si a řekla: „Ty jíš vždycky sama, co?" Řekla jsem, že jo. „Já taky. Tak budem jíst samy spolu."
 
-Vypadá jako typ, co má plno přátel a je pořád někam zvaná. Já jako typ s pár kontakty a zálibou v klidu. Ve skutečnosti jsme obě spíš to druhé — spousta kontaktů a hrstka lidí, kterým řekneme pravdu. Na tom to přátelství stálo. A možná proto jsem jí devět let neřekla zdaleka všechno — vedle ní se nedalo lhát, a některé věci jsem ještě nebyla připravená mít venku ani před sebou.
+Vypadá jako někdo, kdo má plno přátel a je pořád někam zvaná. Já vypadám jako někdo s pár kontakty a zálibou v klidu. Ve skutečnosti jsme na tom stejně: spousta známých a hrstka lidí, kterým říkáme pravdu. Na tom to stálo. A možná proto jsem jí za devět let neřekla zdaleka všechno. Vedle Nely se nedalo lhát, a některé věci jsem ještě nechtěla mít venku ani sama před sebou.
 
-Tomáš nás propojil náhodou. Přišel do té žižkovské kavárny, co si pořád hledá jméno, s Nelou — netušil, že ji znám —, podívali se na sebe, pak na mě.
+Tomáš nás spojil omylem. Seděla jsem s Nelou v té žižkovské kavárně, co si potřetí změnila jméno, a on vešel, uviděl mě a zarazil se mezi dveřmi.
 
-„Vy se znáte?" řekla Nela.
+„Vy se znáte?" zeptala se Nela, protože jí neujde nic.
 
 „Jo," řekli jsme oba naráz.
 
-Nela se rozesmála, hlavu zakloněnou, oči jí jiskřily. „Saša, ty znáš fotografa a neřeklas mi to."
+Zaklonila hlavu a rozesmála se. „Saško. Ty znáš fotografa a mně neřekneš ani slovo."
 
 „Neptala ses."
 
-„Já se nikdy neptám. Vím sama." Otočila se k Tomášovi. „A vy? Co o ní víte?"
+„Já se neptám nikdy. Já to vím sama." Otočila se k němu. „A odkud?"
 
-„Loft," řekl Tomáš.
+„Fotil jsem u Saši v loftu," řekl Tomáš. „Má nádhernej prostor v Holešovicích. Bejvalá tiskárna."
 
-„Aha." Nela se na mě podívala tím svým pohledem, co viděl skrz zeď. „Loft."
+Nela se na mě podívala. Trvalo to vteřinu a já v ní stihla zestárnout.
 
-Tomáš zaplatil za všechny tři kávy a po čtvrt hodině odešel, zdvořilý a kousek odtažitý, jak má být člověk, který právě vstoupil do prostoru dvou žen a nechce ho zabrat.
+„Má," řekla. „To má."
 
-„Zajímavý," řekla Nela, když byl pryč. Pak: „Co je to za výraz, co máš v obličeji."
+Tomáš zaplatil všechny tři kávy a za čtvrt hodiny se zvedl, zdvořilý a trochu odtažitý, jako člověk, který vlezl mezi dvě ženské a nechce překážet.
 
-„Žádný výraz."
+„Zajímavej," řekla Nela, když se za ním zavřely dveře. „Co to máš na obličeji?"
 
-„Saško." Dívala se na mě tím způsobem, co jsem znala devět let. *Vím víc, než říkáš, a mám čas.* „Ty se mnou nemusíš mluvit. Ale nelži mi. To mě uráží."
+„Nic."
 
-Nelhala jsem jí. Jen jsem mlčela. To u Nely platilo za přiznání a ona ho přijala bez doptávání, což byl celý důvod, proč jsem ji měla radši než kohokoli na světě.
+„Saško." Dívala se na mě pohledem, který znám devět let. Vím víc, než říkáš, a mám čas. „Nemusíš mi nic vykládat. Ale nelži mi do očí, to mě uráží." Zamíchala si kávu. „A tomu klukovi klidně říkej, že je tvůj. Mně je to fuk. Jen aby ses do toho nezamotala sama."
+
+Mlčela jsem. U Nely to vždycky platilo za přiznání a ona se nikdy nedoptávala. Byl to hlavní důvod, proč jsem ji měla ráda víc než kohokoli jiného.
 
 ---
 
 Vítka jsem poznala taky přes ni.
 
-„Jde se jíst," řekla jednou u oběda. „Nový bistro na Letné. Kámoš tam vaří."
+„Dneska se jde jíst," oznámila mi jednou v poledne. „Na Letnou. Vaří tam kámoš."
 
-Bistro bylo malé — osm stolů, otevřená kuchyně za nízkým pultem, holé světlé stěny a jedna celá skleněná stěna do ulice. Venku ještě svítil ten jarní soumrak sedmé hodiny a přes sklo bylo vidět chodce. Akvárium. Lidi uvnitř a venku se navzájem pozorují.
+Bistro mělo osm stolů, nízký pult, za kterým byla vidět kuchyň, a jednu stěnu celou ze skla. Venku byl dlouhý květnový soumrak a kolem chodili lidi se psy. Akvárium, ve kterém se dívají obě strany.
 
-Vítek byl ten v kuchyni. Velký — ne tlustý, prostě velký, přes devadesát kilo, sto pětaosmdesát, čtyřicátník, co o tělo pečuje prací víc než posilovnou. Vařil beze spěchu, bez jediného zbytečného pohybu, jako člověk, který ví, kam patří jeho ruce. Sledovala jsem ty ruce přes pult dýl, než bylo nutné. Velké, klidné, jisté. Napadlo mě, jaké by bylo mít je na sobě. Ještě před rokem bych se za tu myšlenku styděla; teď jsem ji jen zaregistrovala a nechala projít.
+Vítek byl ten u plotny. Velký. Ne tlustý, prostě velký, metr pětaosmdesát, přes devadesát kilo, čtyřicátník, kterého drží pohromadě práce a ne posilovna. Vařil beze spěchu a bez jediného pohybu navíc. Dívala jsem se mu přes pult na ruce déle, než bylo nutné. Velké, klidné, popálené na hřbetech. Napadlo mě, jaké by bylo mít je na sobě. Před rokem bych se za tu myšlenku styděla. Teď jsem ji vzala na vědomí a nechala projít.
 
-Přišel k nám po jídle, utřel ruce do utěrky.
+Po jídle přišel ke stolu a utíral si dlaně do zástěry.
 
-„Jaký?" zeptal se Nely. Tiše. Otázka člověka, kterému na odpovědi záleží.
+„Tak co?" zeptal se Nely. Potichu, jako se ptá člověk, kterému na odpovědi záleží.
 
-„Skvělý. Saša, tohle je Vítek. Známe se od základky."
+„Výborný. Ta šťáva k tomu králíkovi je sprostá. Vítku, tohle je Saša. Sašo, Vítek. Známe se od základky, seděl za mnou a opisoval."
 
-„Vy jste ta s loftem v Holešovicích," řekl ke mně. „Nela říkala. Že tam jste sama. Že je to dobré místo."
+„Matiku. Jenom matiku." Podal mi ruku, moje se v ní ztratila. „Vy ste ta, co chodí do Irenina loftu. Nela říkala."
 
-„Je."
+„Jo."
 
-„Jak dlouho?"
+„Dobrý místo. Byl jsem tam jednou stěhovat piáno. Do čtvrtýho patra, bez výtahu." Zavrtěl hlavou. „Irena nám pak uvařila guláš a ten byl horší než to piáno."
 
-„Půl roku."
-
-Přikývl. Mluvil málo a bez výplně — ne ze zdrženlivosti, prostě nepotřeboval zaplňovat ticho. Zmínil děti: Matyáš, dvanáct, atletika a fotbal, pořád se nemůže rozhodnout; Ema, devět, kreslí fialovými pastelkami mapu města, co neexistuje, a dělá to už tři týdny. Řekl to s hrdostí, kterou nezakrýval. Zmínil, že je rozvedený. Věcně, bez příběhu okolo.
+Mluvil málo a nikam nespěchal. Zmínil děti: Matyáš, dvanáct, se nemůže rozhodnout mezi atletikou a fotbalem, Ema, devět, už třetí týden kreslí fialovými pastelkami mapu města, které neexistuje. Řekl to s pýchou a neschovával ji. Že je rozvedený, řekl jednou větou.
 
 „Proč jste začal vařit?" zeptala jsem se.
 
-„Babička. Pak škola, pak roky, kdy jsem to pálil a přesoloval." Naklonil se na opěradlo. „A protože v kuchyni se nedá kecat. Buď to je dobrý, nebo není. Nikoho neukecáš, ani sám sebe." Pokrčil rameny. „Mně to tak vyhovuje."
+„Babička. Pak učňák, pak deset let, kdy jsem všechno přesolil." Opřel se dlaněmi o opěradlo židle. „A protože v kuchyni se nedá kecat. Pošlete talíř a buď je to dobrý, nebo není. Nikoho neukecáte." Podíval se na Nelu. „Ani ji."
 
-To se mi líbilo víc, než kdyby filozofoval.
+„Mě nejmíň," řekla Nela.
 
 ---
 
-O čtrnáct dní později Nela ve čtvrtek zrušila: *Promiň, Terka. Nemůžu.* Terka byla Nelin průběžný nouzový stav — žena ze studií, vztah na pomezí přátelství a něčeho, co nefungovalo a nešlo ukončit.
+Za čtrnáct dní jsme tam měly jít znova a Nela to ve čtvrtek odpoledne zrušila. *Sorry. Terka. Nemůžu.*
 
-Napsala jsem Vítkovi, číslo jsem měla od Nely. *Nela nemůže. Půjdu sama, jestli vám to nevadí.*
+Terka byla Nelin trvalý nouzový stav, ženská ze studií v Brně. Něco mezi přátelstvím a vztahem, co nefungovalo a nešlo ukončit.
 
-*Nevadí. Ale dneska vařím, takže buď restaurace, nebo to uvařím u vás v loftu.*
+Napsala jsem Vítkovi, číslo jsem měla od Nely. *Nela nemůže. Přišla bych sama, jestli vám to nevadí.*
 
-Nechala jsem tu zprávu chvíli ležet. Věděla jsem, co znamená pustit dalšího chlapa do loftu. Věděla jsem to a stejně jsem napsala:
+*Nevadí. Jenže já mám dneska volno. Buď půjdem někam, kde vaří někdo horší, nebo vám uvařím já. Máte v tom loftu plotnu?*
 
-*Loft.*
+Nechala jsem tu zprávu chvíli ležet. Věděla jsem, co znamená pustit tam dalšího chlapa.
 
-Přišel v šest se dvěma taškami — v jedné prkýnko (tvrdý sýr, měkký, kozí; tenká šunka; olivy v oleji; kváskový žitný chléb s vlašskými ořechy; olej v lahvičce), v druhé věci na vaření. V cizí kuchyni se pohyboval, jako by ji znal — lednice, skříňka, věci na pult.
+*Dvě. Jedna netopí.*
 
-„Kde máte cedník?"
+*Jedna stačí.*
 
-„Skříňka vlevo."
+Přišel v šest se dvěma taškami. V jedné prkénko a na něm, v papíru, tři sýry, šunka nakrájená tak tence, že se dalo skrz ni číst, olivy, žitný chleba s ořechy. V druhé věci na vaření. V cizí kuchyni se pohyboval, jako by ji znal.
 
-Vařil a já seděla na parapetu, dívala se na Holešovice a mluvili jsme o tom, co bylo zrovna v místnosti: počasí, staré topení, jeho děti, Emina nedokončená mapa. Bylo to snadné. Žádné plnění ticha. A pod tím vším šuměl ten spodní proud, který jsme oba slyšeli a oba zatím nechávali být.
+„Cedník?"
 
-Prkýnko jsme snědli na podlaze, víno pili z hrnků, protože jsem zapomněla v loftu sklenice.
+„Skříňka vlevo. Asi."
 
-„To je kreativní," řekl a koukal na hrnek.
+Byl tam. Vařil a já seděla na parapetu a mluvili jsme o tom, co bylo zrovna po ruce: o starém topení, o Emině mapě, na které přibyla řeka. Bylo to snadné. Pod tím šumělo něco, co jsme slyšeli oba a oba to zatím nechávali být.
 
-„Promiňte."
+Jedli jsme na podlaze. Víno jsem nalila do hrnků.
 
-„Ne. Mám to radši. Ze skla se pije formálně." Ukousl chleba. „A já nemám rád formální."
+„Sklenice nemáte."
 
-Chléb byl těžký, voňavý, s tou lehkou ořechovou hořkostí. Sýr zralý. Všechno na svém místě, ničeho moc, ničeho málo.
+„Nemám. Promiňte."
 
-Pak, mezi dvěma doušky, se zeptal úplně rovně, bez náběhu: „Jakej byl tvůj nejlepší sex?"
+„Neomlouvejte se. Ze skla se člověk chová." Ukousl chleba. „Já to nemám rád, chovat se."
 
-Přestala jsem krájet sýr.
+Chleba byl těžký a trochu nahořklý od ořechů. Sýr zralý tak akorát. Vařil, jak mluvil.
 
-Nedíval se na mě. Díval se na prkýnko. Nebyl to flirt ani útok — prostě chtěl vědět a zeptal se.
+Potom, mezi dvěma doušky, bez jakéhokoli nájezdu: „Jakej byl tvůj nejlepší sex?"
 
-„To je hodně přímý dotaz," řekla jsem.
+Přestala jsem krájet.
 
-„Jo. Z čistýho zájmu. Nemusíš odpovědět."
+Nedíval se na mě, díval se na prkénko. Neznělo to jako flirt. Zeptal se tak, jak se předtím ptal na cedník.
 
-Přemýšlela jsem dýl, než jsem čekala. Devět let Martina. David. Tomáš.
+„To je dost napřímo."
 
-„Nedávno," řekla jsem nakonec. „Tady. Ne že by byl technicky nejlepší. Ale poprvé za roky jsem u toho byla celá. Nemyslela jsem na nic jiného."
+„Je. Nemusíš na to nic říkat."
 
-Přikývl. „Dobrá odpověď."
+Přemýšlela jsem déle, než jsem čekala. Devět let Martina. David. Tomáš.
+
+„Nedávno," řekla jsem. „Tady. Poprvý po hrozně dlouhý době jsem u toho nemyslela na nic jinýho."
+
+Přikývl. „To beru."
 
 „A tvůj?"
 
-Uvažoval ještě dýl. „S ex-ženou. Rok před rozvodem. Oba jsme věděli, že to jde do kytek — bez výčitek, prostě to tak bylo. A jednou jsme se sebrali a jeli přes noc k Jadranu. Úplná blbost, časově nesmysl. A tam jsme spolu spali a bylo to takový… rozloučení. Ne smutný. Spíš že tomu druhýmu fakt přeješ, aby měl dobře." Díval se do hrnku. „To se podruhý moc nepoštěstí."
+Točil hrnkem. „S Lenkou. S bejvalou ženou, rok před rozvodem. Už jsme oba věděli, že je to v háji. A jednou jsme se sebrali, děti k babičce, a jeli přes noc k moři do Chorvatska. Úplná kravina, šestnáct hodin v autě kvůli jedný noci. A tam jsme spolu spali a bylo to…" Hledal slovo a nenašel ho. „No. Jako když někomu vaříš naposled a dáš si záležet."
 
-„To není smutný," řekla jsem. „To je vzácný. Spát s někým, kdo přesně ví, co se děje, a ty taky. Bez přetvářky, bez plánů na potom."
+„To zní smutně."
 
-Zvedl ke mně oči. Dlouho se na mě díval, beze spěchu, jako se díval na všechno.
+„Nebylo. Až potom."
 
-„Co chceš dneska večer?" zeptal se.
+Zvedl ke mně oči a díval se dlouho, jako se díval na všechno.
 
-Položila jsem nůž. „Nevím to úplně přesně. Ale myslím, že to sem patří."
+„Co chceš dneska večer ty?"
 
-„To mi stačí." Posunul se ke mně. „Ale chci to slyšet pořádně. Až budeš chtít, abych přestal, řekneš stop a já přestanu. Nemusíš nic vysvětlovat. Jasný?"
+Položila jsem nůž. „Úplně přesně to nevím. Ale patří to sem."
 
-„Jasný," řekla jsem. A to ujištění zahřálo víc než dotek.
+„To mi stačí." Posunul se blíž. Byl cítit kuchyní, máslem a tymiánem. „Jednu věc chci mít jasnou předem. Když budeš chtít, abych přestal, řekneš stop a já přestanu. Nemusíš říkat proč. Platí?"
+
+„Platí."
+
+To ujištění mě zahřálo víc než ruka, kterou mi položil na koleno.
 
 ---
 
-Sex s Vítkem byl jiný než s Tomášem.
+Tomáš mě otevíral tím, jak se díval. Vítek váhou. Byl velký a pomalý a nebyla to technika, byl tak prostě postavený, tělo, které nikam nespěchá, protože ví, že dojde.
 
-Tomáš mě otevíral pohledem, vším tím viděním. Vítek mě otevíral váhou. Byl velký a pomalý a dělal věci širokými, plnými pohyby, bez jediného gesta navíc, a ta pomalost nebyla technika, prostě tak byl postavený, tělo, co nikam nespěchá, protože ví, že dojde.
+Svlékal mě vsedě a u každého kusu se zastavil a díval se a sahal, jako by ochutnával. Položil mě na deku a klekl si nade mě. Připadala jsem si pod ním drobná, což se mi nestává, a chtěla jsem to. Vzal mě do pusy bez jakéhokoli kroužení, prostě se do mě zabořil, jazykem naširoko, paže zaklesnuté pod mými stehny tak, že jsem se nemohla zvednout ani uhnout. Udělala jsem se dřív, než jsem čekala, a nahlas. Nezvedl hlavu. Jedl mě dál stejným tempem a druhý orgasmus vyrostl z prvního skoro bez pauzy.
 
-Svlékl mě vsedě, beze spěchu, velkýma rukama, a u každého kusu se na chvíli zastavil a jen se díval a sahal, jako by mě ochutnával očima a dlaněmi zároveň. Položil mě na deku a klekl si nade mnou, obrovský, a já jsem si pod tou váhou připadala drobná tak, jak jsem se dlouho necítila, a chtěla jsem to. Vzal mě do úst pomalu a důkladně, žádné kroužení podle návodu jako u Davida — prostě se do mě zabořil jazykem, širokým, plochým, ruce zaklesnuté pod mýma stehnama, a držel mě tak, že jsem se nemohla zvednout ani odtáhnout, a já jsem se mu udělala do pusy dřív, než jsem to čekala, hlasitě, a on nezvedl hlavu, lízal dál tím samým klidným tempem, jako by mě jedl, a druhý orgasmus mi z toho prvního přerostl skoro bez pauzy.
+Potom se zvedl, otřel si pusu hřbetem ruky a položil mi dlaň na krk.
 
-Pak se zvedl, otřel si ústa hřbetem ruky, a položil mi dlaň na hrdlo.
+Pevně. Celou vahou té ruky, palec a prsty po stranách, na průdušnici nic. Pod mýdlem byl na ní ještě cítit česnek. Stáhlo mě to k podlaze jako závaží.
 
-Pevně. Ne agresivně — pevně, plnou vahou té velké ruky, palec a prsty na stranách krku, ne na průdušnici. Cítila jsem na té dlani ještě česnek z té šťávy, slabě, pod mýdlem. A celé tělo mi to stáhlo dolů, do podlahy.
-
-„Pusť to," řekl.
+„Pusť to."
 
 „Co?"
 
-„Cokoliv držíš." Díval se mi do očí, ne na tělo, na mě. „Pořád něco svíráš. Já to na tobě vidím od bistra. Pusť to."
+„To, co držíš." Díval se mi do očí. „Pořád něco svíráš. Vidím to na tobě od bistra. Pusť to."
 
-Nevěděla jsem, co držím. Ale pod tou rukou na hrdle, pod tou váhou, jsem to zkusila pustit. Vešel do mě zároveň, jednou pomalou, plnou ranou, celý, a byl velký tak, že mě to na vteřinu zabolelo a hned nato zaplavilo, a já jsem zaúpěla a on se na vteřinu zastavil.
+Nevěděla jsem, co držím. Ale pod tou rukou jsem to zkusila. Vešel do mě v tu samou chvíli, pomalu a celý, a byl velký tak, že to na vteřinu zabolelo. Zasykla jsem a on se zastavil.
 
 „Dobrý?"
 
-„Jo. Bože. Nepřestávej."
+„Jo. Nepřestávej."
 
-Přirážel pomalu a hluboko, celou vahou, dlaň pořád na mém hrdle, druhou rukou pod mým zadkem, naklápěl si mě, jak potřeboval, a já jsem byla úplně v jeho moci a nikdy jsem se necítila bezpečněji. Sprostá slova z něj padala prostě, bez pózy: *takhle, jo… nech mě tam… cítíš, jak seš plná?… hodná holka, pusť to ke mně.* Žádná poezie. Kuchařská přímost, a právě ta mě rozkládala — že mě bere, jako se bere chleba do ruky, samozřejmě, beze studu.
+Přirážel pomalu a hluboko, dlaň pořád na mém krku, druhou ruku pod mým zadkem, a nakláněl si mě, jak potřeboval. Byla jsem úplně v jeho moci a nikdy jsem se necítila bezpečněji. Mluvil u toho, potichu a sprostě, bez pózy: *takhle, jo. Nech mě tam. Cítíš, jak seš plná? Hodná. Pusť to ke mně.* Žádná poezie. Bral mě, jako se bere do ruky chleba, a právě to mě rozkládalo.
 
-Třetí orgasmus přišel z hloubky, ke které David nedosáhl. Chyběla mu ta klidná, těžká pozornost. Sevřela jsem se kolem něj, vydala zvuk hlubší, než jsem od sebe čekala — slyšela jsem se jako cizí nahrávku, *takový zvuk já dělám?* —, a on přidal, naposled, a udělal se ve mně s tlumeným zařváním do mého ramene a celou tou vahou mě přitiskl k podlaze, a já jsem pod ním ležela rozmáčknutá a rozbitá a poprvé za hrozně dlouho úplně klidná.
+Třetí orgasmus přišel z místa, o kterém jsem nevěděla. Vydala jsem zvuk hlubší, než jaký znám. Slyšela jsem se jako cizí nahrávku: tohle jsem já? Vítek přidal, naposled, a udělal se s obličejem v mém rameni a celou vahou mě přimáčkl k zemi. Ležela jsem pod ním rozmačkaná a po hrozně dlouhé době úplně klidná.
 
-Pak chvíli jen tlukot ve spáncích a chladný pramínek potu po žebru.
+Chvíli jen tep ve spáncích a pramínek potu, který mi stékal po žebrech a studil.
 
-A pak zaklepal někdo na dveře.
+Potom někdo zaklepal.
 
 ---
 
-Koukla jsem na Vítka. Zvedl se, sáhl po tričku. „Chceš otevřít?"
+Vítek se zvedl a sáhl po tričku. „Čekáš někoho?"
 
-„Moc ne."
+„Ne."
 
-Zaklepalo znovu. Vstala jsem, deku kolem sebe, šla ke dveřím.
+Zaklepalo to znova. Omotala jsem se dekou a šla otevřít.
 
-Adam. V tílku, vlasy rozcuchané, škrábal se na zátylku, ostýchavý.
+Adam. V tílku, rozcuchaný, drbal se vzadu na krku.
 
-„Promiňte. Slyšel jsem zvuky a nevěděl jsem, jestli… jestli jste v pohodě."
+„Dobrej. Sorry. Já jen, že jsem slyšel… no. Něco. A nevěděl jsem, jestli jste v pohodě."
 
-„Jsem v pohodě," řekla jsem.
+„Jsem v pohodě."
 
-Podíval se za mě, kde na podlaze seděl Vítek v tričku. Adamův výraz se nezměnil — žádná zvědavost, žádný stud. Prostě přijal, co viděl. „Dobrý. Jen jsem chtěl vědět, že je všechno okay."
+Podíval se mi přes rameno, kde na zemi seděl Vítek a přetahoval si tričko přes hlavu. Adamovi zrudly uši až ke špičkám. „Aha. Jo. Tak to jo." Udělal krok dozadu. „Tak dobrou. Pardon."
 
-„Díky," řekla jsem, a myslela jsem to.
+„Adame."
 
-Odešel tiše. Zavřela jsem a otočila se. Stála jsem zabalená v dece, právě protažená cizím chlapem, a nečekala na sebe žádný stud.
+Otočil se.
 
-„Dobrej soused," řekl Vítek.
+„Díky, žes přišel."
 
-„Jo. Dobrej soused."
+Kývl, pořád rudý, a seběhl schody po dvou.
 
-Lehla jsem si k němu zpátky na deku a on mi položil tu velkou ruku na bok a nechal ji tam ležet, těžkou a klidnou. Spala jsem v loftu poprvé v noci. Neplánovala jsem to, samo to vyšlo. Ráno mě probudily popelářské vozy, ta rytmická hydraulika. Vítek spal na boku, ruku pořád na mém boku, klidný tak, jak se velký člověk dokáže uložit.
+Zavřela jsem. Stála jsem zabalená v dece, čerstvě po cizím chlapovi, načapaná sousedem, a čekala na stud. Nepřišel.
 
-Vstala jsem tiše a šla k oknu. Holešovice se probouzely, vzduch byl ještě čistý. Kabel v rohu měl v té rané hodině barvu — oranžovozlatou, jako čaj nalitý do bílého hrnku.
+„Hodnej kluk," řekl Vítek.
 
-*Tohle je jiné,* pomyslela jsem si. Měla jsem teď dva muže a každý mi dával něco, co ten druhý ne, a ještě jsem nevěděla, co s tím udělám. A poprvé za celý ten rok mi to nevědět nepřipadalo jako chyba ve výpočtu.
+„Jo."
+
+„Přišel by s pánvičkou, kdyby musel."
+
+Lehla jsem si k němu zpátky. Položil mi ruku na bok a nechal ji tam, těžkou a teplou. Spala jsem v loftu poprvé celou noc. Neplánovala jsem to.
+
+Ráno mě vzbudili popeláři. Vítek ležel na boku, ruku pořád na mně, a spal, jak spí velcí lidé, celou plochou. Vyprostila jsem se a šla k oknu. Vzduch byl ještě čistý. V rohu svítilo první slunce na kabel a měl barvu čaje v bílém hrnku.
+
+Měla jsem teď dva muže, každý mi dával něco, co ten druhý neuměl, a nevěděla jsem, co s tím udělám. Poprvé za ten rok mi to nevědět nepřipadalo jako chyba ve vzorci.
 
 
-## Kapitola pátá: Trojúhelník
+## 6. Trojúhelník
 
-Ta myšlenka přišla v pondělí ráno ve sprše — jako rovnice, co se přes víkend potichu dopočítala sama a jen mi předhodila výsledek.
+Přišlo to v pondělí ráno ve sprše, jako výsledek, který se přes víkend dopočítal sám.
 
-Měla jsem dva muže a každý mi dával něco jiného.
+Tomáš se na mě díval tak, že jsem u toho musela být celá. Vítek mě držel tak, že jsem se měla o co opřít. Stála jsem pod horkou vodou, mydlila si stehna a v hlavě se mi bez ptaní složil obraz, ze kterého se mi stáhlo břicho tak prudce, že jsem se opřela čelem o kachličky: oba. Najednou. Já mezi nimi.
 
-Tomáš mi dával přítomnost — to vidění, ten způsob, jak mě otevíral pohledem, až jsem se cítila celá. Vítek mi dával tíhu — pevný bod, ke kterému se dalo pustit. A já jsem stála pod horkou vodou a hladila si stehna mýdlem a v hlavě se mi sám od sebe složil obraz, ze kterého se mi stáhl podbřišek tak prudce, že jsem se musela opřít čelem o kachličky: oba. Najednou. Já mezi nimi.
+Přestala jsem na to myslet, protože to bylo šílené. Potom jsem přestala přestávat. Vydržela jsem do oběda.
 
-Přestala jsem na to myslet, protože to bylo bláznivý. Pak jsem přestala přestávat, protože bláznivý nebláznivý, ta myšlenka tam byla a nehnula se. Já jsem vydržela do oběda.
+Napsala jsem Nele. *Mám divnou otázku.*
 
-Napsala jsem Nele. *Mám na tebe divnou otázku.*
+*Jenom divnou?*
 
-Odepsala hned: *Jen divnou?*
+*Přemýšlím o trojce. Vítek a Tomáš. A já.*
 
-*Uvažuju o trojce. Vítek a Tomáš. Já mezi nima.*
-
-Ticho. Delší než Nelino obvyklé, které bývá kratší než u jiných lidí. Pak: *Saško. To je víc než divná otázka. A vědí o sobě?*
+Odmlčela se. Nela se neodmlčuje. *Saško. Vědí o sobě?*
 
 *Ne.*
 
-*Takže jsi to neřekla ani jednomu a říkáš to místo toho mně.*
+*Takže jsi to neřekla ani jednomu z nich a řekla jsi to mně.*
 
 *Jo.*
 
-*Okay.* Pauza. *Řeknu ti tři věci. Jestli je to blbej nápad: není. Jestli je to možný, nevím — to závisí na chlapech víc než na tobě. A jestli to chceš, to víš ty líp než já. Ale Saško —* další pauza *— ty se mě neptáš na dovolení. Ptáš se, jestli nejsi blázen. Nejsi. Běž do toho s otevřeným hledím nebo vůbec.*
+*Dobře. Hele. Blbej nápad to není. Jestli to jde, nevím, to záleží na nich. A jestli to chceš, víš sama. Ale ty se mě neptáš na svolení, ty se ptáš, jestli ti nepřeskočilo. Nepřeskočilo. Jen jim to řekni celý. Ne půlku.*
 
-Zavřela jsem telefon. Měla pravdu, jako vždycky. Nešlo o sex — nebo nešlo jen o sex. Šlo o to, jestli se dá mít víc věcí naráz, aniž by jedna vylučovala druhou. Účetní otázka: lze sečíst položky z různých kategorií? Lze. Podmínkou je správné zařazení. Jenže lidi nejsou položky. To jsem věděla a stejně to zkusila spočítat.
+Položila jsem telefon vedle klávesnice. O sex šlo jen napůl. Šlo o to, jestli se dá mít víc věcí naráz, aniž jedna zruší druhou. Účetní otázka: dají se sečíst položky z různých kategorií? Dají, když je správně zařadíte.
+
+Jenže lidi nejsou položky. Věděla jsem to a počítala jsem dál.
 
 ---
 
-Vítkovi jsem zavolala, ne psala — tohle se píše špatně.
+Vítkovi jsem zavolala. Tohle se nepíše.
 
-„Mám otázku," řekla jsem. „Nestandardní."
+„Mám otázku. Nestandardní."
 
-„Poslouchám."
+„Povídej."
 
-„Tomáš Brejcha. Fotograf, jednatřicet. Spím s ním. A chtěla bych vědět, jestli bys byl ochotnej se se mnou a s ním sejít. V loftu. Najednou."
+„Spím ještě s jedním člověkem. Tomáš, fotograf, jednatřicet. A chtěla bych vědět, jestli bys byl ochotnej sejít se s náma oběma. V loftu. Najednou."
 
-Ticho. Ne zamítavé — přemýšlivé, to jeho.
+Ticho. Slyšela jsem za ním kuchyň, digestoř a někoho, kdo volal čísla stolů.
 
-„Budu potřebovat den," řekl.
+„Dej mi den."
 
-„Jasně."
+Druhý den zavolal sám, v sedm ráno, cestou z tržnice.
 
-Druhý den zavolal sám. Žádné okolky.
+„Jestli do toho půjdem, tak pomalu. Hodně gelu. Gumy, a měnit je mezi vším, nechci si nic odnýst a ty taky ne. A když kdokoli z nás tří řekne stop, je stop. Nikdo se neptá proč a nikdo se neurazí. Bereš?"
 
-„Když do toho půjdem, tak pomalu," řekl. „Hodně lubrikantu. Kondomy, a měnit je mezi… mezi vším. Já se nechci podělit o nic, co se přenáší, a ty taky ne. A jestli kdokoliv z nás tří řekne stop, je stop. Bez vysvětlování, bez urážky. Souhlasíš?"
+„Beru."
 
-„Souhlasím."
-
-„A Tomáš ví?"
+„On to ví?"
 
 „Ještě ne. Volám napřed tobě."
 
-„Tak zavolej jemu. A Saško — jestli to děláš proto, že nevíš, kterýho z nás chceš, tak to nedělej. Tohle se nedělá místo rozhodnutí. Dělá se to, jen když chceš přesně tohle."
+„Tak mu zavolej. A Sašo." Slyšela jsem, jak pokládá bednu. „Jestli to chceš proto, že si mezi náma neumíš vybrat, tak to nedělej. Tohle není místo rozhodnutí. To se dělá, když člověk chce přesně tohle a nic jinýho."
 
-Chvíli jsem mlčela, protože se trefil přesně doprostřed věci, kterou jsem si sama nepřiznala. „Chci přesně tohle," řekla jsem. A bylo to poprvé za celý ten hovor úplně pravda.
+Chvíli jsem mlčela, protože se trefil do věci, kterou jsem si nepřiznala. Zkusila jsem si ji přiznat teď, rychle, s telefonem u ucha.
 
-Tomášovi jsem napsala — jemu se psalo líp, protože jsem nevěděla, jak mu to říct nahlas. *Vítek je kuchař, čtyřicet, spím s ním. Chtěla bych, abyste se se mnou sešli. V loftu. Najednou.*
+„Chci přesně tohle."
 
-Ticho. Dlouhé. Pak: *Ano. V pátek?*
+Tomášovi jsem napsala. Nevěděla jsem, jak mu to říct nahlas. *Spím ještě s jedním mužem. Vítek, kuchař, čtyřicet. Chtěla bych vás oba. V loftu, najednou. Ví o tom a souhlasí.*
+
+Dlouho nic. Potom: *Jo. V pátek?*
 
 *V pátek.*
 
-A za půl minuty ještě jedna zpráva: *Pro tebe cokoliv. To bys měla vědět.*
+A za půl minuty ještě: *Pro tebe cokoli.*
+
+Četla jsem to jako laskavost. Měla jsem to číst pozorněji.
 
 ---
 
-Tomáš přišel první. Přinesl tři červená jablka v papírovém sáčku a položil je na pult beze slova.
+Tomáš přišel první. V papírovém sáčku měl tři červená jablka a položil je na pult.
 
-„Víno by tě otupilo," řekl. „Jablka tě probudí."
+„Po víně bys byla napůl pryč," řekl. „Po jablku jsi tady."
 
-Vítek dorazil o deset minut později. Nevěděl, jestli má jen přijít, a tak zazvonil. Otevřela jsem a stáli jsme tři v loftu. Dva muži, kteří se neznají, ve stejné místnosti kvůli jedné ženě.
+Vítek dorazil o deset minut později a zazvonil, i když bylo odemčeno. Stáli jsme v loftu tři. Dva muži, co se nikdy neviděli, a mezi nimi já v šatech, které jsem si oblékla proto, že se dají sundat jedním pohybem.
 
-Kývli na sebe. Podali si ruku, krátce. Pak Vítek nakousl jedno z těch jablek, šťáva mu zůstala na palci. „Dobrý jablko," řekl.
+Podali si ruce. Vítek vzal ze sáčku jablko, otřel ho o tričko a kousl.
 
-Tomáš se na něj klidně podíval. „Jo."
+„Dobrý. Odkud?"
 
-A nějak to stačilo. Tomáš řekl, ke mně, ale tak, aby to slyšel i Vítek: „Dneska žádnej foťák. Nechci hledáček. Chci bejt tady."
+„Z trhu na Jiřáku. Ta paní s dodávkou."
 
-„Jo," řekla jsem.
+„Tu znám. Bere od ní půlka Letný."
 
-Sedli jsme si na deku. Nalila jsem každému prst vína do hrnku. A pak jsem to celé otevřela já, protože to bylo moje a oni čekali, až řeknu kdy.
+A tím to nějak povolilo. Sedli jsme si na deku. Nalila jsem každému prst vína do hrnku, víc ne. Tomáš postavil batoh ke dveřím, zipem ke zdi, a řekl spíš mně, ale tak, aby to slyšel i Vítek: „Foťák zůstal doma."
 
-Svlékla jsem napřed je oba, vědomě, pomalu, knoflík po knoflíku, zip po zipu. Dvě těla, dvě úplně jiné přítomnosti — Tomáš štíhlý, ostře řezaný, samé vidění; Vítek velký, klidný. Pak svlékli oni mě, čtyři ruce, a já jsem stála mezi nimi a nechala se otevřít. Nepočítala jsem už nic.
+Potom se oba podívali na mě. Bylo to moje a čekali, až řeknu kdy.
 
-Začali jsme pomalu, jak Vítek slíbil. Vítek si mě přitáhl zezadu, dlaň té velké ruky na hrdle, ústa na zátylku, a já jsem cítila celou jeho váhu za sebou jako stěnu, ke které se dá opřít. Tomáš klekl přede mě a vzal mě do úst, zvedl ke mně ty zelené oči, a já jsem měla jednoho v hloubce pohledu a druhého v tíze za zády a mezi tím sebe, otevřenou z obou stran. Vítkovy prsty ve mně, Tomášův jazyk na mně, a já jsem se udělala mezi nimi rychle a hlasitě a vůbec mě nenapadlo se ztišit.
+Svlékla jsem nejdřív je. Pomalu, knoflík po knoflíku, zip po zipu. Tomáš štíhlý a ostrý, klíční kosti jako ramínko. Vítek široký, chlupatý na prsou, s jizvou po slepáku. Potom svlékli oni mě. Čtyři ruce. Stála jsem mezi nimi a přestala počítat.
 
-Vyměnili se beze slova, plynule. Kondomy se měnily tiše, bez přerušení proudu. Jednou, když Vítek sahal pro další, jsem ucítila, jak mi na bedrech chladne otisk jeho mokré dlaně. Vůně dvou různých chlapů na mně zároveň, dva pachy, co k sobě nepatří a oba byly moje. Tomáš mě vzal zepředu, díval se mi do očí a nedovolil mi je zavřít — *koukej na mě, zůstaň* — a Vítek se sklonil a bral mě ústy a tou velkou rukou mě držel, a já jsem přestala vědět, kde končí jeden a začíná druhý, a přestala jsem vědět i kde končím já.
+Začali jsme pomalu, jak Vítek chtěl. Přitáhl si mě zády k sobě, dlaň na mém krku, ústa na zátylku, a cítila jsem ho za sebou jako zeď. Tomáš si klekl přede mě, vzal mě do pusy a zvedl ke mně oči. Jednoho jsem měla v pohledu a druhého za zády, Vítkovy prsty v sobě a Tomášův jazyk na sobě. Udělala jsem se rychle a hlasitě a kolena mi povolila; Vítek mě podržel.
 
-A pak jsem brečela.
+Vyměnili se beze slova. Fólie od kondomů šustila do ticha a nikdo se tomu nesmál, i když jednou to Tomášovi vyklouzlo z prstů a zaklel. Když Vítek sahal pro další, chladl mi na bedrech otisk jeho mokré dlaně. Byli na mně cítit oba, dva pachy, které k sobě nepatřily. Tomáš do mě vešel zepředu a díval se mi do očí, *koukej na mě, zůstaň*, a Vítek mě zezadu držel tou velkou rukou a druhou měl mezi mýma nohama. Přestala jsem vědět, kde končí jeden a začíná druhý. Chvíli jsem nevěděla ani, kde končím já.
 
-Ne ze smutku, ne z bolesti. Z toho, že tělo a hlava poprvé mluvily naráz, ve stejnou vteřinu. Vítek mi zajel rukou do vlasů: *jsi tady.* Tomáš zabořil tvář do mého ramene: *jsem tady.* Tři dechy v různých rytmech, co se pomalu slaďovaly. Drželi mě z obou stran a nechali mě plakat a ani jeden neuhnul.
+Potom jsem brečela.
 
-Pak ticho. Tři lidi na dece, lepkaví a propletení.
+Vítek mi zajel prsty do vlasů. Tomáš mi zabořil obličej do ramene. Tři dechy, každý jinak rychlý, a pomalu se srovnávaly. Drželi mě z obou stran, nechali mě plakat a ani jeden neuhnul.
+
+Leželi jsme na dece, zpocení a zamotaní do sebe. Vítek mi podal jablko. Bylo kyselé a studené a nikdy mi nic tak nechutnalo.
 
 ---
 
-Tomáš vstal první a oblékl se. Vítek ležel na zádech a koukal do stropu tím způsobem člověka, co přemýšlí, ale nepospíchá s myšlenkami.
+Tomáš vstal první a oblékal se zády k nám. Vítek ležel a díval se do stropu.
 
 „Musím ti něco říct," řekl Tomáš.
 
-Stál u pultu a díval se na ta jablka — zbyla dvě.
+Stál u pultu a díval se na sáček. Zbylo v něm jedno jablko.
 
-„Já jsem se zamiloval." Řekl to rovně, bez dramatu. „Vím, že to není součást dohody. Nic nečekám. Ale nemohl jsem to neříct, protože by to tady leželo nevyřčený, a to je horší."
+„Já jsem se do tebe zamiloval." Řekl to rovně, jako když se hlásí závada. „Vím, že o tomhle dohoda nebyla. Nic po tobě nechci. Jen jsem to nemoh neříct, protože by to tu pak leželo a bylo by to horší."
 
-Ticho. Vítek se nepohnul, jen zavřel oči, a já jsem poznala, že to věděl, možná dřív než já.
+Vítek se nepohnul. Jen zavřel oči. Poznala jsem na něm, že to věděl dřív než já.
 
-„Tomáši—"
+„Tomáši…"
 
-„Počkej. Nemusíš nic říkat. Vážně." Usmál se, smutně. „Potřebuju pár tejdnů. Aby se to usadilo. Pak se ozvu."
+„Ne, počkej. Nic neříkej. Fakt." Usmál se a nevyšlo mu to. „Potřebuju pár tejdnů. Aby si to sedlo. Pak se ozvu."
 
-Byla jsem mu vděčná, že mě nenechal odpovědět — a hned se za tu vděčnost zastyděla, protože jsem si od něj brala přítomnost po hrstech a nedávala mu ani větu na oplátku. Ta hra, kterou jsem tak pečlivě vyjednala, kde jsme si odhlasovali pravidla a safe word a kondomy, neměla pravidlo pro tohle. Do koho se kdo zamiluje, se nevyjedná. Chtěla jsem sečíst položky z různých kategorií a jedna z nich byla živá a začala krvácet.
+Ulevilo se mi, že nemusím odpovídat. Hned za tou úlevou přišel stud. Tři týdny jsem si od něj brala po hrstech a teď jsem pro něj neměla jedinou větu. Vyjednala jsem pravidla. Stop, kondomy, gel. Na tohle pravidlo nebylo. Chtěla jsem sečíst položky z různých kategorií a jedna z nich byla živá.
 
-„A pak?" zeptala jsem se.
+„A potom?" zeptala jsem se.
 
-„Pak uvidíme." Sebral batoh. U dveří se otočil. „Já jsem fotograf chvil, ne lidí, viď. To jsem ti říkal." Ten úsměv. „Ukázalo se, že to platí pro všechny kromě mě samýho."
+„Potom se uvidí." Zvedl batoh. U dveří se otočil. „Fotím chvíle, ne lidi. To jsem ti říkal, viď." Zavrtěl hlavou. „Tak to vidíš."
 
-Odešel.
+Dveře za sebou zavřel potichu.
 
-Vítek ještě chvíli ležel. Pak řekl, tiše, ke stropu: „Je to v pořádku?"
+Vítek ještě chvíli ležel. „Je to dobrý?" zeptal se stropu.
 
-„Nevím," řekla jsem.
+„Nevím."
 
-„Já taky ne." Otočil se ke mně. „Líbilo se mi to. Doopravdy. A jemu se nedivím." Vstal, oblékl se beze spěchu, políbil mě na spánek a u dveří řekl jen: „Dobrou." Odešel celý. Tomáš ne.
+„Já taky ne." Otočil se ke mně. „Mně se to líbilo. Vážně. A jemu se nedivím." Vstal, beze spěchu se oblékl, dal mi pusu na spánek. „Vyspi se."
 
-Zůstala jsem sama na dece, mezi nohama mě hřáli oba a v hrudi mi něco táhlo a nešlo to zařadit do žádné kolonky.
+Odešel celý. Tomáš ne.
 
-Ráno přišla od Tomáše zpráva. Žádný text — jen jedna fotka. Ta jeho, stará, z úplně prvního focení: kabel v rohu, v centru záběru, a za ním kus Holešovic a ráno. Věc, co není na správným místě, a stejně tam patří. Na rozloučenou mi poslal zrovna tenhle snímek. Že on je ten kabel — že odchází, protože se zamiloval do prostoru, ve kterém nesmí zůstat zapojený.
+Zůstala jsem na dece. Mezi nohama mě hřáli oba a v hrudi mě něco táhlo dolů. Nevěděla jsem, do které kolonky to patří.
 
-Šla jsem v práci na záchod a brečela tam pět minut. Protože to bylo skutečný. Skutečnější než cokoli za hrozně dlouho. A poprvé jsem si k té skutečnosti připsala i účet: tentokrát zaplatil někdo jiný než já.
+---
+
+Ráno přišla od Tomáše zpráva. Žádný text, jen fotka. Jedna z těch prvních: kabel v rohu, za ním okno a ráno.
+
+Zavřela jsem se v práci na záchodě a brečela pět minut podle hodinek. Potom jsem si opláchla obličej a šla na poradu ve dvě. Někdo v té zasedačce ten den mluvil o nákladech a já si v duchu zapisovala vlastní: tentokrát zaplatil někdo jiný než já.
 
 
-## Záznamy I
+## 7. Záznamy
 
 Tomáš mlčel tři týdny.
 
-Řekl *pár týdnů* a pak fakt nenapsal, a já jsem nepsala taky, a to vzájemné respektování ticha byla první věc, u které jsem si pomyslela: tímhle člověkem jsem se nechala vést správně. Respektovat ticho jsem uměla. Nést ho ne.
+Řekl *pár týdnů* a pak opravdu nenapsal. Já taky ne. Respektovat ticho umím, to je snadné, stačí nic nedělat. Nést ho je jiná práce.
 
-Tři týdny jsou dlouhá doba, když víte, že na druhé straně leží nevyřčená otázka s vaším jménem. A jsou krátká doba, protože život jde mezitím dál a táhne s sebou porady a uzávěrky a rozbité žárovky a prázdnou lednici a Martinův narozeninový víkend s kolegy ve Vídni. Fungovala jsem jako systém — čtvrtletní uzávěrka, nová tabulka pro nákup, úterní porada ve dvě s těmi samými lidmi a tématy v jiném pořadí — a za tím systémem jsem celé tři týdny truchlila chlapa, který ještě neodešel.
+Život šel mezitím dál a vlekl s sebou porady, uzávěrku, prasklou žárovku v předsíni a Martinův víkend s kolegy ve Vídni. Fungovala jsem jako systém. Nová tabulka pro nákup, v úterý ve dvě stejní lidé se stejnými tématy v jiném pořadí. A pod tím jsem tři týdny truchlila pro chlapa, který ještě neodešel.
 
-Tělo ho postrádalo dřív a hloupěji než hlava. Budila jsem se ve čtyři ráno vedle spícího Martina a cítila mezi nohama prázdné, naléhavé teplo, vzpomínku na to, jak se Tomáš nade mnou díval, jak mi nedovolil zavřít oči, a musela jsem ležet úplně tiše, sevřená sama kolem sebe, a čekat, až to přejde. Jednou nepřešlo. Jednou jsem si v koupelně ve čtvrt na pět, opřená zády o studené dveře, udělala rukou s jeho zelenýma očima pod víčky, rychle a vztekle, abych mohla zase usnout — a pak jsem se za to nestyděla, jen mě zaplavil ten zvláštní smutek po orgasmu o samotě.
+Tělo ho postrádalo dřív a hloupěji než hlava. Budila jsem se ve čtyři vedle spícího Martina, mezi nohama prázdné, naléhavé teplo, a ležela jsem úplně tiše a čekala, až to přejde. Jednou to nepřešlo. Ve čtvrt na pět jsem stála v koupelně, zády o studené dveře, a udělala si to rukou, rychle, abych mohla zase usnout. Nestyděla jsem se. Jen na mě potom padl ten zvláštní smutek, který přichází po orgasmu o samotě, a seděla jsem na kraji vany, dokud se za oknem nerozednilo.
 
-Chtít je práce. Hlad není stav, ale činnost, na plný úvazek, vedle té, co mi platí složenky.
+Chtít je práce. Nikdo mi neřekl, kolik hodin denně to zabere.
 
 ---
 
-V pondělí jsem obědvala s Nelou — pho na Vinohradech, ona houby a tofu, já vývar s krevetami — a mluvily jsme o všem kromě toho podstatného, dokud jsem to neřekla sama.
+V pondělí jsem byla s Nelou na pho na Vinohradech. Ona s tofu, já s krevetami. Mluvily jsme o všem možném, dokud jsem to neřekla sama.
 
 „Tomáš se neozval."
 
-Nela nakousla houbu. „Víš co. Ty se nebojíš jeho. Bojíš se toho, co cítíš."
+Nela lovila hůlkami houbu. „Víš, čeho se bojíš? Ne jeho. Toho, co k němu máš."
 
-„Moc chytrý na to, aby to byla pravda."
+„To zní moc chytře, aby to byla pravda."
 
-„Nebo pravda, a proto to zní chytře." Vzala čaj. „Co cítíš?"
+„Nebo je to pravda, a proto to zní chytře." Vzdala houbu a vzala lžíci. „Tak co k němu máš?"
 
-Přemýšlela jsem doopravdy. „Ztrátu. Ale on ještě není pryč."
+Přemýšlela jsem poctivě. „Je mi, jako bych o něj přišla. A on přitom ještě nikam neodešel."
 
-„Předem truchlíš." Dívala se na mě tím svým způsobem, co viděl skrz zeď. „Saško. Znám tě devět let. Ty začínáš truchlit ve chvíli, kdy ostatní teprve cítí, že je něco trochu špatně. Máš vrozenej — nevím jak to říct. Skluz dopředu. Žiješ ztráty, ještě než přijdou, abys nebyla zaskočená, až přijdou. Jenže takhle si je odžiješ dvakrát. Jednou předem a jednou doopravdy."
+„Truchlíš dopředu." Dívala se na mě přes páru z misky. „Saško, tohle děláš, co tě znám. Ostatním teprv začíná docházet, že je něco trochu blbě, a ty už máš po pohřbu. Odžiješ si to předem, aby tě to nepřekvapilo. A pak to přijde doopravdy a máš to podruhý."
 
-Nedokázala jsem to vyvrátit. A vedle Tomáše mi v tu vteřinu naskočilo ještě jedno jméno, které jsem předem truchlila, a tu myšlenku jsem zaklapla. Truchlit svoje manželství u oběda nad polívkou bylo víc, než jsem unesla.
+Neměla jsem co namítnout. A vedle Tomáše mi v tu chvíli naskočilo ještě jedno jméno, kvůli kterému jsem truchlila dopředu. Zaklapla jsem to. Oplakávat vlastní manželství nad polívkou bylo nad moje síly.
 
-„Je to špatně?" zeptala jsem se.
+„Je to špatně?"
 
-„Nevím. Aspoň tě to nikdy nepřekvapí." Odložila hůlky. „Ale taky tě to okrádá. Truchlíš věci, co se ještě nestaly, a kdoví, jestli se vůbec stanou. Mezitím ti utíká to, co se děje teď."
-
----
-
-Ve třetím týdnu jsem šla do loftu sama. Bez důvodu. Čtvrtek podvečer, Martin na squashi s Pavlem, Holešovice v tom červnovém světle kolem sedmé — nízkém, zlatém, co ze všeho dělá víc, než to je.
-
-Sedla jsem si na podlahu a vzala zápisník — papírový, z Papelote, se správnou gramáží do dlaně, ne moc tenký, ne moc těžký. Otevřela jsem ho, napsala datum a pak dlouho nic. Ticho kolem nebylo loftové ticho, které znám. Bylo to ticho člověka, co neví, co napsat.
-
-Nakonec jsem napsala: *Co vím.* A pod to: *Vítek je dobrý člověk. Tomáš je přítomný člověk. Martin je správný člověk. Žádné z těch slov není víc než druhé a žádné nestačí samo.* Přeškrtla jsem to, přečetla znovu a nechala — bylo to pravdivé, i když se mi nelíbilo, jak to zní.
-
-*Co nechci.* — *Nechci, aby tohle skončilo proto, že se bojím. Nechci umlčet tu část sebe, co se konečně začala ptát.*
-
-*Co nevím.* — *Nevím, jestli jsem fér k Martinovi. Nevím, jestli je tohle o sexu, nebo o něčem víc. Nejspíš o obojím — a tam, kde se to potkává, účetnictví nestačí.*
-
-A pod to, menším písmem, větu, kterou jsem psala s tím pocitem, jako když si sáhnete na něco horkého: *Nevím, jestli mi vadí víc, že Tomáš mlčí, nebo to, jak málo mi to vadí. A nevím, jestli mi vadí víc, že podvádím Martina, nebo to, že mě ani jednou nenapadlo s tím přestat.*
-
-Zavřela jsem zápisník dřív, než to odpoví samo.
+„Co já vím. Aspoň nikdy nejsi zaskočená." Usrkla vývar. „Jen ti mezitím utíká to, co se děje teď. Třeba že ti stydne oběd."
 
 ---
 
-Kolem deváté jsem zavolala mamince do České Lípy.
+Třetí týden jsem jela do loftu bez důvodu. Čtvrtek, Martin na squashi. Kolem sedmé tam v červnu bývá nízké zlaté světlo, které ze všeho dělá víc, než to je.
 
-Maminka mi vždycky udělá dobře a nevím proč. Mluví o věcech konkrétních a malých, a ty mě drží na hladině ve chvíli, kdy ty velké přestaly dávat smysl. Mluvila o sousedce, co má nového kocoura, o zahrádce (okurky letos výborně, rajčata hůř), o tatínkovi, co potřebuje nová kolena, ale nejde k doktorovi, protože prý doktoři chtějí vždycky hned operovat. Já říkala jo, jo, to je mrzuté, a seděla u toho na dece v cizím loftu, ve kterém jsem za poslední měsíce přespala s dvěma chlapy, a dívala se na kabel.
+Sedla jsem si na zem se zápisníkem. Ten konferenční mi došel, koupila jsem si nový v papírnictví na Vinohradech, s papírem, na kterém se inkoust nerozpíjí. Jediný luxus, který si dovolím bez výčitek. Napsala jsem datum a dlouho nic.
 
-„Jak je Martin?" zeptala se.
+Pak:
 
-„Dobře. Byl s kolegy na výjezdu."
+*Co vím. Vítek je dobrý. Tomáš je tady, i když tu není. Martin je správný. Ani jedno z těch slov nestačí.*
+
+Přeškrtla jsem to. Přečetla jsem si to přeškrtnuté a napsala to znovu, protože to byla pravda, i když se mi nelíbilo, jak zní.
+
+*Co nechci. Aby to skončilo jen proto, že se bojím.*
+
+*Co nevím. Jestli je to fér k Martinovi. (Není. Vím to. Píšu „nevím", protože se to líp čte.)*
+
+A pod to, menším písmem, jako když člověk sahá na plotnu, jestli ještě pálí:
+
+*Nevím, jestli mi vadí víc, že ho podvádím, nebo to, že mě ani jednou nenapadlo přestat.*
+
+Zavřela jsem zápisník, než si to stačím přečíst.
+
+---
+
+V devět jsem zavolala mamince do České Lípy.
+
+Maminka mi vždycky udělá dobře a nevím čím. Mluví o malých věcech a ty mě drží na hladině, když ty velké přestanou dávat smysl. Sousedka Božena má nového kocoura. Okurky letos jedna radost, rajčata nic moc. Táta potřebuje s koleny k doktorovi a nejde, protože doktoři prý chtějí každého hned řezat. Říkala jsem jo, jo, to je hrozný, a seděla u toho na dece, na které jsem za poslední dva měsíce spala se dvěma chlapy.
+
+„A co Martin?"
+
+„Dobrý. Byl s klukama z práce ve Vídni."
 
 „A ty?"
 
-„Taky dobře."
+„Taky dobrý."
 
-„Ty vždycky říkáš dobře."
+„Ty říkáš vždycky dobrý."
 
-„Protože většinou jsem."
+„Protože většinou je."
 
-Krátká pauza. „Saško." Tím hlasem z dětství — ne přísným, přesným. Maminka uměla říct jméno tak, že to byla celá věta. „Ty se mi od jara zdáš jiná."
+Chvíli bylo slyšet jen televizi, co jim běží v kuchyni. „Saško." Řekla to tím hlasem z dětství, kdy moje jméno byla celá věta. „Ty mi od jara zníš jinak."
 
-V hrudi mi něco strnulo. „Jak jiná?"
+Ztuhla jsem. „Jak jinak?"
 
-„Tišší. Ale ne špatnou tichostí." Odmlčela se. „A nějak — víc tady. Když jsi byla malá a něco jsi přede mnou tajila, mívala jsi přesně takovej hlas. Plnější. Jako bys měla v puse bonbon, o kterým nikomu neřekneš."
+„Tak nějak plnějc." Hledala to. „Když jsi byla malá a něco jsi přede mnou schovávala, mluvilas zrovna takhle. Jako bys měla v puse bonbon a nechtěla, aby se to poznalo."
 
-Zavřela jsem oči. Moje matka, dvě stě kilometrů daleko, přes telefon, o jediné větě o sousedčině kocourovi vzdálená, mě přečetla líp než můj vlastní manžel za posledních devět let. Ne že by věděla co. Věděla, že něco.
+Zavřela jsem oči. Dvě stě kilometrů daleko, mezi kocourem a okurkami, mě přečetla líp než můj vlastní muž za devět let. Nevěděla co. Věděla, že něco.
 
-„Možná," řekla jsem opatrně. „Ale je to dobrej bonbon, mami."
+„Možná," řekla jsem. „Ale je to dobrej bonbon, mami."
 
-Nechala to být. Vždycky věděla, kdy nechat — a to ticho na lince bylo ticho, ve kterém mě někdo držel.
+„No, hlavně ať se jím nezadusíš," řekla a začala o tom, že jim obec bude kopat chodník.
 
 ---
 
-Ve čtvrtém týdnu přišla zpráva. Jen datum a čas: *V úterý v šest?*
+Čtvrtý týden přišla zpráva. *Úterý v šest?*
 
 *Jo.*
 
-Přišel v šest a přinesl fotky — vytištěné, velký formát, černobílé. Deset snímků loftu, dva portréty: moje záda, moje ruka na parapetu. Sedli jsme si na podlahu a nedotkli se, a to nedotknutí bylo nabité tak, že mě z něj bolely dlaně.
+Přinesl fotky v deskách, zvětšené na barytu, černobílé. Deset snímků loftu a dva, na kterých jsem já: záda u okna, ruka na parapetu. Sedli jsme si na zem a desky leželi mezi námi. Nedotkli jsme se. Bolely mě z toho dlaně.
 
 „Jak se máš?" zeptal se.
 
 „Dobře. Ty?"
 
-„Taky." Pauza. „To, co jsem řekl tehdy — neberu zpátky. Ale nic nečekám. Jen abys věděla, že to neříkal chvilkovej přetlak po sexu. Říkal to celej člověk."
+„Jde to." Rovnal rohy fotek, aby lícovaly. „To, co jsem tehdy řek, platí. Neberu to zpátky. A pořád nic nechci. Jen abys věděla, že to nebylo z toho večera. Že to nebylo tím, co jsme dělali."
 
-„Já vím," řekla jsem. A pak, protože si to zasloužil: „Nevím, co s tím, co cítím. Možná je toho míň, než si zasloužíš, a možná víc, než si troufnu unést. Obojí je sobecký. Ale jsem ráda, že jsi to řekl, a stydím se, že ti na to nemám lepší odpověď."
+„Já vím." A potom, protože si zasloužil víc než dvě slova: „Nevím, co s tím. Možná k tobě mám míň, než by sis zasloužil. Možná víc, než si troufnu. Obojí je ode mě sobecký. Stydím se, že ti neumím říct nic lepšího."
 
-„Mně tahle stačí," řekl. Neměla mu stačit, a oba jsme to věděli.
+„Stačí mi to," řekl.
 
-Ukázala jsem na jednu fotku, kde byl kabel: tmavý pruh na světlé zdi, kousek mimo střed, ale tam.
+Nemělo mu to stačit. Věděli jsme to oba.
 
-„Tady ho máte."
+Vzala jsem do ruky snímek s kabelem. Tmavá čára na světlé zdi, kus od středu.
 
-„Jo." Vzal ji do ruky. „Není na správným místě. Akademicky bych ho dal jinam. Ale je, kde je, a to ten záběr dělá. Přítomnost mimo svoje místo." Položil fotku. „Začínám mít pocit, že fotím pořád to samý a teprve teď vím, co."
+„Tady ho máš."
 
-Brzy odešel. Já zůstala.
+„Jo." Naklonil se. „Visí blbě a drží to. Začínám mít pocit, že fotím pořád to samý. Jen jsem do teďka nevěděl co."
 
-V controllingu máme pro věc, co existuje, ale nesedí do žádné kolonky, termín: *mimo nomenklaturu.* Buď se pro ni založí nová kategorie, nebo se přehlíží tak dlouho, až zmizí z výkazu. Tomáš nevěděl, kam ho zařadím. Já taky ne. A věci, které se zařadit nedají, si dřív nebo později vezmou svoje, ať je do výkazu napíšu, nebo ne.
+Odešel brzo. Desky nechal ležet na zemi.
+
+V šuplíku pod postelí byla krabička s hřebíčky a kladívko po Ireně. Vybrala jsem místo mezi oknem a rohem a přitloukla tu fotku ke zdi, čtyřmi hřebíčky za okraje, nakřivo. Ustoupila jsem. Kabel na zdi, vyfocený, a o dva metry dál ten skutečný.
+
+Nevěděla jsem, kam Tomáše zařadit. Tak jsem ho aspoň pověsila.
 
 
-## Kapitola šestá: Nela
+## 8. Nela
 
-Nela přišla bez ohlášení v sobotu v poledne — zazvonil intercom a na schodišti stála s lahví prosecca a s výrazem, co říkal: *potřebuju tě, ale neřeknu to nahlas, tak se neptej.*
+Přišla bez ohlášení v sobotu v poledne. Zabzučel domovní telefon a pak stála na schodech s lahví prosecca a s výrazem, který říkal: potřebuju tě, ale neřeknu to, tak se neptej.
 
 „Terka?" zeptala jsem se.
 
-„Terka." Vešla. Pak, na prahu, jako by si na to musela vzpomenout: „Smím?"
+„Terka." Vešla. Na prahu se zarazila, jako by si na něco vzpomněla. „Můžu?"
 
-„Vždycky."
+„Je to tvůj byt, Nelo."
 
-Terka byla Nelin průběžný nouzový stav — žena ze studií v Brně, vztah na pomezí přátelství a něčeho, co si Nela nedovolovala pojmenovat, protože pojmenovat to by znamenalo se podle toho zařídit. Nefungovalo to. Přitahovalo se to neúprosně, pravidelně jako uzávěrka na konci čtvrtletí.
+„No právě," řekla a šla si sednout na parapet.
 
-Otevřela prosecco bez sklenic, napila se rovnou z lahve a podala mi ji. Seděly jsme na parapetu, pily střídavě a dívaly se na Holešovice. Dole někdo na parkovišti vytrvale a špatně hrál na kytaru.
+O Terce jsem věděla, co mi Nela za ty roky pustila: Brno, fakulta, něco, co si Nela nedovolila pojmenovat, protože kdyby to pojmenovala, musela by se podle toho zařídit. Nefungovalo to. Vracelo se to pravidelně jako uzávěrka.
 
-„Terka zase psala," řekla nakonec. „Že jí chybím."
+Otevřela láhev, napila se rovnou z ní a podala mi ji. Seděly jsme vedle sebe, pily nastřídačku a dívaly se ven. Dole na parkovišti někdo vytrvale a špatně hrál na kytaru.
+
+„Psala," řekla po chvíli. „Že jí chybím."
 
 „A chybíš jí?"
 
-„Asi jo. Ale to není ta otázka." Kousla se do rtu. „Otázka je, jestli to stačí. A já to nevím, a to mě sere, protože normálně vím všechno." Otočila ke mně hlavu. „Pro tvůj život mám jasno za vteřinu. Pro svůj nemám ani po čtyřech letech terapie."
+„Asi jo. Jenže o to nejde." Kousla se do rtu. „Jde o to, jestli to stačí. A já to nevím a sere mě to, protože já normálně vím všechno." Otočila se ke mně. „S tvým životem mám jasno za vteřinu. Se svým ani po čtyřech letech u terapeutky."
 
-To byla pravda. Ve vlastních věcech nebyla v problémech, byla v pocitech, a pocity rady neberou — ani od někoho, kdo je tak dobře rozdává.
+To byla pravda. Nela rozdává rady jako letáky a sama si žádný nevezme.
 
-„Jak se máš ty?" zeptala se a předala mi lahev.
+„A co ty?" Vzala si láhev zpátky.
 
 „Tomáš se vrátil. Přinesl fotky."
 
 „A?"
 
-„Jen jsme mluvili. Ale bylo to dobrý — ten druh dobře, co nechce víc."
+„Jenom jsme mluvili. Bylo to dobrý. Takový to dobrý, co nechce nic víc."
 
-Přikývla pomalu a v tom přikývnutí bylo víc než souhlas. „Lžeš si do kapsy, ale slušně. To umím ocenit." Napila se. „On chce víc. Ty to víš. A děláš, že ne, protože kdybys to přiznala, musela bys s tím něco udělat."
+Pomalu přikývla. „Lžeš si do kapsy, ale slušně. To oceňuju." Napila se. „On chce víc. Ty to víš. A děláš, že ne, protože jinak bys s tím musela něco udělat."
 
-Neměla jsem co namítnout, tak jsem neříkala nic, a to u Nely platilo za přiznání.
+Všimla si fotky na zdi. Dívala se na ni dlouho, na čtyři hřebíčky, na to, že visí nakřivo.
+
+„Tys mi zatloukla do zdi."
+
+„Promiň. Měla jsem se zeptat."
+
+„Měla." Podala mi láhev. „Je hezká. Nech ji tam."
 
 ---
 
-Nevím, kdo se pohnul první.
+Nevím, která z nás se pohnula první.
 
-Seděly jsme blízko, jak sedáváme vždycky, když je mezi námi lahev, a pak jsme si byly prostě blíž — jako pokračování věty, co už nějakou dobu běžela a my obě jsme dělaly, že o ní nevíme. Rty. Nepamatuju, kdo políbil koho. Možná obě naráz; po devíti letech se s někým pohybujete v jednom rytmu, i když jste se nikdy nedotkly takhle.
+Seděly jsme blízko, jak sedáváme vždycky, když je mezi námi láhev, a potom jsme si byly blíž. Jako věta, která už nějakou dobu běžela a my dělaly, že ji neslyšíme. Nepamatuju se, kdo koho políbil. Po devíti letech se s člověkem hýbete ve stejném rytmu, i když jste se ho takhle nikdy nedotkly.
 
-Nela se odtáhla a podívala se na mě. „Okay?"
+Nela se odtáhla. „Dobrý?"
 
-„Víc než okay."
+„Víc než dobrý."
 
-„Protože tohle, Saško," řekla a palcem mi přejela přes ret, „nejde vrátit. Zítra budem zase jenom my dvě. Tahle hodina zůstane." Odmlčela se. „Chceš ji?"
+„Protože tohle, Saško," přejela mi palcem po rtu, „se nedá vzít zpátky. Zejtra budem zase jenom my dvě. Ale tahle hodina tu bude. Chceš ji?"
 
 „Chci."
 
-Usmála se tím úsměvem, co dává jen lidem, které zná doopravdy, a já jsem si pomyslela, jak je krásná a jak jsem ji devět let neviděla takhle — a hned nato, že kamarádka přišla zlomená a já z toho dělám svůj objev.
+Usmála se úsměvem, který si schovává pro pár lidí. Napadlo mě, jak je krásná a že jsem ji devět let neviděla. A hned potom: kamarádka přišla rozbitá a já si z toho dělám objev.
 
 ---
 
-Svlékala mě jako někdo, kdo ví, co dělá, a není na to pyšný — prostě to ví. Knoflík po knoflíku, beze spěchu, a u každého kusu se zastavila a dívala se, celou mě, ne po částech.
+Svlékala mě jako někdo, kdo ví, co dělá, a není na to pyšný. Knoflík po knoflíku. U každého se zastavila a dívala se na mě celou, ne po kusech.
 
-„Otevírám tě jako dopis," řekla. „Ne sekáčkem. Opatrně, aby se nic neroztrhlo."
+„Otvírám tě jako dopis," řekla. „Nožem na papír, ne sekáčkem."
 
-Položila mě na deku a její dotek byl jiný než mužský — ne lepší, ne horší, prostě jiný. Menší ruce, jiná jistota, jistota někoho, kdo zná to tělo zevnitř. Líbala mě na vnitřní stranu paže, na zápěstí, na dlaň — na místa, o kterých jsem nevěděla, že umí být citlivá takhle —, a pak níž, přes břicho, a roztáhla mi kolena dlaněmi a beze spěchu se do mě zabořila ústy.
+Položila mě na deku. Měla menší ruce a jinou jistotu, jistotu někoho, kdo tohle tělo zná zevnitř. Líbala mě na vnitřní stranu paže, na zápěstí, do dlaně, na místa, o kterých jsem netušila, že něco umí. Potom níž, přes břicho, rozevřela mi kolena a beze spěchu se do mě zabořila pusou.
 
-Bylo to pomalé a neúprosné zároveň. Žádné kroužení podle návodu, žádný výkon — jen jazyk, široký a trpělivý, rty kolem klitorisu, dva prsty, co do mě vklouzly tak samozřejmě, jako by věděly cestu předem. Věděla, kdy přidat a kdy povolit, líp než kdokoli přede mnou, protože měla stejné tělo jako já. Sahala jsem jí do vlasů a slyšela vlastní hlas, jak prosí, a udělala jsem se jí do pusy pomalu, zeširoka, a ona nezvedla hlavu, dál mě lízala přes ten vrchol, dokud jsem ji rukou nezastavila, protože už to bylo moc.
+Bylo to pomalé a neúprosné. Žádný výkon. Jazyk, široký a trpělivý, rty, dva prsty, které do mě vklouzly, jako by znaly cestu. Věděla, kdy přidat a kdy povolit, líp než kdokoli předtím. Zatínala jsem jí prsty do vlasů a slyšela vlastní hlas, jak prosí. Udělala jsem se pomalu a dlouze a ona nepřestala, lízala mě přes vrchol dál, dokud jsem jí neodstrčila hlavu, protože už to nešlo vydržet.
 
-Pak jsem měla já ji. Klečela jsem mezi jejíma nohama a učila se cizí tělo — věděla jsem, co dělám, mechanika je známá, jen místo bylo nové. Poslouchala jsem ji víc, než jsem se dívala. Brala jsem ji ústy a prsty a sledovala, jak se ta přesná, ovládaná žena, co má pro všechny jasno, pode mnou rozkládá, prohýbá v zádech a přestává mít jasno o čemkoli, a v té chvíli, kdy se mi udělala s rukou zaťatou v dece a mým jménem v puse, jsem cítila moc, kterou jsem nečekala — a hned za ní závrať z toho, kolik toho o sobě nevím.
+Potom jsem měla já ji. Klečela jsem jí mezi nohama a učila se. Mechaniku jsem znala, jen z druhé strany, jako když poprvé řídíte v Anglii. Poslouchala jsem ji víc, než jsem se dívala. Chutnala slaně a trochu po železe. Ta přesná ženská, co má pro každého jasno, se pode mnou prohýbala a jasno neměla o ničem. Udělala se s rukou zaťatou v dece a s mým jménem v puse. Ucítila jsem moc, se kterou jsem nepočítala. Zatočila se mi z ní hlava.
 
-Pak ležela na zádech, dýchala a smála se tiše ke stropu.
+Ležela na zádech, oddychovala a smála se potichu do stropu.
 
-„Vsakujeme se," řekla.
+„Vsakujem se."
 
 „Co?"
 
-„Tak tomu říkám. Vsakujem se do sebe navzájem. Jako voda do hlíny. A pak jsou obě věci jiný, než byly."
+„Tak tomu říkám. Jako voda do hlíny. Potom je jiná voda i hlína."
 
 ---
 
-Potom jsem jí řekla o Tomášovi víc — o těch týdnech ticha, o tom, co řekl, o té fotce kabelu, co mi poslal na rozloučenou.
+Řekla jsem jí o Tomášovi víc. O těch třech týdnech, o tom, co řekl, o fotce, kterou mi poslal ráno po tom.
 
-Sedla si. „A co k němu cítíš?"
+Posadila se a přitáhla si kolena. „A co k němu máš?"
 
-„Nemiluju ho. Ale je mi ho líto — ne tím soucitem shora. Tím, co cítíš, když víš, že něco bolí člověka, na kterým ti záleží, a ty s tím nehneš, protože to bolí kvůli tobě."
+„Nemiluju ho. Ale je mi ho líto. Ne tak shora. Tak, jak ti je, když někoho, na kom ti záleží, něco bolí a ty s tím nic neuděláš, protože ho to bolí kvůli tobě."
 
-„To je nejhorší druh," řekla Nela. „Lítost s tvým podpisem." Otočila se na bok. „Saško, dneska nic řešit nemusíš. Přišla jsem si k tobě vzít, co potřebuju, a tys mi to dala. To stačí. Tomáše nech do zítřka."
+„To je ta nejhorší," řekla Nela. „Lítost s vlastním podpisem." Lehla si zase na bok, čelem ke mně. „Hele, dneska to neřeš. Přišla jsem si pro něco a dostala jsem to. To stačí. Tomáš počká do zejtřka."
 
-Přikývla jsem a bylo mi vděčně a zároveň mi něco zaskřípalo — protože to, co Nela popsala jako *přišla jsem si vzít, cos mi dala*, jsem já prožila spíš jako *vzala jsem si od tebe, cos přinesla rozbitá*. Nebyla to lež ani jednoho z nás. Tu samou hodinu jsme prožily každá z jiného konce.
+Přikývla jsem. Něco mi u toho zaskřípalo. Nela řekla *přišla jsem si pro něco a dostala jsem to*. Já to prožila spíš jako *vzala jsem si od tebe, cos přinesla rozbitá*. Ani jedna jsme nelhaly. Tu samou hodinu jsme prožily každá z jiného konce.
 
-Lehly jsme si k sobě, ruka přes záda, ruka přes záda, a chvíli jen byly.
+Dala mi ruku kolem zad, já jí, a chvíli jsme jen ležely.
+
+„Co jí odepíšeš?" zeptala jsem se.
+
+Mlčela. „Ještě nevím."
+
+Poznám věc uzavřenou od věci odložené. Tahle byla odložená.
 
 ---
 
-„Co odpíšeš Terce?" zeptala jsem se nakonec.
+Za tři dny napsala: *Jedu za ní. Asi je to kravina. Ale musím.*
 
-Nela ztichla tím svým tichem, hlučnějším než moje. „Ještě nevím."
+Seděla jsem v práci nad měsíční uzávěrkou, v jednom okně rozepsaný mail Kovářovi, v druhém tabulka, která se nechtěla načíst.
 
-Nic víc nebylo třeba. Poznám, kdy je věc uzavřená a kdy jen odložená. Tohle bylo odložené.
-
-Za tři dny napsala: *Musím zpátky za Terkou. Možná je to blbost. Ale musím.*
-
-*Jdi,* odepsala jsem.
+*Jeď,* odepsala jsem.
 
 *Nejsi naštvaná?*
 
-*Ne. Protože víš, co děláš.*
+*Ne. Víš, co děláš.*
 
 *Nevím, jestli vím.*
 
-*Ale jdeš. To je dost.* — A přidala jsem ještě, protože jsem v tu chvíli byla zaměstnaná hlavně svým vlastním rokem: *Drž se. Ozvi se, kdyby něco.* Napsala jsem to rychle, mezi dvěma maily v práci.
+*Ale jedeš. To stačí. Drž se. Ozvi se, kdyby něco.*
+
+Odeslala jsem to a vrátila se ke Kovářovi.
+
+Neozvala se. Já taky ne. Měla jsem ten týden uzávěrku na stole a Tomáše na zdi a říkala jsem si, že kdyby něco, ozve se.
 
 ---
 
-Za další tři dny: *Terka je katastrofa. Já jsem katastrofa. Jsem zpátky v Praze.*
+Za šest dní: *Terka je katastrofa. Já jsem katastrofa. Jsem v Praze.*
 
-Pak přišla bez zprávy. Žádné prosecco. Jen Nela v kabátě, s obličejem zmoženým tím druhem únavy, co přijde po rozhodnutí, které jste museli udělat, víte, že bylo správné, a stejně bolí. Seděly jsme na dece a já jsem jí nedávala rady, protože rady nepotřebovala. Jen jsem tam byla, a doufala jsem, že tentokrát jsem tam doopravdy, ne jen tělem jako u toho *ozvi se, kdyby něco.*
+Přišla večer, bez zprávy a bez prosecca. Kabát v červnu. Obličej šedý tou únavou, která přichází po rozhodnutí, o kterém víte, že bylo správné, a stejně to bolí. Seděly jsme na dece. Neradila jsem jí, rady nepotřebovala. Byla jsem tam a doufala, že tentokrát jsem tam celá.
 
-Zůstala do rána. Spaly jsme vedle sebe, bez ničeho jiného. Kolem čtvrté jsem ji slyšela plakat — tiše, jak pláče člověk, který to už neudrží. Dala jsem jí ruku. Vzala ji. A já jsem ležela ve tmě a poslouchala kamarádku plakat a styděla se, protože jsem si v duchu počítala, kolik z téhle noci je o ní a kolik o tom, jak ráda mám, když mě někdo potřebuje.
+Zůstala do rána. Spaly jsme vedle sebe a nic. Kolem čtvrté jsem ji slyšela plakat, potichu, jak pláče člověk, který už to neudrží a pořád se o to snaží. Našla jsem její ruku. Vzala ji a stiskla, až to zabolelo.
 
-Ráno u kávy řekla: „Moje terapeutka tvrdí, že používám otevřenost jako štít. Že říkám všechno první, aby se ke mně nikdo nedostal blíž a nemoh mě překvapit."
+Ležela jsem ve tmě, držela kamarádku za ruku a v duchu jsem počítala, kolik z téhle noci je o ní a kolik o tom, jak ráda jsem, když mě někdo potřebuje. Styděla jsem se. Počítala jsem dál.
 
-„Nebo seš prostě takhle postavená," řekla jsem, „a ona to čte jako obranu, protože to je její řemeslo."
+Ráno u kávy řekla: „Moje terapeutka tvrdí, že používám otevřenost jako štít. Že všechno řeknu první, aby mě nikdo nemoh překvapit."
 
-„Seš na ni naštvaná?"
+„Nebo seš prostě taková a ona v tom vidí obranu, protože ji za to platíš."
 
-„Ne. Jen — některý věci jsou tak, jak jsou, ne tak, jak si je někdo vyloží. A některý jsou obojí zároveň. To je na tom to nepříjemný."
+„Seš na ni nasraná?"
 
-Nela se tiše zasmála. „Controllingová terapie."
+„Ne. Jen si myslím, že některý věci jsou tak, jak jsou. A některý jsou obojí. To je na tom to nepříjemný."
 
-„Mám, co mám." A pak, protože jsem jí dlužila aspoň kus pravdy zpátky: „Nelo. Příště mi nemusíš nosit prosecco a předstírat, žes přišla na drink. Můžeš přijít rovnou rozbitá. Já to někdy přehlídnu, ale můžeš mi to říct natvrdo."
+Nela se potichu zasmála. „Controllingová terapie."
 
-Podívala se na mě dlouho. „Já vím," řekla. „Ale to bych se musela nechat otevřít sekáčkem. A to já neumím. Učím to ostatní a sama to neumím."
+„Pracuju s tím, co mám." A protože jsem jí něco dlužila: „Nelo. Příště nemusíš nosit prosecco a tvářit se, že jdeš na skleničku. Můžeš přijít rovnou rozbitá. Já to někdy nevidím. Řekni mi to natvrdo."
+
+Dívala se na mě dlouho. Čekala jsem, že řekne *já vím*.
+
+„To bych se musela nechat otevřít sekáčkem," řekla. „A to já neumím. Ostatní to učím a sama to neumím." Dopila. „A tys minulej tejden napsala *ozvi se, kdyby něco*."
+
+„No a?"
+
+„Nic." Postavila hrnek do dřezu. „Jen že něco bylo."
+
+Než jsem na to stačila cokoli říct, měla na sobě kabát.
 
 
-## Kapitola sedmá: Druhá strana
+## 9. Druhá strana
 
-Ta myšlenka přišla od Nely, utroušená na okraj hovoru, mezi dvěma loky kávy.
+Ten nápad utrousila Nela mezi dvěma loky kávy, pár dní potom, co se mezi námi zase všechno tvářilo jako dřív.
 
-Mluvily jsme o mužích a o tom, co si nejčastěji nedovolí, a Nela řekla: „Vítek by to zvládl. On je v pohodě se sebou. Většina chlapů se bojí, že je to zmenší. Vítka by to nezmenšilo." Řekla to a šla dál, ale já jsem si tu větu nesla celý večer a v noci, vedle spícího Martina, jsem ležela a domýšlela ji do konce.
+Mluvily jsme o tom, co si chlapi nejčastěji nedovolí, a ona řekla: „Vítek by to dal. Ten je sám se sebou v pohodě. Většina chlapů se bojí, že je to zmenší. Jeho ne." A mluvila dál o něčem jiném.
 
-*Vítek by to zvládl.* Co přesně by zvládl. A pak jsem přestala obcházet a pomyslela to rovnou: strap-on. Já a Vítek na druhé straně.
+Nosila jsem si tu větu celý večer. V noci, vedle spícího Martina, jsem ji domyslela do konce: já s připínákem a Vítek pode mnou.
 
-Před rokem by mě ta myšlenka šokovala. Teď byla jen zajímavá — jako rovnice v novém oboru. Co by to bylo. Jak by to bylo. Kolik bych v tom měla moci a kolik by mi jí ten velký, klidný chlap dobrovolně dal. A hlavně: chtěla jsem vědět, jaké to je být na té straně, co dává. Celý život jsem byla ta, co se odevzdává — Martinovi, práci, správnosti. Chtěla jsem si zkusit ten druhý konec páky.
+Před rokem by mě to vyděsilo. Teď to byla úloha z oboru, který neznám. Kolik moci bych měla a kolik by mi jí ten velký, klidný chlap dal dobrovolně. A hlavně: celý život jsem ta, co vyhoví. Martinovi, šéfovi, správnosti. Chtěla jsem si aspoň jednou sáhnout na druhý konec páky.
 
-Zavolala jsem Vítkovi.
+Zavolala jsem mu.
 
 „Mám otázku. Nestandardní."
 
-„To je u tebe standard," řekl. „Poslouchám."
+„To už je u tebe standard. Povídej."
 
-„Bavili jste se někdy o tom — že bys byl ty na přijímající straně?"
+„Napadlo tě někdy, že bys byl ten, kdo přijímá?"
 
-Ticho. Delší. Přemýšlivé.
+Mlčel dlouho. Za ním tekla voda a někdo třískal plechy.
 
-„Jednou. S ex-ženou," řekl nakonec. „Mluvili jsme o tom a pak se to nějak minulo. Proč se ptáš?"
+„Jednou. S Lenkou. Bavili jsme se o tom a pak to nějak vyšumělo." Zavřel vodu. „Proč?"
 
-Řekla jsem mu to rovnou.
+Řekla jsem mu proč.
 
-Pauza. „Budu potřebovat den."
+„Dej mi den."
 
-„Jasně."
+Zavolal druhý den ráno. „Dobře. Pomalu. Kýbl gelu. A stop platí i pro mě, na to nezapomeň. Mě to v tý pozici bude svádět vydržet víc, než je zdravý, chlapi tohle dělaj. Takže mě hlídej."
 
-Druhý den zavolal sám. „Pomalu. Hodně lubrikantu. A jestli řeknu stop, je stop — to platí i pro mě, ne jen pro tebe, na to nezapomeň. Mě to v tý pozici bude lákat strpět víc, než je dobrý. Tak mě hlídej."
+„Budu."
 
-„Budu," řekla jsem, a to, že právě tenhle chlap mě požádal, abych ho hlídala, mi udělalo něco v hrudi, na co jsem ještě neměla slovo.
+Tenhle chlap mě požádal, abych ho hlídala. Udělalo mi to něco pod hrudní kostí, pro co jsem neměla slovo.
 
 „A Nela?"
 
-„Chtěla bych ji u toho. Je to její nápad a ona ví, co dělá. A přijde mi to správný — mít u toho někoho, kdo to umí."
+„Chtěla bych ji u toho. Byl to její nápad a ona to umí. Já ne."
 
-„Okay," řekl Vítek. „Pak okay."
-
----
-
-Nela přinesla věci v plátěné tašce a vykládala je na pult, jako vykládá kuchař nože.
-
-Harness — zelený, z pevné látky, nastavitelný pásek na různé proporce. Dildo — černé, anatomické, ne obří, hladké. A malé vibrační vajíčko s ovladačem.
-
-„Tohle je pro tebe," řekla a podala mi ovladač. „Autonomie. Budeš mít v sobě tohle, zatímco budeš mít na sobě tamto. Dávat a brát zároveň. Ať nezapomeneš, že seš pořád taky ty."
-
-„Tys to celý promyslela."
-
-„Já promyslím všechno kromě sebe, to už víš." Usmála se. „A nejsem tady jen pro krize. To bych nerada, aby sis myslela."
-
-Byl horký červnový večer, ten kdy Praha voní lipami a rozpáleným asfaltem zároveň. Okna v loftu dokořán, dole někdo brnkal na kytaru. Vítek přišel včas, přinesl víno a ten svůj klid, co má vždycky. Seděli jsme tři na podlaze, každý si dal prst vína, jako rituál přechodu. A pak jsem to otevřela já.
-
-Svlékla jsem oba, pomalu, vědomě, knoflík po knoflíku. Nela a Vítek seděli vedle sebe na dece a já jsem stála a dívala se na ně — dvě úplně jiná těla. Nela štíhlá, přesná, každý pohyb vědomý. Vítek velký, klidný, ramena jako trám. Pak si mě Nela přitáhla, položila a dala mi orgasmus rukou — pomalu, část času se zavřenýma očima, jako by si mě spíš poslouchala než sledovala —, a teprve když jsem ještě doznívala, mi pomohla nasadit harness, prakticky, beze studu, jako by mi vázala boty. Utáhla pásky na bocích, zkusila, jestli drží, a strčila mi do ruky lubrikant.
-
-„Hodně," řekla. „A poslouchej ho. On ti řekne."
-
-Vítek si lehl na záda, kolena od sebe. Velký chlap, který se přede mnou otevřel.
-
-„Chci tě u toho vidět," řekl. „Nech mě se na tebe dívat."
-
-Naolejovala jsem dildo i jeho, napřed prstem — jedním, pak dvěma —, a celou dobu jsem sledovala víc jeho obličej než ruku. Pod prsty jsem cítila, jak se kolem mě sevřel a zase povolil, jak si zvyká, a ten odpor, co povoluje, mi šel po paži až někam do břicha. Dýchal pomalu, beze strachu.
-
-Vešla jsem do něj po kouskách, doopravdy po kouskách, protože mi říkal kde a kdy a jak rychle, a já ho poslouchala přesně, i když jsem byla ta, kdo do něj vrážel. Vedl mě i ze své strany: říkal, kolik si smím vzít. A já si brala. Začala jsem se pohybovat, pomalu, hluboko, dlaněmi opřená o jeho stehna, a dívala se shora dolů na sto kilo chlapa, který umí všechno, jak se pode mnou poddává — a něco se mi v hrudi otočilo o devadesát stupňů. Nevěděla jsem, jestli je to dojetí, nebo úlek.
-
-Palcem jsem zmáčkla ovladač a vajíčko ve mně ožilo, a já jsem v jednu jedinou vteřinu byla obojí — ta, co vráží, i ta, co se otřásá. Kontrola a odevzdání naráz, v jednom těle.
-
-Vítek zaklel, pak ztichl, ruce volně podél těla. Přidala jsem a sledovala jeho dech a šla přesně tak, jak ho dech vedl. A když se udělal — bez doteku na sobě, jen z toho, co jsem v něm dělala —, měl mokré oči a nestyděl se za ně.
-
-„Kurva," řekl tiše, spíš k sobě než ke mně. „Že chlap může bejt jenom brán a nezmizet u toho. To jsem nevěděl." Zhluboka vydechl. „To mi nikdo neukázal."
-
-Vyšla jsem z něj opatrně, sundala harness a lehla si vedle. Nela přišla z druhé strany, položila mu ruku na hruď, a chvíli jsme tam leželi tři, propletení, a Vítek se najednou tiše rozesmál tím svým smíchem od břicha a pak zase zmlkl, dojatý, a my dvě jsme ho mezi sebou držely.
+„Dobře," řekl Vítek. „Tak jo."
 
 ---
 
-Později, když Nela odešla na záchod, se Vítek otočil ke mně.
+Nela přinesla věci v plátěné tašce od jablek a vyskládala je na pult, jako kuchař vykládá nože.
+
+Postroj, zelený, z pevného popruhu, s přezkami na bocích. Dildo, černé, hladké, nijak obří. A malé vibrační vajíčko s ovladačem na šňůrce.
+
+„Tohle je tvoje." Podala mi ovladač. „Budeš mít v sobě tohle a na sobě tamto. Abys nezapomněla, že seš tam taky."
+
+„Tys to celý vymyslela."
+
+„Já vymyslím všechno, co se netýká mě." Usmála se, ale jen pusou. „A taky nechci, aby sis myslela, že sem chodím jen brečet."
+
+Byl horký večer na konci června, Praha voněla lipami a rozpáleným asfaltem. Okna dokořán. Vítek přišel přesně, přinesl víno a třešně v papírovém pytlíku. Seděli jsme tři na zemi, každý s prstem vína v hrnku, a plivali pecky do sklenice od okurek.
+
+Pak jsem začala já.
+
+Svlékla jsem je oba. Seděli vedle sebe na dece, dva lidi, co se znají od devíti let, a dívali se na mě, ne na sebe. Nela si mě přitáhla, položila a udělala mě rukou, pomalu, půlku času se zavřenýma očima, jako by mě spíš poslouchala. Ještě jsem se chvěla, když mi pomáhala do postroje. Dělala to věcně, jako by mi zavazovala brusle. Utáhla přezky, zatahala, jestli drží, a vtiskla mi do dlaně tubu.
+
+„Hodně. A poslouchej ho. On ti řekne."
+
+Vítek si lehl na záda a pokrčil kolena. Sto kilo chlapa, který se přede mnou otevřel.
+
+„Chci na tebe vidět," řekl.
+
+Namazala jsem ho, nejdřív jedním prstem, potom dvěma, a dívala se mu při tom víc do obličeje než na vlastní ruku. Sevřel se kolem mě a zase povolil. Ten odpor, který ustupuje, mi šel paží až do břicha. Dýchal pomalu a nosem.
+
+Vešla jsem do něj po kouskách. Doopravdy po kouskách, protože mi říkal kdy a kolik: *počkej. Teď. Ještě ne. Jo.* Vedl mě i zespoda, a já ho poslouchala, i když jsem byla ta, kdo je v něm. Začala jsem se hýbat, dlaněmi opřená o jeho stehna. Dívala jsem se dolů na chlapa, který umí všechno, jak se mi poddává, a něco se ve mně pootočilo. Nevěděla jsem, jestli je to dojetí, nebo leknutí.
+
+Zmáčkla jsem ovladač. Vajíčko ve mně naskočilo a na okamžik jsem byla obojí naráz, ta, co vráží, i ta, co se chvěje.
+
+Vítek zaklel a zmlkl, ruce volně podél těla. Přidala jsem a řídila se jeho dechem. Udělal se, aniž na sebe sáhl. Měl mokré oči a nechal je být.
+
+„Do prdele," řekl tiše, spíš sobě. „Že se chlap může nechat jenom vzít a nezmizí u toho. Mně je čtyřicet a tohle mi nikdo neřek."
+
+Vyklouzla jsem z něj, rozepnula přezky a lehla si vedle. Nela si přisedla z druhé strany a položila mu dlaň na hrudník. Vítek se rozesmál, tím svým smíchem od břicha, a hned zase ztichl a přikryl si oči předloktím. Držely jsme ho mezi sebou.
+
+Všimla jsem si, jak mu Nela tu ruku na hrudníku nechala. O něco déle, než by nechala kamarádka. Všimla jsem si toho a nic jsem si z toho nevyvodila. Bylo to o Nele, takže to šlo mimo mě.
+
+---
+
+Později, když se Nela šla umýt, se Vítek otočil na bok.
 
 „Musím ti něco říct."
 
 „Co?"
 
-„Martinovi to musíš říct."
+„Že to máš říct Martinovi."
 
-Strnula jsem. „Proč zrovna ty? A zrovna teď?"
+Ztuhla jsem. „Proč ty? A proč teď?"
 
-„Protože zrovna teď jsem ti dovolil, abys mě měla úplně v hrsti. Udělal jsem to, protože ti věřím. A ty to samý nedáváš chlapovi, se kterým žiješ devět let." Otočil se na bok, vážně, ne jako výčitka. „Ty ho miluješ, to na tobě vidím. A tohle, co spolu děláme, je pravdivý. Ale dokud mu to neřekneš... rozhoduješ za něj. Bereš mu právo říct, jestli tě v tomhle chce, nebo ne. To není ohleduplnost, Saško. To je moc, kterou si nad ním bereš tím, že mlčíš. A ty zrovna víš, jaký to je, když ti někdo moc bere bez ptaní. Zrovna teď to víš."
+„Protože teď jsem tě nechal, abys mě měla v hrsti. Udělal jsem to, protože ti věřím." Mluvil pomalu, vážně, bez výčitky. „A ty to samý neděláš pro chlapa, se kterým žiješ devět let. Dokud mu to neřekneš, rozhoduješ za něj. Bereš mu možnost říct, jestli tě takhle chce, nebo ne. To není ohleduplnost, Sašo. To si nad ním držíš moc tím, že mlčíš."
 
-Ležela jsem a nic neříkala, protože měl pravdu a věděla jsem to celou dobu, jen jsem si namlouvala, že nemám správný okamžik — nebo spíš, že správný okamžik je výmluva, kterou si pěstuju, abych nemusela nic ztratit.
+Ležela jsem a neříkala nic. Věděla jsem to celou dobu. Jen jsem si říkala, že čekám na vhodnou chvíli, a vhodná chvíle je výmluva, kterou si pěstuju, abych nemusela nic ztratit.
 
 „Jo," řekla jsem nakonec. „Máš pravdu."
 
-„Vím, že mám." Vstal, oblékl se. „A není to rada, ze který bych něco měl. Jestli mu to řekneš, možná tě bude chtít celou pro sebe. Možná tě nechá jít. Ale aspoň to bude on, kdo se rozhodne. A ty budeš moct spát."
+„Mám." Vstal a hledal trenýrky. „A nic z toho nemám, abys věděla. Když mu to řekneš, možná tě bude chtít jen pro sebe a já tě víckrát neuvidím. Možná tě vyhodí. Ale rozhodne se on. A ty se konečně vyspíš."
 
-Spát. To slovo mě píchlo, protože spát uměl v naší posteli vždycky jen Martin — člověk, co nedělá věci, ze kterých by se nespalo. A já jsem si v tu chvíli, nahá na dece v cizím loftu, právě protáhlá z obou stran, uvědomila, jak dlouho už nespím.
+To slovo mě píchlo. Spát uměl u nás doma vždycky jen Martin. Ležela jsem nahá na dece, čerstvě vzatá i ta, co brala, a spočítala si, kolik týdnů už nespím.
 
-Vítek mě políbil na spánek a u dveří se otočil. „Dobrou. A ne abys to odkládala, dokud ti to za tebe neřekne někdo jinej. To by bylo nejhorší."
+Nela se vrátila s mokrými vlasy. Vítek se obul, dal mi pusu na spánek a ve dveřích se otočil.
 
-Odešel. Já zůstala ležet a poprvé jsem nepřemýšlela o tom, co chci. Přemýšlela jsem o tom, co dlužím — a komu, a jak dlouho už ten dluh běží bez úroku, který se jednou bude muset splatit naráz.
+„A neodkládej to tak dlouho, až mu to řekne někdo jinej. To by bylo nejhorší."
+
+Šli dolů spolu. Slyšela jsem je na schodech, její smích a jeho hlas pod ním.
+
+Zůstala jsem ležet. Poprvé jsem nepřemýšlela o tom, co chci. Přemýšlela jsem, co dlužím a jak dlouho už to běží. Ve sklenici na parapetu ležely mezi vajgly třešňové pecky.
 
 
-## Kapitola sedmá a půl: Přiznání
+## 10. Přiznání
 
 Řekla jsem mu to ve středu po večeři.
 
-Kuřecí prsa s brokolicí a česnekem — Martinovo jídlo, to, co dělá, když je doma a chce uvařit něco dobrého a přitom jednoduchého. Vaří přesně, v mezích svého repertoáru, bez fantazie a bez chyby. Seděli jsme u stolu, kočka pod ním čekala na zbytek, a já jsem nechala Martina dojíst, protože jsem věděla, že po tom, co řeknu, už dnes jíst nebude.
+Kuřecí prsa s brokolicí a česnekem. Martinovo jídlo, vaří ho, když chce udělat něco dobrého a nechce nic riskovat. Seděli jsme u stolu, Kateřina čekala pod židlí na kůži, a já ho nechala dojíst, protože jsem věděla, že po tom, co řeknu, už jíst nebude.
 
 „Martine."
 
-Zvedl oči. Poznal to — poznal tón. Devět let, poznáme si tóny. Vzal talíř, odnesl ho do dřezu; to je jeho příprava na těžký hovor, ten přesun talíře. Talíř o nerez jednou suše cinkl. Sedl si zpátky a čekal s rukama na stole.
+Zvedl oči. Poznal to podle tónu; po devíti letech se tóny poznají. Vzal talíř a odnesl ho do dřezu. Tak se Martin chystá na těžký hovor, uklidí si stůl. Talíř cinkl o nerez. Sedl si zpátky a položil ruce před sebe.
 
-„Spala jsem s jinými lidmi," řekla jsem. „Ve víc lidech. V loftu."
+„Spala jsem s jinými lidmi. S víc lidmi. V loftu."
 
-Ticho. Nechala jsem ho — ne z krutosti, bylo jeho.
+Mlčel. Nechala jsem ho.
 
-„Tomáš, fotograf. Vítek, kuchař. A Nela." Pauza. „Ano, i Nela."
+„Tomáš, to je fotograf. Vítek, kuchař. A Nela." Polkla jsem. „Jo. I Nela."
 
-Díval se na mě a v obličeji se mu nehnul jediný sval, a já jsem byla na vteřinu blázen, co si myslel, že to vezme klidně — než mi došlo, že to není klid.
+Díval se na mě a v obličeji se mu nepohnulo nic. Na vteřinu jsem si troufla myslet, že to vezme v klidu. Potom mi došlo, že to klid není.
 
-„Kolikrát," řekl.
+„Kolikrát."
 
-„Martine—"
+„Martine…"
 
-„Ptám se na číslo. Ty čísla umíš." Hlas měl rovný a tichý a ten klid byl horší než křik. „Kolikrát."
+„Ptám se na číslo. Čísla umíš." Mluvil rovně a potichu. „Kolikrát."
 
-„Já je nepočítala."
+„Nepočítala jsem to."
 
-„Ty počítáš všechno." Vstal. Ne prudce. Postavil se k oknu zády ke mně a já jsem viděla, jak mu jdou ramena nahoru, jak se mu napínají záda. „Ty počítáš čtyřicet tisíc v nějakým výkazu měsíc, ale tohle jsi nepočítala. Aha."
+„Ty počítáš všechno." Vstal. Postavil se k oknu zády ke mně a já viděla, jak se mu zvedají ramena. „Čtyřicet tisíc v nějakým výkazu hledáš měsíc. Ale tohle jsi nepočítala."
 
 „Promiň."
 
-Otočil se. A teď už tam ten klid nebyl. „Za co se omlouváš. Že jsi šukala fotografa? Kuchaře? Svoji nejlepší kamarádku?" Každé jméno řekl, jako by ho odplivl. „Nebo za to, že jsi mě nechala u toho stolu jíst to zasraný kuře, jako by byl normální středeční večer, zatímco ty jsi to v hlavě měla celý naskládaný a čekala, až dojím?"
+Otočil se, a klid byl pryč. „Za co přesně? Že jsi šukala s fotografem? S kuchařem? Se svojí nejlepší kamarádkou?" Každé slovo vyplivl zvlášť. „Nebo za to, žes mě tu nechala sníst to zasraný kuře, jako by byla normální středa, a čekalas, až dojím?"
 
-„Já nevěděla, jak to říct jinak."
+„Nevěděla jsem, jak to říct jinak."
 
-„Jo. To je tvoje. Ty vždycky víš, jak něco neříct." Přešel místností. „Devět let. Devět let jsem si myslel, že jsme nudný, ale poctivý. A ty jsi byla… kde. V loftu. V tom svým loftu."
+„Jo. To ty nevíš nikdy. Ty víš vždycky jen, jak něco neříct." Přešel kuchyň ke dveřím a zpátky. Kateřina vylezla zpod židle a zmizela v předsíni. „Devět let. Já si devět let myslel, že jsme nudný, ale rovný. A tys byla kde. V loftu. V tom svým loftu."
 
-A v tu chvíli, protože už nebylo co schovávat a protože jsem mu to dlužila celé, jsem řekla i druhou věc.
+A protože už nebylo co schovávat a protože jsem mu to dlužila celé, řekla jsem i to druhé.
 
-„Martine. Ten loft není moje investice. Nikdy nebyl. Patří Nele. Zdědila ho a dala mi klíče. Já jsem ti tehdy zalhala. Žádnej byt jsem nekoupila."
+„Ten loft není můj. Nikdy nebyl. Je Nelin, zdědila ho po tetě a dala mi klíče. Já ti tehdy lhala. Nic jsem nekoupila."
 
-Zastavil se uprostřed kroku.
+Zastavil se v půlce kroku.
 
-Viděla jsem, jak mu to dochází — pomalu, vrstva po vrstvě, protože Martin myslí v krocích. Že prostor, kam jezdil, není náš. Že peníze, o kterých si myslel, že leží v cihlách, nikdy neexistovaly. A pak se mu obličej úplně zavřel:
+Martin myslí po krocích. Viděla jsem, jak mu to dochází, jedno po druhém. Že byt, kam se mnou jezdil, není náš. Že peníze, které podle něj leží v cihlách, nikdy nikde neležely. A potom se mu obličej zavřel úplně.
 
-„Tu postel," řekl. „Ten Malm. Já ji dvě hodiny šrouboval. V neděli. Na betoně. V cizím bytě." Zasmál se, jednou, krátce a beze smíchu. „Já jsem stavěl postel pro chlapy, který do ní pak —" Nedořekl to. Místo toho přešel do angličtiny, jak to dělá, když mu v dlouhé řeči dojdou česká slova nebo když je řeč moc blízko: „I built the fucking bed."
+„Ta postel," řekl. „Ten Malm. Já ho dvě hodiny šrouboval. V neděli. Na betonu. V cizím bytě." Zasmál se, jednou, nasucho. „Já stavěl postel chlapům, co v ní potom…" Nedořekl to. Přešel do angličtiny, jak to dělá, když mu čeština dojde nebo když je moc blízko: „I built the fucking bed."
 
-„Martine—"
+„Martine…"
 
-„Don't." Zvedl ruku. Dlaň ke mně, ne pěst, ale stěna. „Nech mě."
+„Don't." Zvedl ruku, dlaní ke mně. „Nech mě."
 
 ---
 
-Loft chtěl vidět. To mě zaskočilo — myslela jsem, že bude chtít cokoli, jen ne to. Ale Martin řekl: „Vezmi mě tam," a nedalo se s tím nic dělat, tak jsme jeli.
+Chtěl ten loft vidět. To mě zaskočilo, čekala jsem cokoli jiného. Řekl: „Vezmi mě tam," a nedalo se s tím nic dělat.
 
-V autě ticho. Zapnul rádio, vypnul rádio. Volant držel dvěma prsty místo třemi, ten jeho marker, když je nervózní — a já jsem ho devět let znala a teď jsem se na ty dva prsty dívala a nesměla nic říct.
+V autě bylo ticho. Zapnul rádio, vypnul rádio. Volant držel dvěma prsty místo třemi, to dělá, když je nervózní. Znám to devět let. Dívala jsem se na ty dva prsty a nesměla nic říct.
 
-Nahoře obešel prostor pomalu, jako kdysi Tomáš, jen úplně jinak. Tomáš se díval po světle. Martin se díval po stopách. Postel. Deka na podlaze — u té se zastavil dýl. Okno. Pak roh.
+Nahoře obešel místnost pomalu, podobně jako kdysi Tomáš, a úplně jinak. Tomáš se díval po světle. Martin po stopách. Postel. Deka na zemi; u té stál nejdéle. Sklenice na parapetu, vajgly a třešňové pecky. Okno. Roh.
 
-„To je ten kabel," řekl. „Co jsi mi o něm vyprávěla. Tvůj symbol."
+„To je ten kabel," řekl. „Cos mi o něm povídala."
 
 „Jo."
 
-Díval se na něj dlouho a já jsem čekala, že něco řekne, něco trpkého, nějakou tezi o tom, jak je celý ten kabel pitomost — a on neřekl nic, jen se od něj nakonec odvrátil. Pak ho našla fotka na zdi. Ta od Tomáše — kabel v centru, ráno za oknem. Nebyla na ní žádná těla, žádný důkaz, jen ten zatracený kabel. Postál u ní dlouho.
+Díval se na něj dlouho. Čekala jsem něco trpkého. Neřekl nic a odvrátil se. A našel fotku na zdi, přibitou čtyřmi hřebíčky: kabel, okno, ráno. Žádná těla, žádný důkaz, jen ten pitomý kabel.
 
-„Hezká fotka," řekl nakonec.
+Stál před ní a já slyšela, jak dýchá.
 
-Pak ke mně přišel. Vzal mě za ruku. Nečekala jsem to — chvíli jsem si myslela, že snad chce, abychom to nějak přemostili tělem, hned, tady. Přitáhl si mě, políbil mě tvrdě, beze vší té devítileté metody —
+„Hezká fotka," řekl.
 
-a pak se zastavil. Odtáhl se. Zavřel oči.
+Pak šel ke mně. Vzal mě za ruku, přitáhl si mě a políbil, tvrdě, bez jakékoli metody. Chvíli jsem si myslela, že to chce přemostit tělem, hned, tady.
 
-„Kurva," řekl tiše. „Nejde to."
+Zastavil se. Odtáhl se. Zavřel oči.
 
-„To nevadí—"
+„Kurva. Nejde to."
 
-„Nedotýkej se mě." Pustil mě a couvl. „Promiň. Já… ne. Ne teď. Nemůžu být tam, kde byli oni, a tvářit se, že to je to samý."
+„To nevadí."
 
-Vzal si tričko. Chvíli stál uprostřed cizího loftu, velký, ztracený, můj manžel, a já jsem na dece seděla a někde hluboko pod tou bolestí ucítila úlevu, že je naštvaný — naštvaného Martina aspoň poznávám. A hned jsem se za tu úlevu styděla, protože i jeho hněv jsem si brala pro sebe, jako všechno ostatní.
+„Nesahej na mě." Pustil mě a ustoupil. „Promiň. Já… ne. Nemůžu bejt tam, kde byli oni, a dělat, že je to stejný."
 
-„Já jedu k Pavlovi," řekl. „Na pár dní. Nevolej mi. Já zavolám, až budu vědět, co ti chci říct."
+Stál uprostřed cizího bytu, velký a ztracený. Seděla jsem na kraji postele, kterou smontoval, a pod vším tím ostatním jsem ucítila úlevu: je naštvaný. Naštvaného Martina aspoň poznávám. Hned jsem se za ni zastyděla. I jeho vztek jsem si vzala pro sebe, jako všechno ten rok.
+
+„Jedu k Pavlovi," řekl. „Na pár dní. Nevolej mi. Zavolám já, až budu vědět, co ti chci říct."
 
 „Martine."
 
-Zastavil se u dveří.
+Zastavil se u dveří, ruku na klice.
 
-„Já devět let nabízel čaj," řekl. Tiše, do dveří, ne ke mně. „Ptal jsem se každej večer, jestli nechceš čaj. Devět let. A teď vím, že ses celou tu dobu chtěla zeptat na něco úplně jinýho, a já jsem ti místo toho nosil čaj." Otočil se. Oči měl suché. „To není tvoje vina, Sašo. To je naše vina. Ale tys s tím aspoň něco udělala. Já jsem dělal čaj."
+„Já devět let nabízel čaj," řekl. Do dveří, ne mně. „Každej večer jsem se ptal, jestli nechceš čaj. Devět let. A tys celou tu dobu potřebovala, abych se zeptal na něco úplně jinýho. A já ti nosil čaj." Otočil se. Oči měl suché. „Za to nemůžeš jen ty. Za to můžem oba. Jenže tys s tím aspoň něco udělala. Já dělal čaj."
 
-Odešel. Slyšela jsem ho na schodech, pak dole auto, pak ticho.
+Slyšela jsem ho na schodech, dole bouchly dveře auta. Odjel.
 
 ---
 
-Zůstala jsem na dece v Nelině loftu, ve čtvrti, kterou jsem si zamilovala, v prostoru, kde mě devět let nikdo neposuzoval, a poprvé za celý ten rok jsem se v něm cítila úplně sama — ne tou dobrou samotou, o které jsem si tolik napsala. Tou druhou.
+Seděla jsem na posteli v Nelině loftu, v místě, kde mě rok nikdo neposuzoval, a poprvé jsem v něm byla sama tak, jak jsem to nechtěla.
 
-Nepřespala jsem tam. Nešlo to. Jela jsem domů do bytu, kde nikdo nebyl, lehla si do postele, kterou Martin nestavěl, a nespala jsem, a poprvé jsem mu nezáviděla, že on spát umí — protože jsem věděla, že tu noc u Pavla na gauči nespí ani on.
+Spát jsem tam nezůstala. Jela jsem tramvají domů do prázdného bytu, lehla si do naší postele a nespala. Poprvé jsem Martinovi nezáviděla, že on spát umí. Věděla jsem, že tu noc u Pavla na gauči nespí ani on.
 
-Ráno jsem si uvařila jedno kafe. Bez cukru, s trochou mléka. Stálo přede mnou na lince a já jsem se na ně dívala a nemohla ho pít, protože devět let mi ho nosil on, a já jsem teď seděla nad vlastním šálkem a poprvé mi došlo, že si po těch devět let pamatoval, jak ho piju. A že jsem mu to nikdy neřekla. A že nevím, jestli mi ho ještě někdy uvaří.
+Ráno jsem si udělala kafe. Bez cukru, s trochou mléka. Stálo přede mnou na lince a já se na něj dívala a nemohla ho vypít. Devět let mi ho nosil on. Devět let si pamatoval, jak ho piju, a já mu za to ani jednou nepoděkovala, protože se za samozřejmosti neděkuje.
+
+Nevěděla jsem, jestli mi ho ještě někdy uvaří. Vylila jsem ho do dřezu a šla do práce.
 
 
-## Kapitola sedmá a tři čtvrtě: Gauč
+## 11. Gauč
 
 Martin byl u Pavla čtyři dny.
 
-Nevolala jsem, jak řekl. Byly to nejdelší čtyři dny v devíti letech. Poprvé jsem nevěděla, jestli se ten byt ještě počítá jako náš, nebo jestli už je jen můj. Chodila jsem po něm jako po výkazu, ve kterém nesedí součet a já netuším, jestli chyba je o čtyřicet tisíc nebo o celé manželství.
+Nevolala jsem. Chodila jsem po bytě a nevěděla, jestli je ještě náš, nebo už jen můj. Jeho kartáček stál v kelímku. Jeho běžecké boty stály v předsíni špičkami ke zdi. Krmila jsem Kateřinu, která chodila od dveří k miskám a zpátky a dívala se na mě, jako bych ho někam založila.
 
-Pátý den večer přišel. Odemkl si vlastním klíčem — pořád ho měl a použil ho —, postavil tašku do předsíně a zůstal stát v kuchyni, ramena svěšená, obličej člověka, co čtyři noci spal špatně na cizím gauči.
+Pátý den večer zarachotil v zámku klíč. Pořád ho měl a použil ho. Postavil tašku v předsíni a přišel do kuchyně. Vypadal jako člověk, který čtyři noci spal na rozkládacím gauči v pokoji, kde sousedovic dítě cvičí na flétnu.
 
-„Přemýšlel jsem," řekl. „Budeš poslouchat, nebo budeš mluvit?"
+„Přemejšlel jsem," řekl. „Budeš poslouchat, nebo mluvit?"
 
 „Poslouchat."
 
-„Dobře." Opřel se o linku, ruce zkřížené. „Můžu odejít. To je jedna možnost a je čistá. Vezmu si věci, rozdělíme to, budem na sebe slušný. To bych zvládl a nikdo by mi nemoh nic vyčíst." Pauza. „Druhá možnost je, že zůstanu, a ta čistá není, protože já ti to neumím odpustit jako v knížce, kde se někdo nadechne a je hotovo. Já ti to budu vyčítat. Po nocích. Nečekaně. Budu žárlit na chlapy, který už ani neuvidím. Budu si představovat věci, co jsem neviděl, a ty představy budou horší než skutečnost. To všechno bude. A já zůstávám i s tím — pokud zůstávám."
+„Dobře." Opřel se o linku a založil ruce. „Můžu odejít. To je jedna možnost a je čistá. Vezmu si věci, rozdělíme to, budem na sebe slušný. To bych zvlád. Byl jsem se podívat na dva byty, abys věděla. Jeden na Palmovce byl dobrej." Nechal to chvíli viset. „Druhá možnost je, že zůstanu. Ta čistá není. Já ti to neumím odpustit jako ve filmu, že se člověk nadechne a je to. Budu ti to vyčítat. V noci. Z ničeho nic, u nádobí. Budu žárlit na chlapy, který už nikdy neuvidím. Budu si představovat věci, který jsem neviděl, a budou horší než to, co bylo. Tohle všechno bude. A jestli zůstanu, tak s tím."
 
-Mlčela jsem, protože řekl mlčet.
+Mlčela jsem.
 
-„A třetí věc." Tady se mu poprvé zlomil hlas, jen kousek, a hned ho srovnal. „Nechci se vrátit k tomu, co bylo předtím. K tomu čaji. K tý posteli, kde počítáš výkazy, zatímco jsem v tobě. Jestli zůstanu, tak ne proto, abysme zalepili devět let a jeli dál stejně. To bych radši odešel. Když už mě tohle stálo tolik, chci za to aspoň tebe celou. Ne tu zaokrouhlenou. Celou. I tu část, co potřebuje věci, který jsem ti devět let nedal, protože jsem se nezeptal."
+„A třetí věc." Tady se mu poprvé zadrhl hlas a hned ho srovnal. „Nechci zpátky to, co bylo. Ten čaj. Tu postel, kde ležíš pode mnou a počítáš. Jestli zůstanu, tak ne proto, abysme to zalepili a jeli dál. To radši tu Palmovku. Když už mě to stálo tolik, chci za to tebe celou. Ne zaokrouhlenou. I tu půlku, co potřebuje věci, který jsem ti nedal, protože jsem se nezeptal."
 
-Dlouho jsem nedýchala. Pak: „Smím mluvit?"
+Dlouho jsem nedýchala.
+
+„Můžu už?"
 
 „Jo."
 
-„Zůstaň," řekla jsem. „A vyčítej. Žárli. To unesu. Co bych neunesla, je kdybys zůstal a dělal, že se nic nestalo. To by nás zabilo potichu, jako nás skoro zabilo to předtím."
+„Zůstaň. A vyčítej. A žárli, to unesu. Neunesla bych, kdybys zůstal a dělal, že se nic nestalo. To by nás zabilo. Pomalu, jako nás skoro zabilo to předtím."
 
-Martin přikývl. Pak řekl: „Dneska spím na gauči. Ne na truc. Potřebuju ještě pár nocí, kdy se tě nedotknu, abych si srovnal, co k tobě teď cítím. Není to trest. Je to inventura."
+Přikývl. „Dneska spím na gauči. Ne natruc. Potřebuju pár nocí, kdy na tebe nesáhnu, abych věděl, co k tobě mám." Odlepil se od linky. „Není to trest. Je to inventura."
 
 To slovo si vybral schválně.
 
-Spal na gauči tři noci. Čtvrtou si lehl do ložnice, zády ke mně, nedotkl se. Pátou totéž. Šestou jsem ho slyšela vstát a jít k počítači, a tiché klapání klávesnice v nočním bytě, a myslela jsem, že pracuje, protože tak Martin vždycky držel hlavu nad vodou — prací.
+Spal na gauči tři noci. Čtvrtou si lehl do ložnice zády ke mně. Pátou stejně. Šestou jsem slyšela, jak vstává a jde k počítači. Klapání kláves v nočním bytě. Myslela jsem, že pracuje. Tím se Martin vždycky držel nad vodou.
 
 ---
 
-Ráno jsem se podívala do historie prohlížeče. Ze strachu.
+Ráno jsem se mu podívala do historie prohlížeče. Ze strachu, a nejsem na to pyšná.
 
-Záložky. Spousta záložek. Anatomie submise. Průvodce dominancí pro začátečníky. Aftercare a proč na něm záleží. Když má partner potřeby, které jsi nenaplnil. Jak zavést BDSM do dlouholetého vztahu. A jeden výraz, co se vracel: *negotiated power exchange.* Vyjednané předání moci. Smlouva. Proces, pravidla, něco, co se dá formulovat jako dohoda — Martin si našel dveře do mého světa zrovna tam, kde to vypadalo jako jeho svět.
+Záložky. Desítky. *Průvodce pro začínající dominanty. Aftercare a proč na něm stojí všechno ostatní. Jak poznat, že partnerka neříká, co potřebuje. BDSM v dlouholetém vztahu: kde začít.* A jeden pojem, který se vracel: *negotiated power exchange.* Vyjednané předání moci. Pravidla, rozsah, podmínky ukončení. Martin si našel dveře do mého světa tam, kde vypadal jako ten jeho. Jako smlouva.
 
-Přišel do kuchyně za mnou, s kávou, podíval se na monitor a pochopil, že vím.
+Přišel do kuchyně s hrnkem, uviděl monitor a pochopil.
 
 „Jo," řekl.
 
 „Jo."
 
-„Studuju. Tejden, možná víc." Postavil hrnek. „Z prvního článku jsem pochopil jednu věc: dominance z impotence nefunguje. Musí vycházet z toho, kdo seš, ne z toho, co chceš dohnat. Takže nejdřív musím vědět, jestli je tohle ve mně, nebo jestli to jen předstírám, abych tě udržel."
+„Čtu to tejden." Postavil hrnek. „Z prvního článku jsem si odnes jedno. Že to nejde dělat z toho, že chceš něco dohnat. Musí to bejt v tobě. Takže napřed potřebuju vědět, jestli to ve mně je, nebo jestli to jen hraju, abych tě neztratil."
 
-„A je to v tobě?"
+„A je?"
 
-Dlouze se na mě podíval. „Nevím. Proto to studuju. A nebudu předstírat, že vím, protože předstírat před tebou v tomhle by bylo to nejhorší, co můžu udělat." Napil se. „Ale něco ti řeknu. Když čtu o tom, jak někoho svázat tak, aby se konečně uvolnil — mě to nenechává chladným. A to mě překvapilo víc než cokoliv, cos mi řekla ty."
+Díval se na mě dlouho. „Nevím. Proto to čtu. A nebudu ti tvrdit, že vím, protože zrovna v tomhle ti lhát nechci." Napil se. „Ale něco ti řeknu. Když čtu o tom, jak někoho svázat tak, aby konečně povolil, tak mě to nenechává klidným. A to mě překvapilo víc než všechno, cos mi řekla ve středu."
 
-Chtělo se mi rozplakat — z toho, že i tohle se dá nastudovat, a že ho to nedělá menším mužem.
+Bylo mi do breku. Že se i tohle dá nastudovat. A že ho to nedělá menším.
 
 ---
 
-Za týden mu přišla zásilka — ne domů, na Zásilkovnu na Holešovickém náměstí. Vyzvedl ji v sobotu, přinesl černou tašku jako do fitka a rozložil obsah na postel doma.
+Za týden mu přišel balík do výdejny na Ortenově náměstí. Vyzvedl ho v sobotu, přinesl v černé sportovní tašce a vyskládal na postel. Doma, na naše povlečení s proužkem.
 
-Kožená pouta s podšívkou — tmavě modrá, ne černá. „Modrá je pohodlnější na pohled," řekl, a já jsem poznala, že nad tím detailem strávil čas. Hedvábný šátek. Lano, tenké, červené, bavlna. Wartenbergovo kolečko v pouzdře. Lubrikant. Vibrátor, střední, nic extrémního. Kondomy.
+Kožená pouta s měkkou podšívkou, tmavě modrá. „Černý mi přišly jak z pornografie," řekl, a já poznala, že nad tou barvou strávil večer. Hedvábný šátek. Lano, tenké, červené, bavlněné. Wartenbergovo kolečko v pouzdře, vypadalo jako nástroj od zubaře. Lubrikant, vibrátor střední velikosti, kondomy.
 
-Díval se na to vyskládané a v obličeji měl to napětí jako před prezentací, o které ví, že je dobrá, a neví, jak ji přijmou.
+Stál nad tím jako před prezentací, o které ví, že je dobrá, a neví, jak dopadne.
 
-„Načetl jsem se víc, než jsem čekal. A chci to zkusit. Jestli chceš ty."
+„Chtěl bych to zkusit. Jestli chceš ty."
 
-„Chci. Ale potřebuju bezpečnostní slovo."
+„Chci. Ale potřebuju slovo. Pro případ."
 
-„To vím. Jaký?"
+„Vím. Jaký?"
 
 „Výkaz."
 
-Zvedl obočí. „Výkaz?"
+Zvedl obočí.
 
-„Protože to slovo znám do morku kostí a nikdy ho neřeknu omylem u ničeho jinýho. A protože —" usmála jsem se poprvé za ten týden „— to bude jediný výkaz, u kterýho budu chtít, abys přestal počítat."
+„Znám ho nazpaměť a u ničeho jinýho v posteli ho omylem neřeknu." Usmála jsem se, poprvé za čtrnáct dní. „A bude to jedinej výkaz, u kterýho po tobě budu chtít, abys přestal."
 
-Něco mu přejelo přes obličej, skoro úsměv. „Výkaz. Dobře." Pak si oblékl to šedivé tričko z IT konference 2019, na kterém byl kdysi na fotce nejšťastnější člověk v místnosti, a jeli jsme do loftu — do toho loftu, kde se to všechno stalo, a oba jsme věděli, že tam jdeme schválně, že to je součást toho, že to nebudeme obcházet.
+Skoro se usmál taky. „Výkaz. Dobře."
 
----
-
-Byl jiný.
-
-Nebyl cizí, spíš verze sebe, kterou jsem znala jen po povrchu. Svázal mi zápěstí těmi modrými pouty, pomalu, a zkontroloval dvěma prsty, jestli neškrtí — přečetl si to, ten detail, a dělal ho přesně —, a já jsem ležela na dece se zápěstími nad hlavou a byla jsem vydaná svému vlastnímu manželovi způsobem, jakým jsem mu za devět let nebyla nikdy.
-
-Líbal mě po těle beze spěchu, a já čekala tu jeho metodu, ten naučený postup, a ona tam zpočátku byla — bylo na něm vidět, že si v hlavě odškrtává, co kde četl. A pak, někde mezi mým břichem a stehny, se to zlomilo. Přestal odškrtávat. Začal poslouchat. Sklonil se mezi má kolena a vzal mě do úst, a poprvé za devět let to dělal, protože chtěl — jazykem, pomalu, a když jsem zvedla boky, přitlačil mi dlaní břicho dolů a držel mě, a já jsem zaúpěla a zatahala za pouta a on nezvedl hlavu. Přestal být student a stal se přítomný.
-
-Plakala jsem. Se svázanýma rukama, neschopná si utřít obličej, jsem brečela a nemohla to skrýt, a styděla se za všechny ty roky, kdy jsem si byla tak jistá, že na nic nečekám.
-
-Martin zvedl hlavu. „To jsou špatný slzy? Mám přestat? Stačí slovo."
-
-„Ne," řekla jsem. „Nejsou špatný. Nepřestávej. Prosím."
-
-A on nepřestal. Lízal mě, dokud jsem se mu neudělala do pusy s rukama nad hlavou, a pak si rozepnul kalhoty a vešel do mě pomalu, díval se mi do očí, dlaň lehce na mém hrdle, a šukal mě pomalu a hluboko a celou dobu se mi díval do očí a nedovolil mi odejít někam dovnitř, jak to dělám. Devět let jsem pod ním počítala výkazy. Teď jsem nepočítala nic. Byla jsem celá tady, svázaná, plačící, otevřená, a poprvé jsem cítila, že je tu se mnou i on — chlap, kterého jsem si v pětadvaceti vzala a pak devět let přehlížela.
-
-Udělali jsme se skoro spolu — za devět let se to stalo možná třikrát, a nikdy takhle. Pak mě rozvázal, promnul mi zápěstí, kde zůstaly slabé červené pruhy, a přitáhl si mě k sobě.
-
-A nakreslil mi prstem na hrudník ležatou osmičku. Tu položenou, bez konce, co se vrací k sobě. Pomalu, znovu a znovu, a neřekl nic. Ani já nic neřekla. Bylo to nové a celé jeho a já jsem nevěděla, kde se to v něm vzalo, a nechtěla jsem se ptát, aby to nezmizelo.
+Oblékl si šedé tričko z konference a jeli jsme do loftu. Tam, kde se to stalo. Oba jsme věděli, že tam jedeme schválně.
 
 ---
 
-Pár dní nato, po další scéně, v tom uvolněném tichu, řekl: „Chci potkat ty tvoje lidi."
+Zapnul mi pouta kolem zápěstí, pomalu, a strčil pod ně dva prsty, jestli neškrtí. Vyčetl to někde a udělal to přesně. Ležela jsem na dece s rukama nad hlavou, vydaná vlastnímu muži, jak jsem mu za devět let vydaná nebyla.
+
+Líbal mě po těle beze spěchu. Čekala jsem jeho starou metodu a zpočátku tam byla, viděla jsem na něm, jak si odškrtává: krk, klíční kost, vnitřní strana lokte, článek třetí. A potom, někde mezi mým břichem a stehny, se to zlomilo. Přestal si odškrtávat a začal poslouchat. Sklonil se mi mezi kolena a vzal mě do pusy. Po devíti letech to poprvé dělal, protože chtěl. Když jsem zvedla boky, přitlačil mi dlaní břicho a podržel mě. Zatahala jsem za pouta. Nezvedl hlavu.
+
+Rozbrečela jsem se. Se svázanýma rukama jsem si nemohla utřít obličej ani ho schovat. Styděla jsem se za všechny ty roky, kdy jsem si byla jistá, že od něj nic nečekám.
+
+Zvedl hlavu. „To je špatnej pláč? Mám přestat? Stačí říct."
+
+„Není. Nepřestávej. Prosím."
+
+Nepřestal. Udělala jsem se mu do pusy s rukama nad hlavou. Potom si rozepnul kalhoty a vešel do mě, pomalu, dlaň zlehka na mém krku, a díval se mi do očí. Nedovolil mi je zavřít. Devět let jsem pod ním něco přepočítávala. Teď jsem byla svázaná, ubrečená a nikde jinde. A on tam byl taky. Chlap, kterého jsem si v pětadvaceti vzala a potom devět let přehlížela.
+
+Udělali jsme se skoro spolu. Za celé manželství se to stalo možná třikrát, a nikdy takhle.
+
+Rozepnul mi pouta a třel mi zápěstí, kde zůstaly světlé pruhy. Přitáhl si mě. Potom mi začal prstem něco kreslit na hrudní kost. Chvíli trvalo, než jsem poznala co: ležatou osmičku. Pořád dokola, pomalu.
+
+Nezeptala jsem se, kde se to v něm vzalo. Bála jsem se, že by přestal.
+
+---
+
+Pár dní nato, po druhém pokusu, který se povedl míň (zapomněl klíček od pout doma a museli jsme se smát), řekl do stropu: „Chci je poznat. Ty tvoje lidi."
 
 Zvedla jsem hlavu. „Proč?"
 
-„Protože viděli kus tebe, kterej já neviděl devět let. A já se toho už nechci bát." Pauza. „Bál jsem se. Že nejsem dost. Že si vedle nich budu připadat jako blbej chlap, co neumí věci. Teď se bojím míň. Ne že bych věděl, jestli dost jsem. Já nevím. Spíš mi je teď jedno, jestli jsem víc nebo míň. Chci jenom vědět, kdo všechno tě má rád."
+„Protože viděli kus tebe, kterej já neviděl devět let. A už se toho nechci bát." Polkl. „Bál jsem se, že vedle nich budu ten blbej manžel, co neumí nic. Teď se bojím míň. Ne že bych věděl, jestli stačím. To nevím. Spíš mi začíná bejt jedno, kdo je víc. Chci jen vědět, kdo všechno tě má rád."
 
-Položila jsem mu ruku na hruď. Cítila jsem pod ní srdce, jak jde rychleji, než jeho klidný hlas přiznával.
+Položila jsem mu dlaň na hrudník. Srdce mu šlo rychleji, než přiznával hlas.
 
-„Tomáš se zamiloval a musel odejít," řekla jsem. „Vítek mi řekl, ať ti to povím. Nela je moje kamarádka devět let. Žádný z nich není víc dost než ty, Martine. Jenom jsou jiní. A tys za poslední dva tejdny udělal věc, kterou neudělal žádnej z nich — zůstal jsi."
+„Tomáš se zamiloval a odešel," řekla jsem. „Vítek mi řek, ať ti to povím. Nelu znám devět let. Nikdo z nich není víc než ty. Jsou jiný. A tys udělal něco, co neudělal žádnej z nich. Zůstals."
 
-Neřekl na to nic. Jen mi nakreslil osmičku na zápěstí, přesně tam, kde po poutech zůstaly ty bledé pruhy.
+„Zatím," řekl.
+
+Nechala jsem to tak. Měl na to slovo právo.
 
 
-## Kapitola osmá: Rozpuštění
+## 12. Salon
 
-Salon Holešovice pořádal jednou za čtvrt roku Velký večer.
+Salon pořádal jednou za čtvrt roku Velký večer.
 
-Oficiálně se tak nejmenoval — ten název koloval mezi hosty jako vtip, co se stal pravdou. Běžný večer měl kapacitu čtyřicet párů. Velký večer osmdesát lidí, víc místností, živý DJ, bar s barmany, co uměli víc než čepovat. Vstup dražší, pozvánka na vyžádání. Filip a Jana nás pozvali.
+Oficiálně se tak nejmenoval, říkali mu tak hosté a ujalo se to. Běžný večer byl pro čtyřicet lidí. Na Velký jich přišlo osmdesát, otevřely se obě zadní místnosti, hrál DJ a za barem stáli dva. Vstupné vyšší, pozvánka jen na doporučení. Nás doporučila Nela a pozvali Filip s Janou, kterým to patřilo.
 
-Byl srpen, druhý pátek. Martin ve smokingu, já v červených šatech s výstřihem do zad. Vybrala jsem si je sama, bez dvojího pohledu do zrcadla — podívala jsem se a věděla. Před rokem bych si je netroufla ani zkusit.
+Byl druhý pátek v srpnu. Martin v obleku, který měl naposled na svatbě bratrance. Já v červených šatech s holými zády. Vzala jsem je z ramínka, podívala se do zrcadla jednou a nechala si je. Před rokem bych si je nezkusila ani v kabince.
 
-Martin byl v autě nervózní. Volant držel dvěma prsty místo třemi. „Bojíš se?" zeptala jsem se. „Ne. Jsem zvědavej." „A co chceš dneska ty?" Zamyslela jsem se. „Chci tě vidět," řekla jsem. „Jak se chováš v prostoru, kde se to dělá jinak." Neptal se, co znamená *jinak*. Pochopil.
+V autě držel volant dvěma prsty.
 
----
+„Bojíš se?"
 
-Filip a Jana nás čekali u vchodu. Jana v těch fialových šatech s rukávy, klidná, uspořádaná; Filip v saku bez kravaty. Martin si s nimi potřásl rukou a rozhlédl se. „Čekal jsem víc červený. Víc bordelu."
+„Ne. Jsem zvědavej." Přehodil rychlost. „Trochu se bojím."
 
-„Tohle slovo tady nepoužívej," řekl Filip mírně. „Lidi to nemají rádi."
+„Čeho?"
 
-„Promiňte," řekl Martin hned.
+„Že tam budu jedinej, kdo neví, kam s rukama."
 
-„Není zač. Jen příště."
-
-Jana mě vzala k baru, Martin zůstal s Filipem u řečí o cirkulaci vzduchu při větší kapacitě — normální hlasy, normální konverzace v prostoru, kde za zdí někdo někoho přivazoval k lavici.
-
-„Chci se zeptat na jednu věc," řekla jsem Janě, když jsem si objednala gin. „Co se stane, když někdo překročí hranici."
-
-Jana zvedla oči od vody. „Proč se ptáš?"
-
-„Protože to chci umět rozeznat. Viděla jsem jednou situaci a nebyla jsem si jistá, jestli to byl přestupek, nebo jen nešikovnost."
-
-„Nešikovnost se omluví. Přestupek se řeší. Rozdíl je v tom, jestli ten člověk viděl, že druhý nechce, a udělal to přesto." Postavila sklenku. „Když to uvidíš, voláš Patrona. Tři jsou tu dneska. A vždycky je tu někdo, komu se dá říct — já, Filip. Vždycky." Podívala se na mě přímo. „Pamatuj si to. Tady se nikdo nedívá jinam."
-
-Přikývla jsem a uložila si to.
+„Do kapes. Tak to dělají všichni."
 
 ---
 
-Kolem půl jedenácté se prostor přebarvil do tepla a Martin za mnou přišel do zadního traktu — místnosti s pohovkami po stranách, kde bylo víc prostoru na dívání i na to být viděn.
+Byl to bývalý sklad v Dělnické, zvenku jen ocelové dveře a zvonek bez jmenovky. Filip a Jana stáli v předsálí. On šedivý, v saku bez kravaty, architekt, jak jsem se dozvěděla později. Ona ve fialových šatech s dlouhým rukávem a se sklenicí vody; vypadala jako někdo, kdo má v hlavě zasedací pořádek.
 
-Byl jiný. Tišší, soustředěný.
+Martin jim podal ruku a rozhlédl se. „Čekal jsem to červenější. Větší bordel."
 
-„Pár u sloupu," řekl tiše. „Ona ho bere do pusy a on jí přitom recituje něco do ucha a oba se u toho usmívají. Čekal jsem leccos, ne tohle. Že to bude takhle… klidný."
+„Tohle slovo si tu odpusťte," řekl Filip mírně. „Lidi na něj neslyší rádi."
 
-„Lidi, co to dělají roky, mají jinej výraz."
+Martin zrudl. „Omlouvám se."
 
-Díval se na mě. A pak řekl větu, kterou jsem od něj nikdy nečekala, řekl ji potichu a rovně, bez té devítileté metody: „Chci tě tady. Před lidma. Aby viděli, jaká seš, když seš celá. A chci to vidět hlavně já."
+„To nic. Říká to napoprvé každej druhej."
 
-Něco mi spadlo do podbřišku. „Víš jistě?"
+Jana mě odvedla k baru. Martin zůstal s Filipem a slyšela jsem je, jak rozebírají vzduchotechniku pro osmdesát lidí. Normální hlasy, normální řeč, a za zdí někdo někoho přivazoval k lavici.
 
-„Ne. Ale chci to víc, než si jistej nejsem."
+Objednala jsem si gin.
 
-Posadil si mě na klín na jednu z těch pohovek, zády k sobě, a já jsem cítila, že se na nás od vedlejší pohovky někdo dívá — ta žena v červené sukni, Klára, sama, se sklenkou, sledovala nás tím způsobem, co není dotěrný, jen přítomný —, a místo abych se stáhla, otevřela jsem se tomu pohledu. Martin mi shrnul šaty z ramen, pomalu, a já jsem mu dovolila, aby mě svlékl před cizími lidmi, a poprvé v životě jsem nepočítala, kdo se dívá. Zajel mi rukou mezi nohy zezadu, prsty, a já byla mokrá tak, že to slyšel, a tiše mi do zátylku řekl: „Bože, ty to máš ráda. Že se koukaj." A měla.
+„Můžu se na něco zeptat? Co se stane, když někdo přetáhne."
 
-Otočil mě, položil na pohovku a vzal mě tam, mezi těmi lidmi, pomalu a beze studu, dlaň na mém hrdle, díval se mi do očí. A poprvé za celý ten rok to nebyl můj scénář. Celý rok jsem všechno režírovala — koho pozvu, kdy, kdo dostane klíč —, a tady, na téhle pohovce, jsem režii pustila z ruky a nechala vést jeho, a to odevzdání bylo silnější než kterýkoli orgasmus, co jsem si ten rok zorganizovala. Udělala jsem se nahlas, bez ohledu na sál, a on hned za mnou, čelo opřené o moje, a kolem nás pokračoval Salon svým klidným, samozřejmým provozem.
+Jana se na mě podívala přes sklenici. „Proč se ptáte?"
 
-A přesně v té chvíli, ještě než jsme popadli dech, jsem z vedlejší místnosti uslyšela to „Ne".
+„Chci to umět poznat. Kdy je to nešikovnost a kdy něco horšího."
+
+„Nešikovnej se omluví a je to. To horší poznáte podle jedný věci: viděl, že ten druhej nechce, a pokračoval." Postavila sklenici. „Když to uvidíte, najdete někoho s modrou páskou na ruce. Dneska jsou tu tři. Nebo mě, nebo Filipa. Vždycky tu někdo je." Dotkla se mého předloktí. „Tady se nikdo nedívá jinam. Na tom to celý stojí."
+
+Uložila jsem si to mezi věci, které se můžou hodit, a nenapadlo mě, že ještě ten večer.
+
+U schodů do patra stála žena v ocelově šedých šatech a dívala se na mě o chvilku déle než ostatní. Usmála jsem se. Kývla a otočila se k baru. Někoho mi připomínala. V tom světle to mohl být kdokoli.
 
 ---
 
-Ostré. Pak ticho. Pak totéž „Ne", ale slabší.
+Kolem půl jedenácté se ztlumila světla a hlavní sál se pomalu vyprázdnil dozadu. Martin si mě našel v místnosti s pohovkami podél zdí. Ruce měl v kapsách.
 
-Cítila jsem, jak Martin nade mnou strnul. Zvedl hlavu, poslouchal. A pak udělal něco, co mě na něm dorazilo víc než všechno předtím: vstal ze mě, z našeho vlastního vrcholu, beze slova si přetáhl košili a šel tam. Nezeptal se mě. Nepočkal, až mu řeknu, jestli to byl přestupek nebo nešikovnost. Šel sám.
+„U toho sloupu," řekl potichu. „Ona ho má v puse a on jí při tom něco šeptá a oba se u toho smějou. Čekal jsem leccos. Tohle ne. Že to bude takhle v klidu."
 
-Stáhla jsem si šaty a šla za ním.
+„Dělají to roky. To je pak vidět."
 
-Na lehátku ležela žena, třicátnice, světlé vlasy sepnuté, a měla ten výraz. Ten, který jsem znala zevnitř — přivřené oči, tělo přepnuté do čekacího režimu, ne-přítomnost, jakou tělo nasadí, když prostor přestal být bezpečný a ono čeká, až to skončí. Jeden muž vedle ní, druhý nad ní, a ani jeden ten výraz nečetl, nebo ho číst nechtěl.
+Díval se na mě. A řekl větu, kterou bych od něj nečekala, rovně a bez přípravy: „Chci tě tady. Před nima. Aby viděli, jaká seš, když seš celá. A hlavně to chci vidět já."
 
-Martin šel rovnou k lehátku. „Promiňte. Myslím, že paní potřebuje prostor."
+Něco mi spadlo do podbřišku. „Víš to jistě?"
 
-Muž nad ní se otočil. „Co vás —"
+„Ne. Ale chci to víc, než kolik to nevím."
 
-„Prostor," zopakoval Martin. Hlasitěji. Ne agresivně — neochvějně, tím svým věcným způsobem, kterým konstatuje fakt, jen tentokrát ten fakt zněl jako stěna. Muž se nadechl k odporu, druhý mu položil ruku na rameno, a oba vstali a odešli bez dalšího slova.
+Posadil si mě na klín, zády k sobě. Z pohovky naproti se na nás dívala žena v červené sukni, sama, se sklenkou bílého. Později jsem se dozvěděla, že se jmenuje Klára. Dívala se pohledem, který nic nechce, jen je u toho. Čekala jsem, že se stáhnu. Otevřela jsem se mu. Martin mi shrnul šaty z ramen a já mu dovolila, aby mě svlékl mezi cizími lidmi. Poprvé v životě jsem nepočítala, kdo se dívá. Zajel mi rukou mezi nohy a byla jsem mokrá tak, že to bylo slyšet.
 
-Martin se postavil ke stěně. Nesahal na tu ženu, nic neříkal, jen stál, aby věděla, že tu někdo je. Přišla jsem blíž. Žena se posadila, podívala se na něj. „Díky." „Jo," řekl Martin. Za vteřinu byla u ní Jana — bůhví odkud, ale rychle —, sáhla jí na rameno, „pojď se mnou", a odvedla ji. Patron přišel hned za ní a řekl Martinovi jen: „Viděl jsem. Postarám se."
+„Ty to máš ráda," řekl mi do zátylku, napůl udiveně. „Že koukaj."
 
-Vrátili jsme se do hlavního sálu. Martin si sedl, dal si pivo, ruka se mu ani netřásla. Položila jsem svou dlaň na jeho.
+Měla.
 
-„Jak jsi věděl, kdy vstoupit?"
+Položil mě na pohovku a vzal si mě tam, pomalu, dlaň na mém krku, oči na mých. A poprvé za celý rok to nebyl můj scénář. Celý rok jsem všechno režírovala já: koho pozvu, kdy, v jakém pořadí. Tady jsem to pustila z ruky a nechala vést jeho. Bylo to silnější než kterýkoli orgasmus, který jsem si ten rok zorganizovala. Udělala jsem se nahlas a on hned po mně, čelo opřené o moje, a Salon kolem nás pokračoval svým klidným provozem.
 
-Chvíli mlčel. „Ten výraz, co měla. Já ho znám." Otočil se ke mně a řekl to úplně tiše, aby to slyšela jen já. „Měla jsi ho ty. Léta. Když jsem byl v tobě a tys koukala do stropu a počítala. Roky jsem si namlouval, že je to klid. Až teď, když jsem ho viděl na cizí ženský, jsem pochopil, co to bylo. A že jsem se choval úplně stejně jako ti dva tamhle — že jsem viděl a nečetl."
+Ještě jsme nepopadli dech, když se z vedlejší místnosti ozvalo „Ne".
 
-Nedokázala jsem na to odpovědět, protože to bylo přesné, přesnější, než jsem si troufla vyslovit sama.
+---
+
+Ostré. Chvíli nic. A znova, slabší.
+
+Martin nade mnou ztuhl. Zvedl hlavu a poslouchal. A potom udělal věc, která mě na něm ten večer dostala víc než všechno předtím: vstal ze mě, natáhl si kalhoty a šel tam. Na nic se mě nezeptal. Nepočkal, až mu řeknu, jestli je to nešikovnost, nebo to horší.
+
+Přetáhla jsem si šaty a šla za ním.
+
+Na lehátku ležela žena kolem třiceti, světlé vlasy sepnuté skřipcem. Jeden muž klečel vedle ní, druhý byl nad ní. A ona měla ten výraz. Přivřené oči, obličej vypnutý, tělo přepnuté do čekání, až to skončí. Znala jsem ho zevnitř. Žádný z těch dvou ho nečetl, nebo číst nechtěl.
+
+Martin došel až k lehátku. „Promiňte. Myslím, že paní potřebuje pauzu."
+
+Ten nahoře se otočil. „Co je vám do…"
+
+„Pauzu," řekl Martin hlasitěji. Neútočil. Oznamoval to, jako oznamuje, že server spadl a nikdo se k němu nedostane, dokud ho nenahodí. Chlap se nadechl, ten druhý mu položil ruku na rameno. Zvedli se a odešli.
+
+Martin udělal dva kroky zpátky a zůstal stát u zdi. Na tu ženu nesáhl a nemluvil na ni. Stál tam, aby věděla, že tu někdo je. Posadila se, přitáhla si přes sebe prostěradlo a podívala se na něj.
+
+„Díky."
+
+„Jo," řekl Martin.
+
+Za vteřinu u ní byla Jana, nevím odkud, sedla si na bobek a mluvila potichu. Za ní muž s modrou páskou. „Viděl jsem je odcházet," řekl Martinovi. „Vyřídím to."
+
+Vrátili jsme se do hlavního sálu. Martin si objednal pivo a vypil půlku na jeden zátah. Ruka se mu netřásla. Položila jsem na ni svoji.
+
+„Jak jsi věděl, že tam máš jít?"
+
+Dlouho mlčel. „Ten výraz, co měla. Já ho znám." Otočil se ke mně a ztišil hlas. „Mělas ho ty. Roky. Když jsem byl v tobě a tys koukala do stropu. Já si říkal, že seš v klidu. Že to tak máš. Až teď, když jsem to viděl na cizí ženský, mi došlo, co to bylo." Točil půllitrem na tácku. „A že jsem byl stejnej jako ti dva. Viděl jsem to a nečet."
+
+Nedokázala jsem na to nic říct. Bylo to přesnější, než bych si kdy troufla vyslovit sama.
 
 „Martine."
 
-„Jo."
+„Hm."
 
-„Jsi tady."
+„Tebe bych nevyměnila."
 
-Podíval se na mě a usmál se. „Jsem."
+Podíval se na mě, jako by zkoumal, jestli to není zaokrouhlené. „Tak jo," řekl.
 
 ---
 
-Jana mi kdysi vykládala o kotvách. Spíš jako slovník než jako instrukci: každý má kotvu, něco nebo někoho, na koho pomyslí, když se prostor zatemní. Před tím rokem by mou kotvou byl rytmus práce — výkaz, reporting, čísla, co sedí.
+Jeli jsme domů ve dvě. Stažené okno, teplá noc, na Hlávkově mostě nikdo.
 
-Seděla jsem vedle Martina, který si pil pivo a díval se do sálu, ani v šoku, ani v rozkoši, jen přítomný. A kotva seděla vedle mě. Celý ten rok jsem stavěla na tom, že nepotřebuju nikoho.
-
-Domů jsme jeli ve dvě. Okno pootevřené, srpnová noc, Praha za sklem.
-
-„Co teď?" zeptal se. „Jestli to budem dělat znova."
+„Co teď?" zeptal se. „Budem tam chodit?"
 
 „Chceš?"
 
-Chvíli nejel, i když svítila zelená. „Chci tam chodit s tebou. Ne kvůli tomu, co se tam dělá. Ale protože ty tam víš, kdo seš. A já se na to chci dívat. A —" zaváhal „— a chci se naučit, kdy mám číst a kdy mám jen být. Tebe jsem nečetl devět let. To si nesu, ne ty."
+Na křižovatce naskočila zelená a on se nerozjel. „Chci tam chodit s tebou. Ne kvůli tomu, co se tam dělá. Ty tam víš, kdo seš, a já se na to chci dívat. A chci se naučit, kdy mám číst a kdy jen bejt vedle." Konečně zařadil. „Tebe jsem nečet devět let. To je moje, ne tvoje."
 
-Zastavil na další červené.
+Jeli jsme po nábřeží. Za Štvanicí řekl: „Výkaz."
 
-„Saško. Ten výkaz." Pousmál se.
+Trhla jsem sebou. „Co je?"
 
-Zasmála jsem se poprvé od příjezdu. „Safe word je safe word."
+„Nic. Jen si to zkouším říkat." Pousmál se. „Dobrý slovo. Dvě slabiky, nedá se splíst."
 
-„Já vím. Jen je to dobrej výraz. Přesnej."
-
-Jel dál. A já jsem se dívala z okna na Prahu, jak se mění ulici za ulicí, a poprvé za hrozně dlouho jsem nepočítala vůbec nic.
+Opřela jsem si hlavu a dívala se ven. Někde v půli Argentinské jsem si vzpomněla na ženu v šedých šatech u schodů. Pořád jsem nevěděla, odkud ji znám, a byla jsem moc unavená a moc šťastná, abych to řešila.
 
 
-## Kapitola osmá a půl: Lenka
+## 13. Lenka
 
-Vítek zavolal v úterý dopoledne. Byla jsem v práci, káva studená, zapomněla jsem ji vypít. Na displeji: *Vítek.*
+Vítek zavolal v úterý dopoledne, v půlce září. Na stole mi stydla káva.
 
-„Ahoj. Mám prosbu." Tenhle tón jsem od něj neslyšela — tón někoho, kdo si týden něco nosil v kapse a teď to vytahuje.
+„Čau. Mám prosbu." Takhle jsem ho neslyšela. Zněl jako někdo, kdo něco týden nosil v kapse a teď to vyndává.
 
-„Řekni."
+„Povídej."
 
-„Lenka je v Praze. Týden, kvůli věcem, co zbyly v bytě. Chce přijít do loftu. Vidět se se mnou. Naposledy — jako fakt naposledy. Víš, jak to myslím."
+„Lenka je v Praze. Vyklízí sklep, zbyly tam krabice. A chce se sejít. Naposled, jako fakt naposled, ne u právníka." Odkašlal si. „A já bych byl rád, kdybys u toho byla. V loftu. U mě to teď nejde."
 
-„Vím."
+„Proč já?"
 
-„A chtěl bych, kdybys tam byla. Ne jako účastnice. Jako přítomnost. S tebou vím, jak se mám chovat. S Lenkou nevím a bojím se, že to poseru, protože ji pořád mám rád a zároveň vím, že to skončilo, a bojím se, že to v jednu chvíli nerozliším."
+„Protože s tebou vím, jak se mám chovat. S ní to nevím. Mám ji pořád rád a zároveň vím, že je konec, a bojím se, že to v jednu chvíli nerozeznám." Chvíli bylo slyšet jen digestoř. „Nemusíš nic dělat. Jen tam seď."
 
-Koukala jsem z okna kanceláře na střechy Holešovic. Jestli chci, jsem neřešila — to jsem věděla. Řešila jsem, co to znamená: být svědkyně uzavření. V účetnictví je to jednoduché — konečný zůstatek, podpis pod kolonkou, účet zavřen. V lidech to tak není.
+Dívala jsem se z okna kanceláře na střechy. V účetnictví se účet zavírá jednoduše: konečný zůstatek, podpis, hotovo. Věděla jsem, že u lidí to tak nechodí, a zajímalo mě, jak to chodí.
 
-„Jo," řekla jsem. „Budu tam."
+„Dobře. Kdy?"
 
----
-
-Lenka přišla ve čtvrtek. Čtyřicet let, hnědé vlasy s prošedivělými kořeny, co nevypadaly jako zanedbání, ale jako rozhodnutí. Džíny, tmavě zelená bunda, batoh přes rameno. Vítkovi stiskla ruku — žádné objetí, jen stisk — a podívala se na mě.
-
-„Saša? Vítek mi o tobě říkal." Neotevřela to a nepokračovala v tom. Položila batoh a rozhlédla se. „Tady jste bydleli?"
-
-„Já tady nebydlím," řekl Vítek. „Je to Nelin. Půjčuje ho lidem."
-
-Přistoupila k oknu. „Praha odtud vypadá menší. Nebo přiléhavější." Otočila se. „Vítku. Nevím, jak začít."
-
-„Ani já."
-
-Sedla jsem si do rohu na zem, záda o zeď, schválně. Být přítomná, ne ve středu. Vítek a Lenka seděli na pohovce, kus od sebe.
-
-„Kvůli věcem v bytě jsi nepřijela," řekl Vítek.
-
-„Ne. Přijela jsem se rozloučit pořádně. To první bylo administrativní — podpisy, krabice, klíče. A pak jsem v Brně po nocích nevěděla, jestli jsme skončili jako lidi, nebo jen jako spolunájemníci."
-
-„A co by to bylo — skončit jako lidi?"
-
-„Říct si pravdu. Proč to nefungovalo. Ne kdo za to může — to byl nikdo a oba. Proč."
-
-Vítek dlouho mlčel. „Neuměl jsem tě mít rád napřímo. Dělal jsem to oklikou — koupil jsem věci, opravil jsem věci, byl jsem doma. Ale ne tam, kde jsi mě potřebovala."
-
-„A já ti to neřekla dost nahlas. Myslela jsem, že to pochopíš sám, a pak jsem se zlobila, že to nechápeš. To bylo nefér." Podívala se na něj. „Byli jsme dva slušný lidi, co se navzájem nechali o samotě a říkali tomu manželství."
-
-Seděla jsem v rohu a dívala se, jak dva lidé skládají puzzle, o kterém oba vědí, že nebude celé. Skládali ho dál.
+Proč to nejde u něj, na to jsem se nezeptala.
 
 ---
 
-Přišlo to bez ohlášení. Vítek řekl: „Je tady místo. Jestli chceš." Hlavou naznačil k ložnici. Lenka se podívala na mě.
+Přišla ve čtvrtek v pět. Čtyřicet, hnědé vlasy s šedinami u kořínků, které nevypadaly jako zanedbání, ale jako rozhodnutí. Tmavě zelená bunda, batoh přes jedno rameno. Vítkovi podala ruku. Objetí žádné.
 
-„Já jsem tu na požádání," řekla jsem. „Budu, kde chcete. Nebo nebudu."
+Potom se podívala na mě a bylo vidět, že čekala někoho jiného.
 
-„Buď tam," řekla Lenka.
+„Vy jste Nela?"
 
-Nevím, proč to chtěla tak. Možná že svědek dává věcem váhu.
+„Saša."
 
-Dělalo to se mnou víc, než jsem čekala. Dívat se, jak se Vítek, ten obrovský klidný chlap, co mě bral celou vahou, dotýká někoho, kdo nejsem já. Nebylo to žhavé. Bylo to tiché a smutné a stahovalo mi to hrdlo, a přesto jsem mezi nohama cítila tu nepatřičnou, plíživou odpověď, kterou jsem si nedovedla srovnat se smutkem, co jsem cítila zároveň. Tělo je sviňa.
+„Aha." Podívala se na Vítka. On se díval do země. „No dobře. Tak Saša."
 
-A pak přišla ta druhá, horší myšlenka, a tentokrát jsem ji neodložila hned, jak jsem zvyklá. Nechala jsem ji chvíli stát: *chci být to, co je drží od sebe? Vyhovuje mi sedět tady v rohu jako pojistka, jako třetí, kvůli které tohle zůstane jen rozloučení a nepřeroste v návrat?* Celý rok jsem si namlouvala, že lidi pouštím dovnitř. Vítek mě požádal, Lenka souhlasila, já souhlasila; ve financích se tomu říká konvergence zájmů.
+Rozhlédla se po místnosti. „Tak tady to je. Slavnej Irenin byt. Tys sem tahal to piáno, ne? Měls pak tři dny hexnšus a já ti mazala záda koňskou mastí." Došla k oknu. „Jela jsem sem šalinou. Tramvají, pardon. Dvanáct let v Praze a v Brně mi to naskočilo zpátky za půl roku."
 
-Bylo to tiché. Dva lidi, co se znají dobře a teď se znají naposledy, nepotřebovali výkon ani rytmus. Vítek se Lenky dotýkal opatrně, jako by si nedovolil zapomenout, že tohle je konec. Svlékl ji pomalu, líbal ji po těle beze spěchu, a ona ho přijala s očima otevřenýma, dívala se do stropu a někam za něj, dovnitř. Vešel do ní pomalu a hýbal se tak tiše, že bylo slyšet jen dech, jeho a její, jak se srovnávají do jednoho rytmu, který spolu drželi roky a teď ho skládali naposledy. Žádná sprostá slova. Žádná tíha ruky na hrdle, jakou znám já. Jen dva lidi a všechno, co si neřekli, převedené do dotyku.
+Sedla jsem si na zem do rohu u dveří, zády ke zdi. Oni dva si sedli na postel, metr od sebe, jako v čekárně.
 
-Lenka nakonec tichounce zavolala jeho jméno. Vítek odpověděl. A pak to ticho, co přijde po. A já jsem v tom rohu seděla a brečela, potichu, a nevěděla jsem přesně pro koho — pro ně, pro sebe, pro Martina.
+„Kvůli sklepu jsi nepřijela," řekl Vítek.
 
----
+„Kvůli sklepu taky. Jsou tam Matyho lyže." Sundala si bundu a složila si ji na klín. „Ale hlavně jsem nechtěla, aby poslední věc mezi náma byl ten papír z Prahy 7. Tam jsme si rozdělili auto a víkendy. Já nevím, Vítku. Já v Brně po nocích nevěděla, jestli jsme se rozešli jako lidi, nebo jako spolubydlící."
 
-Potom jsme seděli tři na pohovce. Lenka si vlasy stáhla do drdolu, Vítek si vrátil tričko, já jsem odněkud měla v ruce čaj.
+„A jak se rozcházej lidi?"
 
-„Je to divný," řekla Lenka. „Čekala jsem, že budu smutná."
+„Řeknou si proč. Ne kdo za to může, to už je fuk. Proč."
 
-„A nejseš?"
+Vítek dlouho mlčel. Díval se na svoje ruce.
 
-„Jinak. Jako když odevzdáš těžkej projekt. Ulevíš si — a víš, že bude chybět." Podívala se na mě. „Tohle ti přijde normální? Lidi s partnerama i bez nich a nikomu to nepřekáží."
+„Já tě neuměl mít rád rovně," řekl nakonec. „Vždycky oklikou. Spravil jsem pračku. Uvařil jsem. Vzal jsem si směnu navíc, abysme měli na Chorvatsko. A myslel jsem, že to z toho poznáš."
 
-„Není to tak jiný, jak to vypadá zvenku."
+„A já ti to neřekla dost nahlas. Čekala jsem, že ti to dojde, a pak jsem byla nasraná, že ti to nedošlo." Zasmála se krátce, nosem. „Dva slušný lidi, co se nechali každej o samotě a říkali tomu rodina."
 
-Chvíli mlčela. „Já si vždycky myslela, že žárlivost je přirozená. Jako zákon fyziky. Že prostě patří k lásce." Otočila hrnek v dlaních. „A teď, po dnešku, si myslím, že je naučená. Že jsem se naučila mít strach ze ztráty a říkala tomu láska. Že jsem celý manželství střežila Vítka před věcma, co by si možná ani nikdy nevzal, a tím střežením jsem ho utahala víc než jakákoli nevěra."
-
-Bylo to přesné tak, že mě to píchlo — protože to nebylo o ní. Bylo to o mně a o Martinovi, jen řečené ústy cizí ženy, kterou jsem dnes viděla poprvé a naposledy.
+Seděla jsem v rohu a nedýchala moc nahlas. Mluvili o věcech, o kterých jsem nic nevěděla. O tom, jak se Ema bála vysavače. O tchyni. O jednom Silvestru. Nikdo se na mě neotočil. Poprvé v tomhle bytě jsem nebyla ta, kvůli komu se něco děje. Vítek si mě sem půjčil, jako se půjčuje vodováha.
 
 ---
 
-Lenka odjela v sedm. Venku se zatím sneslo do modré, okno se proměnilo v studenou plochu, na kterou loft vrhal teplý odraz. Vítek ji odvedl k výtahu; slyšela jsem je v chodbě — pár vět, ticho, dveře výtahu. Vrátil se, sedl si a dal hlavu do dlaní. Nesáhla jsem na něj, jen seděla vedle.
+Po hodině se Lenka podívala mým směrem. Zdvořile, bez nepřátelství.
 
-Po chvíli zvedl hlavu. „Díky. Žes tu byla. Sám bych to nezvládl, ona taky ne, a neřekli bysme si věci, co jsme si dneska řekli."
+„Sašo, nezlobte se. Mohla byste nás tu nechat? Deset minut. Tohle chci bez diváka."
 
-„Dneska jste si je řekli."
+Vítek otevřel pusu. Zavrtěla jsem hlavou, že je to v pořádku, vzala si svetr a vyšla na chodbu.
 
-„Jo. Pozdě."
+Dveře za mnou zaklaply. Stála jsem na odpočívadle před bytem, kam jsem rok chodila, kdy se mi zachtělo, a poprvé jsem byla na té straně, kde se čeká. Sešla jsem o půl patra a sedla si na schod. V trojce, kde bydlel Adam, hrálo rádio; od léta tam byl někdo nový.
 
-„Pozdě je taky čas," řekla jsem.
+Nebylo nic slyšet. To bylo horší, než kdyby bylo. Představila jsem si jeho ruku na jejím krku. *Pusť to.* Představila jsem si to celé, na mojí dece, a mezi nohama se mi ozvalo to známé teplo, úplně nevhod, zatímco se mi zároveň svíralo v krku. Tělo je svině. Nerozlišuje.
 
-Díval se k oknu. „Sašo, jak ses stala takhle klidná?"
+A hned za tím druhá myšlenka, horší. Že mi vadí sedět na schodech. Že jsem se cítila líp v rohu jako vodováha než tady jako nikdo. Že jsem si celý rok říkala, jak pouštím lidi dovnitř, a přitom jsem si hlavně hlídala, abych byla uvnitř já.
 
-„Klidná nejsem. Jen jsem se přestala přetvařovat. A někdy si pletu klid s tím, že už nemám sílu se ptát, jestli neubližuju." Otočila jsem hrnek. „Dneska jsem se ptala. Seděla jsem támhle v rohu a chvíli jsem si nebyla jistá, jestli vám pomáhám, nebo jestli si jen ráda připadám potřebná. Pravda je nejspíš obojí. To je na tom to nepříjemný — že dobrá věc a sobecká věc bydlí čím dál častěji ve stejným těle. V mým."
+Trvalo to dvacet minut, ne deset.
 
-Vítek se na mě podíval dlouze. „To je buď hodně hluboký, nebo hodně blbý."
+Vyšla sama, v bundě, batoh na rameni. Oči měla červené a obličej klidný. Sešla ke mně a zastavila se o schod výš.
 
-„Může být obojí. To je celá moje letošní lekce."
+„Tak hotovo," řekla. „Nic se nedělo, jestli jste si to malovala. Jen jsme brečeli jak dva blbci." Utáhla si popruh. „Víte, co mi teď došlo? Já ho patnáct let hlídala. Ne že by něco proved. Jen pro jistotu. A to hlídání ho uštvalo víc, než kdyby mi fakt zahnul." Pokrčila rameny. „Myslela jsem, že se tomu říká láska. Asi se tomu říká jinak."
 
-A pak jsme tam jen seděli, dva lidi po dni, který byl těžký a tichý zároveň, v loftu, kde věci smějí být i bez vysvětlení.
+Protáhla se kolem mě. O dva schody níž se ještě otočila.
+
+„A vyřiďte Nele, že ty lyže jsou ve sklepě vlevo. Ona už bude vědět."
+
+---
+
+Vítek seděl na posteli, lokty na kolenou, hlavu v dlaních. Sedla jsem si vedle a nesáhla na něj.
+
+„Dík," řekl do dlaní. „Sám bych to posral. Buď bych ji přemlouval, nebo bych byl hnusnej."
+
+„Nic jsem nedělala."
+
+„No právě."
+
+Chvíli jsme seděli. Venku se rozsvítily lampy.
+
+„Proč čekala Nelu?"
+
+Zvedl hlavu. Vypadal, jako by ho někdo přistihl s rukou v pokladně.
+
+„Ona ti to neřekla."
+
+„Co mi neřekla?"
+
+„Do prdele." Promnul si obličej. „My jsme spolu. S Nelou. Od července. V říjnu se stěhujem do jednoho bytu, tady kousek, v Tusarově. Proto to nešlo u mě, mám půlku věcí v krabicích a ona tam pořád chodí měřit zdi." Podíval se na mě. „Já myslel, že to víš. Vy si přece říkáte všechno."
+
+Od července. Počítala jsem zpátky. V červenci jsem řekla Martinovi. V srpnu byl Salon. Viděly jsme se s Nelou za tu dobu třikrát, možná čtyřikrát. Pokaždé jsem mluvila já. O gauči, o poutech, o tom, jak Martin vstal v Salonu.
+
+„Asi chtěla, abych se zeptala," řekla jsem.
+
+Vítek neřekl nic, a to byla taky odpověď.
+
+„A proč jsi k Lence nevzal ji?"
+
+„Protože by se u toho tvářila, že je jí to jedno. A nebylo by." Vstal a začal rovnat deku na posteli, i když nebyla shrnutá. „Tebe to nebolí. S tebou to šlo."
+
+Večer jsem doma otevřela zprávy a napsala Nele: *Slyšela jsem novinu!!* Podívala jsem se na ty dva vykřičníky. Smazala jsem to. Napsala jsem: *Proč jsi mi neřekla o Vítkovi?* Smazala jsem i to, protože odpověď jsem znala a nechtěla ji mít černé na bílém.
+
+Řekla jsem si, že počkám, až mi to poví sama. Znělo to ohleduplně. Položila jsem telefon displejem dolů a šla Martinovi vyprávět o Lence.
 
 
-## Kapitola devátá: Pouta
+## 14. Pouta
 
-Karlu Müllerovou jsem potkala na workshopu — ne tom s flipcharty a post-ity, ale v bytě v Dejvicích, osm lidí kolem stolu, téma: *Komunikace v alternativních vztazích.* Karla ho vedla sama. Jednašedesát let, krátké stříbrné vlasy, na stěně za ní kostým spletený z lana jako zátiší. Hlas tichý a nesmazatelný, ten typ, co nepotřebuje hlasitost.
+Karlu Müllerovou jsem poznala koncem září v Dejvicích. Pronajatá místnost nad lékárnou, osm lidí kolem stolu, na dveřích papír s nápisem *Komunikace v alternativních vztazích*. Vedla to sama. Jednašedesát, krátké stříbrné vlasy, hůl opřená o židli. Mluvila potichu a nikdo ji nepřerušoval.
 
-Řekla mimo jiné: „Dominance není moc nad druhým. Je to moc nad sebou v přítomnosti druhého. Kdo nezvládá sebe, hraje si na to s cizím tělem. A to je nebezpečný."
+Řekla mimo jiné: „Dominance není moc nad druhým člověkem. Je to moc nad sebou, když je ten druhý u toho. Kdo nezvládá sebe, hraje si na to na cizím těle. A to bývá průšvih."
 
-Seděla jsem a měla ten pocit, co znám z práce, když položky začnou sedět a vy vidíte vzorec dřív, než ho umíte spočítat.
+Měla jsem pocit, který znám z práce, když položky začnou do sebe zapadat dřív, než je sečtu.
 
-Po workshopu jsem za ní šla. Stála u linky s čajem.
+Po skončení jsem za ní šla ke konvici. Zápasila s papírovým sáčkem čaje, který nešel roztrhnout.
 
-„A co vás sem přivedlo?" zeptala se.
+„Co vás sem přivedlo?" zeptala se a podala mi ho. Roztrhla jsem ho.
 
-„Zájem. A muž, který se učí."
+„Zvědavost. A manžel, který se to učí."
 
-„Učí se sám, nebo s vámi?"
+„Sám, nebo s váma?"
 
-„Spíš sám. A pak se mnou."
+„Nejdřív sám. Pak se mnou."
 
-Přikývla. „Aftercare. Co o něm víte?"
+„To je lepší pořadí, než bejvá." Zalila si čaj. „Co víte o aftercare?"
 
-„Co jsem četla. Vlastní zkušenost mám malou."
+„Co jsem četla."
 
-„Aftercare je klíčový. Bez něj to předchozí neselže — ale zůstane to neuzavřený. Jako účet bez rozvahy." Usmála se mému výrazu. „Nepracuju ve financích. Ale mluvím s lidmi, co ano, a kradu jim metafory. Vy ste jedna z nich."
+„Tak si přečtěte míň a dělejte to víc. Bez toho je všechno předtím jako účet, co nikdo neuzavřel." Všimla si, jak jsem se zatvářila. „Já ve financích nedělám. Ale chodí mi sem účetní a já jim kradu přirovnání. Vy ste co?"
 
 „Controlling."
 
-„Pak víte, co myslím." Vyměnily jsme čísla. A pak řekla ještě jednu věc, potichu: „A ještě něco, ať to nemusíte zjišťovat tak dlouho jako já. Mně trvalo třicet let, než jsem si připustila, že mě ta moc baví. A dalších dvacet, než jsem se za to přestala stydět. To máte padesát let, holka. Půlku z toho jsem se bála, že jsem zrůda." Odmlčela se. „Nebyla. Jen jsem to o sobě nevěděla. A jednou, na začátku, jsem nezastavila, když jsem měla. Submisivní mlčela a já to brala jako souhlas. Nezeptala jsem se. Nestalo se nic — ale mohlo. To ‚mohlo' si nesu dodneška." Podívala se na mě. „Tuhle chybu po mně nedělejte. Mlčení není souhlas."
+„No vidíte."
+
+Vyměnily jsme si čísla. Potom, když si natahovala kabát a hledala rukáv, řekla ještě jednu věc, bokem, jako by mluvila o počasí:
+
+„Ať to nemusíte zjišťovat tak dlouho jako já. Mně trvalo třicet let, než jsem si přiznala, že mě to baví. Vést. A dalších dvacet, než jsem se za to přestala stydět. A jednou, úplně na začátku, jsem nezastavila, když jsem měla. Ona mlčela a já to vzala jako souhlas. Nezeptala jsem se." Našla rukáv. „Nestalo se nic. Ale mohlo. To *mohlo* nosím dodneška, na rozdíl od tý kyčle, tu mi aspoň vyměněj. Mlčení není souhlas. Tak."
+
+Vzala hůl a šla zhasnout.
 
 ---
 
-Simona přišla do loftu v říjnu. Znala ji Nela z taneční komunity. Osmadvacet let, krátké černé vlasy, na pravém předloktí tetování — slova v japonštině, nepřekládala je. Přišla sama, s přesnou představou: lehké bondage, chce se učit, chce to s někým, komu věří. Nela řekla moje jméno.
+Simona se ozvala v říjnu. Znala se s Nelou z nějakého tanečního studia; Nela mi přeposlala její číslo s jediným slovem: *Bezpečná.* Nic dalšího nenapsala. Poslední dobou psala málo.
 
-Nejdřív jsem měla pochyby — ne morální, o způsobilosti. Jsem vůbec ten typ? Zavolala jsem Karle.
+Osmadvacet, krátké černé vlasy, na pravém předloktí vytetovaný sloupec japonských znaků. Věděla přesně, co chce: lehké svázání, šátek, pomalu, s někým, komu se dá věřit. Že jí Nela řekla moje jméno.
 
-„Umíte říct ne?" zeptala se.
+Zavolala jsem Karle. Nebyla jsem si jistá, jestli na to mám.
+
+„Umíte říct ne?"
 
 „Jo."
 
-„Umíte zastavit, když je třeba?"
+„Umíte přestat, i když se vám nechce?"
 
 „Jo."
 
 „Umíte číst lidi?"
 
-„Myslím jo."
+„Myslím, že jo."
 
-„Pak ste ta pravá. Techniku se naučíte. Čtení lidí ne. A pamatujte, co jsem vám řekla v kuchyni."
+„Uzly se naučíte z videa. Tohle ne. Tak běžte. A vzpomeňte si na ten kabát."
 
 ---
 
-Začaly jsme kávou — schválně. Káva před je rituál: mluvíme, sleduju, jak sedí, jak drží hrnek, jak odpovídá na přímou otázku. Simona držela hrnek oběma rukama a mluvila rovnou.
+Začaly jsme kávou. Chtěla jsem vidět, jak sedí, jak drží hrnek, jak odpoví na přímou otázku. Držela ho oběma rukama.
 
-„Nechci nic přes obličej. Nechci škrcení. Chci ruce za zády, šátek na očích, a chci, aby to bylo pomalý."
+„Nic přes obličej. Žádný škrcení. Ruce za zády, šátek, a pomalu."
 
-„A safe word?"
+„A slovo?"
 
-„Mám svůj — *sněhulák.* Naposled jsem ho nepoužila. Nevěděla jsem, jestli smím."
+„Mám svoje. Sněhulák." Dívala se do kávy. „Minule jsem ho neřekla. Nevěděla jsem, jestli můžu."
 
-Zastavila jsem se. „Jak to myslíš, jestli smíš?"
+„Jak, jestli můžeš?"
 
-Dívala se do hrnku. „Předtím jsem to dělala s chlapem, co říkal, že safe word je jen pro vážnej případ."
+„Dělala jsem to předtím s jedním chlapem. Říkal, že stopka je jen na vážný věci. Že se kvůli každý blbosti nepřerušuje."
 
-„A kdy je vážnej?"
+„A co je vážná věc?"
 
 Pokrčila rameny.
 
-„Tak hele," řekla jsem. „Safe word je tvůj. Kdykoli. Přijde ti zpráva a vyruší tě — řekneš. Udělá se ti blbě od žaludku — řekneš. Rozmyslíš si to z nudy — řekneš. Není žádný práh vážnosti, pod kterým se nepočítá. Jakejkoli důvod je dost dobrej, i žádnej důvod je dost dobrej. A jestli ho někdy řekneš pro maličkost a já se zatvářím otráveně, máš plný právo mi nakopat zadek. Jasný?"
+„Tak hele." Položila jsem hrnek. „To slovo je tvoje. Cinkne ti mobil a rozhodí tě to, řekneš ho. Je ti blbě od žaludku, řekneš ho. Přestane tě to bavit, řekneš ho. Žádnej důvod není moc malej. A jestli ho řekneš kvůli prkotině a já se zatvářím otráveně, tak mě můžeš nakopat."
 
-Podívala se na mě. „Vážně?"
+Podívala se na mě. „Fakt?"
 
-„Vážně. To není bonus. To je celej základ, na kterým tohle stojí. Bez toho je to jenom někdo, kdo si dělá s tvým tělem, co chce."
+„Fakt. Bez toho je to jen někdo, kdo si dělá s tvým tělem, co chce."
 
-Viditelně si oddechla. A já jsem věděla, že tohle je půlka celý věci — dát člověku dovolení přestat.
+Vydechla tak, že se jí pohnula ramena. Karla měla pravdu: půlka té práce byla tohle.
 
 ---
 
-Martin stál u balkonových dveří, záda ke zdi, ruce v kapsách — přítomnost, ne účastník, jako já u Lenky. Zeptala jsem se Simony, jestli jí to nevadí. Prohlédla si ho, on ji krátce pozdravil, přikývla.
+Martin stál u okna, zády ke sklu, ruce v kapsách. Zeptala jsem se Simony, jestli jí nevadí. Prohlédla si ho. Řekl: „Dobrej večer. Já tu jen stojím." Přikývla.
 
-Lano bylo červené, Martinovo, tenké, bavlněné, slabě cítit skladem. Naučila jsem se to ze dvou videí a z Karlina workshopu: záhyby kolem zápěstí, žádný tlak na nervy, vždycky cesta k rychlému uvolnění. Simona si sedla, dala ruce za záda, a já jsem jí je svázala, pomalu, a každý uzel jsem komentovala — *teď zápěstí k sobě, teď to utáhnu, řekni, jestli to tlačí.* Bavlna mi klouzala mezi prsty. Tahle cizí žena mi dávala záda doslova a věřila, že jí neublížím.
+Lano bylo jeho, červené, bavlněné, ještě cítit skladem. Naučila jsem se dva úvazy z videí a jeden od Karly: smyčky naplocho, nic přes nervy, konec vždycky tak, aby šel strhnout jedním tahem. Simona si klekla na deku a dala ruce za záda. Vázala jsem pomalu a říkala jí všechno nahlas. *Teď zápěstí k sobě. Teď to dotahuju. Řekni, kdyby to tlačilo.* Bavlna mi klouzala mezi prsty. Cizí ženská mi nastavila záda a věřila, že jí neublížím.
 
-Šátek na oči, tmavě modré hedvábí. Vlasy se zachytily o uzel, opatrně jsem je vyprostila. Dech se jí prohloubil. A pak Wartenbergovo kolečko, to jsem nepoužila nikdy — přejela jsem jím lehce po vnitřní straně předloktí, tam, kde je kůže nejtenčí, a Simona se ostře nadechla.
+Šátek přes oči. Zachytil se jí pramen vlasů pod uzel a vyprošťovala jsem ho po jednom. Začala dýchat hlouběji. Potom kolečko. To jsem nikdy v ruce nedržela, jen na vlastní kůži. Přejela jsem jím po vnitřní straně jejího předloktí a ona se ostře nadechla.
 
 „Dobrý?"
 
 „Víc."
 
-Přidala jsem. Kolečko zanechávalo na kůži světlou stopu drobných bodů, co hned rudly a mizely, a Simona pod tím dotykem vydávala zvuky někde mezi překvapením a odevzdáním a já jsem sledovala, jak se jí napíná krk, jak se prohýbá, jak má pod tenkým tričkem ztvrdlé bradavky a stehna tiskne k sobě. A něco se ve mně otevřelo, široce a horce, a hned vedle toho otázka — *mně se to líbí. Smí se mi to líbit?* — a tentokrát jsem ji nechala doběhnout a odpověděla si sama: *smí.* Vedla jsem kolečko níž, po vnitřní straně stehna, přes látku, a Simona zaúpěla a roztáhla nohy, beze slov o to požádala, a já jsem se jí zeptala nahlas: „Tohle chceš?" — „Ano, prosím." A tak jsem jí slíbenou pomalost dopřála do konce: kolečkem a pak dlaní, přes kalhotky a pak pod ně, prsty, zatímco měla ruce svázané za zády a oči pod šátkem a nemohla dělat nic než cítit a věřit, a udělala se mi pod rukou s mým jménem v puse, prohnutá, slepá, bezpečná. A já jsem u toho stála oblečená, ovládaná, ovládající, a poprvé v životě jsem byla ta, kdo drží otěže. A tělo mi v té poloze zpívalo stejně, jako když jsem se odevzdávala. Nemám jednu stranu. Mám obě.
+Přidala jsem. Kolečko nechávalo na kůži řadu bílých teček, které hned zrůžověly a ztratily se. Dívala jsem se, jak se jí napíná krk, jak se prohýbá, jak má pod tílkem tvrdé bradavky a tiskne stehna k sobě. Něco se ve mně otevřelo, široce a horce. *Mně se to líbí.* A hned: *smí se mi to líbit?* Nechala jsem tu otázku tentokrát doběhnout až na konec. *Smí.*
+
+Vedla jsem kolečko níž, po vnitřní straně stehna, přes legíny. Zakňučela a rozevřela kolena.
+
+„Tohle chceš?"
+
+„Jo. Prosím."
+
+Dala jsem jí tu pomalost, kterou si objednala. Kolečkem a potom dlaní, přes látku a potom pod ni. Byla horká a kluzká a nemohla dělat nic než to cítit. Udělala se mi pod rukou, prohnutá a slepá, a řekla u toho moje jméno. Klečela jsem za ní oblečená, s jejím zátylkem u pusy, a držela ji druhou rukou kolem žeber, aby nepřepadla.
+
+Tělo mi u toho zpívalo stejně, jako když se odevzdávám. Nemám jednu stranu. To pro mě byla novinka.
 
 ---
 
-Po čtyřiceti minutách jsem řekla: „Zastavuju." Ne proto, že Simona chtěla — proto, že jsme byly přesně na hraně toho, co první sezení unese. Sejmula jsem šátek, rozvázala lano třemi pohyby, jak jsem se naučila. Simona si protáhla ruce, na zápěstích bledě narůžovělá síť, co za hodinu zmizí.
+Po čtyřiceti minutách jsem řekla: „Končím." Ona nechtěla. Já viděla, že jsme na kraji toho, co napoprvé unese. Sundala jsem šátek, strhla lano. Protahovala si ruce, na zápěstích růžovou mřížku.
 
 „Jaký to bylo?"
 
 „Nechtěla jsem, aby to skončilo."
 
-„Dobrý znak, nebo špatný?"
+„To je dobře, nebo špatně?"
 
-„Dobrý. Ale taky trochu smutný. Jako když se probudíš ze snu a chceš zpátky."
+„Dobře. A trochu smutně. Jako když tě vzbuděj z hezkýho snu."
 
-„To je sub-drop. Přijde. Teď potřebuješ teplo, cukr a ticho." Martin už měl bez ptaní připravenou konvici — prostě tam byl —, přinesla jsem čaj a tmavou čokoládu, a seděli jsme a mluvili o ničem: o tom, jestli postaví před Vánoci kluziště na Míráku. Normální věci. Aftercare.
+„Tomu se říká drop. Ještě přijde, zejtra nebo pozejtří. Teď potřebuješ teplo, cukr a žádný velký řeči."
 
-U dveří se Simona otočila. „Ten chlap předtím. Co říkal, že safe word je jen pro vážnej případ. Já mu věřila. Byl starší, mluvil jistě. A pak jsem si říkala, jestli je se mnou něco špatně — že chci zastavit a bojím se zklamat."
+Martin mezitím postavil na čaj. Nikdo mu to neřekl. Přinesl tři hrnky a tabulku hořké čokolády, rozlámanou na ubrousku. Seděli jsme na zemi a bavili se o tom, jestli letos zase postaví kluziště na Letné a kolik bude stát půjčení bruslí.
 
-„S tebou nic špatně není," řekla jsem. „Bylo to s ním. A teď to víš, a příště poznáš toho, kdo ti to dovolí."
+U dveří se Simona otočila. „Ten chlap předtím. Já mu to žrala. Byl starší a mluvil tak jistě. A pak jsem si myslela, že jsem divná já. Že chci přestat a bojím se, že ho zklamu."
 
-Přikývla. „Díky." A odešla.
+„Divnej byl on," řekla jsem. „Teď to víš. Příště poznáš někoho, kdo ti to dovolí."
+
+Kývla a šla.
 
 ---
 
-Když se zavřely dveře výtahu, postavil se Martin vedle mě. „Výkaz," řekl — a usmíval se, tím způsobem, co znamená komentář, ne poplach. „Abys věděla, že vím, kde jsme. A že je to v pořádku." Vzal mě za ruku.
+Zavřela jsem. Martin sbíral hrnky.
 
-Seděli jsme na pohovce. „Martine. To, co Simona řekla — že se bála zklamat. Mám pocit, že jsem to dělala celej život. Ne v tomhle. Obecně. Radši jsem nezklamala, než byla přítomná."
+„Tak co?" zeptala jsem se. Byla jsem ještě celá rozsvícená.
 
-„A teď?"
+„Dobrý." Nesl je k dřezu. „Šlo ti to."
 
-„Teď míň. Dneska jsem zastavila ve správnej čas. A bylo mi celkem jedno, jestli bude Simona zklamaná." Zarazila jsem se. „Tedy — nebylo mi to jedno. Bylo. Jen míň než jistota, že zastavím."
+„A?"
 
-„To je dominance," řekl Martin. „Nebo si aspoň myslím, že je."
+Pustil vodu. Myl první hrnek déle, než bylo třeba.
 
-„Jo. Myslím, že jo."
+„Líbilo se mi to. Koukat na tebe." Zavřel vodu. „A žárlil jsem."
 
-Karla mi zavolala druhý den, kontrolně. Řekla jsem jí to.
+„Na Simonu? Vždyť jsem…"
 
-„A zastavila ste sama, bez signálu od submisivní?"
+„Ne na to, cos jí dělala. Na to, jaks na ni koukala." Otočil se a utíral si ruce do džínů. „Tys ji celou dobu četla. Každej nádech. Zastavilas dřív, než sama věděla, že má dost. Mě takhle nečteš."
 
-„Jo. Cítila jsem, že víc by bylo moc."
+„To není pravda."
 
-Ticho na lince. Pak: „Víte, jak tomu říkám? Patřičné mlčení. Mlčení je totiž dvojí, Saško. To první jsem vám vymlouvala v kuchyni — to, který si pleteme se souhlasem, mlčení toho, kdo se bojí říct stop. A pak je tohle druhý: člověk, kterej ví kdy a jak a nepotřebuje to vykřikovat. Vy ste dneska zastavila přesně v něm." Odmlčela se. „Mně to trvalo padesát let. Vám napoprvé." Zavěsila.
+„Je. Mě znáš. To je něco jinýho." Řekl to bez zloby, a o to to bylo horší. „A ještě něco. Já tu stál čtyřicet minut u okna a pak jsem uvařil čaj. Já se v tomhle tvým roce pořád jen dívám, Sašo. Nebo dělám, co jsem si přečet. Nevím, jestli mi to stačí."
 
-Seděla jsem v kuchyni s telefonem v ruce. Venku říjnové Holešovice, tramvaj, vzdálený přístav. A já jsem poprvé za celý ten rok necítila, že něco hledám. Něco jsem uměla. Vědět, kdy přestat. A nenaučila jsem se to u žádného z těch mužů, ale sama — tím, že jsem se konečně přestala bát zklamat víc, než jsem se bála ublížit.
+Chtěla jsem říct, že to není fér, že se to celé učíme spolu. Jenže to byla docházka. *Byla jsem u toho, tady a tady.* Zavřela jsem pusu.
+
+„Co bys chtěl?"
+
+„Nevím. Něco, u čeho nejsem doprovod." Vzal utěrku. „Nech to bejt, dneska ne. Byla jsi dobrá. Fakt."
+
+Jeli jsme domů a mluvili o bruslích.
+
+Karla zavolala druhý den v poledne. Řekla jsem jí, jak to šlo, a že jsem přestala sama, bez signálu.
+
+„Hm," udělala. „To je správně. A volala vám dneska?"
+
+„Kdo?"
+
+„Ta holka. Ne? Tak jí napište vy. Druhej den bejvá nejhorší a oni se neozvou, protože nechtěj otravovat." Slyšela jsem, jak někde odemyká. „To je taky ta práce. Ne jen to s provazem."
+
+Zavěsila bez rozloučení. Napsala jsem Simoně: *Jak ti je dneska? Klidně napiš i blbost.* Odepsala za minutu, třemi odstavci.
+
+Nele jsem nenapsala. Ta by se přece ozvala, kdyby něco.
 
 
-## Kapitola desátá: Pohled
+## 15. Pohled
 
-Tomáš napsal v listopadu. Jen zprávu: *Budu koncem měsíce v Praze. Vzala bys ještě jedno focení? Nebo ne focení — spíš dokončení.*
+Tomáš napsal koncem října. *Budu příští týden v Praze. Vyfotil bych tě ještě jednou. Spíš dodělal než vyfotil.*
 
-Přečetla jsem to dvakrát. *Dokončení.* Co bylo nedokončené? Napsala jsem: *Co myslíš dokončením?*
+*Co dodělal?*
 
-Za hodinu: *Minule jsi měla v sobě otazník. Bylo to na tobě vidět. Myslím, že teď je ten otazník jinej. Chci ho mít.*
+Za hodinu: *Na jaře jsi měla v obličeji otazník. Je na všech těch fotkách, i zezadu. Slyšel jsem, že už ho nemáš. Chci to vidět.*
 
-Ukázala jsem zprávu Martinovi. Přečetl ji, položil telefon, zvedl, přečetl znova.
+Od koho to slyšel, nenapsal. Praha je malá a Nela zná každého.
 
-„Co chceš udělat?"
+Ukázala jsem to Martinovi. Přečetl si to, položil telefon, vzal ho a přečetl si to znova.
+
+„Co chceš dělat?"
 
 „Šla bych."
 
-„Jo." Postavil se k oknu. „Sašo, ty víš, co chceš. A toho Tomáše neznám, ale znám tu fotku z minule — tu, cos nechala viset v loftu, na který ta ženská vypadá, že ví, kdo je. Chci vidět, co z ní udělá teď."
+„Jo." Postavil se k oknu. „Já toho člověka neznám. Znám jen tu fotku, co visí v loftu." Chvíli mlčel. „Chci tam bejt."
 
-„Chceš jít se mnou?"
+„Hlídat?"
 
-„Jestli Tomáš souhlasí. Budu tam jako u Simony. Stranou." Otočil se. „Ale chci u toho být. Ne abych hlídal. Chci vidět, jak se na tebe dívá chlap, kterej tě fotí. Protože —" zaváhal „— protože já se na tebe devět let nedíval, a teď to chci umět, a od něj se to dá okoukat. Říká se to blbě nahlas, ale je to tak."
+„Ne." Otočil se. „Chci vidět, jak se na tebe kouká někdo, kdo to umí. Minule jsem ti řek, že tě nečtu. Tak se to chci od někoho naučit. Blbě se to říká nahlas, ale je to tak."
 
-Tohle byl nový Martin. Ten starý by žárlil potichu a tvářil se velkoryse.
+Starý Martin by žárlil potichu a tvářil se velkoryse. Tenhle žárlil nahlas a chtěl z toho něco mít.
+
+Napsala jsem Tomášovi, že přijdu a že nepřijdu sama. Odepsal až večer. *Dobře.*
 
 ---
 
-Tomáš přijel z Brna v pátek. Do loftu vešel v pět, a byl stejný a jiný zároveň — stejné oči, ten pohled, co fotí i bez foťáku v ruce, ale klidnější, jako by rok mezitím něco dosadil za desetinnou čárku.
+Přijel v pátek v pět, z Brna, kde měl od září půl úvazku na fakultě. Stejný batoh. Stejné oči. Byl hubenější a nechal si narůst vousy, které mu neslušely.
 
-Potřásli si s Martinem rukou.
+Podali si s Martinem ruce.
 
-„Slyšel jsem o tobě," řekl Martin.
+„Slyšel jsem o vás," řekl Martin.
 
-„Dobře, nebo špatně?"
+„To je dobře, nebo špatně?"
 
-„Saša o lidech, co má ráda, špatně nemluví. Takže dobře."
+„Saša o lidech, co má ráda, špatně nemluví."
 
-Tomáš na tu větu na vteřinu strnul — *co má ráda* —, a já jsem to viděla a Martin to neviděl a Tomáš to hned schoval pod profesionální klid. Stojí v loftu, kde se do mě zamiloval, fotí mě na žádost mého manžela, a dělá to, protože radši bude mít ze mě poslední snímek než nic. To je druh hladu, který se nezahojí tím, že se nasytí. Jen tím, že se s ním člověk naučí žít.
+Tomáš na okamžik ztuhl. *Co má ráda.* Martin to neviděl, rozepínal si bundu. Já ano. Tomáš sklopil oči k batohu a začal vyndávat věci, tělo, dva objektivy, odraznou desku, a rovnal je na beton do řady.
 
-Nastavoval techniku systematicky — denní světlo z okna, jeden měkký reflektor. Martin si sedl do rohu na zem, přesně tam, kde jsem sedávala já u Lenky. Zastavil se u kabelu.
+Stál v bytě, kde se do mě zamiloval, a chystal se mě fotit před mým mužem. Přijel, protože radši bude mít poslední snímek než nic. Věděla jsem to a nechala jsem ho přijet.
 
-„Ještě tady."
+Martin si sedl na zem do rohu u dveří. Do toho samého, kde jsem v září seděla já. Tomáš obešel místnost a zastavil se pod kabelem.
 
-„Ještě tady."
+„Furt tady."
 
-„Dobrý. Chci ho ve snímku." Pak se podíval na mě. „Připravená?"
+„Furt."
+
+„Dobře. Chci ho tam." Podíval se na mě přes rameno. „Připravená?"
 
 „Ne."
 
-„Perfektní."
+„To je nejlepší."
 
 ---
 
-Minulé focení bylo z mé strany samé vyjednávání: *Smím? Je to v pořádku? Co chceš?* Teď jsem věděla, co Tomáš hledá — moment bez přípravy, bez pózy —, a tak jsem mu ho dala. Přestala jsem fotku dělat a začala ji žít. Stála jsem u okna, dívala se na listopadové Holešovice, na továrnu za řekou a grafitové nebe, a sklo bylo studené tak, že jsem ten chlad cítila přes pár centimetrů vzduchu. Slyšela jsem spoušť — tiše, ale přítomně, každé cvaknutí jako *teď, tohle, tady*.
+Na jaře jsem při focení pořád něco vyjednávala. *Můžu takhle? Vadí to? Co chceš?* Teď jsem věděla, o co mu jde: o chvíli, kdy na to zapomenu. Tak jsem přestala fotku dělat. Stoupla jsem si k oknu a dívala se na Holešovice v dešti, na mokré koleje, na komín za řekou. Od skla táhlo. Spoušť cvakala potichu, nepravidelně.
 
-Otočila jsem se k němu. Cvak. Sedla si na pohovku, natáhla nohy. Cvak. Tomáš nepřekračoval vzdálenost — přiblížil se, když chtěl, vzdálil, když ne. A já jsem si při tom vzpomněla, jaké to bylo mít ty ruce na sobě, a věděla jsem, že on si to vzpomíná taky, a oba jsme to drželi za zuby, protože v místnosti seděl Martin.
+Otočila jsem se. Cvak. Sedla jsem si na postel a natáhla nohy. Cvak. Tomáš se přibližoval a vzdaloval, nikdy blíž než na metr. Vzpomněla jsem si, jaké to bylo mít ty ruce na sobě, a věděla jsem, že si vzpomněl taky, protože na vteřinu sklonil foťák a díval se jinam. V rohu seděl Martin. Drželi jsme to za zuby oba.
 
-„Kabel," řekl Tomáš.
+„Pod kabel," řekl Tomáš.
 
-Sedla jsem si bokem, kabel za sebou, světlo zleva. Tomáš nefotil hned. Čekal. *Na co,* pomyslela jsem si — a pak jsem přestala přemýšlet a jen seděla, jako ten kabel, bez funkce, bez důvodu, prostě tam.
+Sedla jsem si bokem na zem, kabel nad sebou, světlo zleva. Nefotil. Čekal. *Na co,* napadlo mě. Pak mě přestalo napadat cokoli a jen jsem seděla, jako ta věc nade mnou.
 
-Cvak. „Tohle," řekl tiše.
+Cvak.
+
+„Jo," řekl skoro neslyšně.
+
+Jednou jsem se podívala na Martina. Jen tak, ne pro fotku. Seděl se zády o zeď, lokty na kolenou, a díval se na mě výrazem, který jsem se ten rok teprve učila: *vidím tě.*
+
+Tomáš to zachytil koutkem oka. „Ještě jednou. Tam."
+
+Podívala jsem se na Martina znova a Tomáš zmáčkl spoušť. Vyfotil, jak se dívám na svého muže. Držel při tom foťák před obličejem o něco déle, než bylo potřeba.
 
 ---
 
-Jednou jsem se podívala na Martina — ne inscenovaně, jen tak. Seděl v rohu, záda ke zdi, díval se na mě tím novým výrazem, který jsem se za rok naučila číst: *vidím tě. Jsi tam, kde jsi. A to je dobře.*
+Potom jsme stáli tři nad displejem a Tomáš listoval.
 
-Tomáš ten pohled zachytil. „Ještě jednou," řekl, a já jsem se na Martina podívala znova, a Tomáš stiskl spoušť — vyfotil, jak se dívám na svého manžela. Svatební dar, ten nejhořčejší, jakého je člověk schopen.
+Zrcadlo ukazuje člověka, který ví, že se dívá. Tohle byla ženská, která o sobě nevěděla. Stála u okna, v obličeji nic zvláštního. Vypadala, že ví, kde je.
 
----
+„Ten otazník," řekl Tomáš. „Je pryč."
 
-Po focení procházel snímky a ukazoval nám je. Viděla jsem sebe. Zrcadlo vrací obraz dvě vteřiny starý a vždycky trochu lže; tohle bylo jiné — moment bez vědomí momentu. Na snímku jsem stála u okna, v obličeji nic zvláštního, jen přítomnost. Žena, která ví, kde je.
+„A co tam je?"
 
-„Ten otazník," řekl Tomáš. „Říkal jsem, že ho vidím. Teď tam není."
+Přemýšlel. „Tečka. Ne jako konec. Jako že ta věta už nemusí dál."
 
-„A co je místo něj?"
+Martin natáhl ruku. Tomáš mu foťák podal, opatrně, jako se podává cizí dítě. Martin projížděl snímky a u jednoho se zastavil. „Tahle."
 
-Přemýšlel. „Tečka. Ne konec věty. Jen místo, kde věta nemusí pokračovat."
-
-Martin si vzal foťák — Tomáš mu ho podal sám — a procházel snímky. „Tahle," řekl a ukázal. Nebyla to tvář. Byly to ruce — moje ruce na kolenou, otevřené, uvolněné, jako někdo, kdo už nic neschovává.
+Nebyl to obličej. Byly to moje ruce na kolenou, dlaněmi nahoru, prsty povolené.
 
 „Proč zrovna ta?"
 
-„Protože ruce lžou nejmíň," řekl Martin.
+„Protože ruce kecaj nejmíň," řekl Martin. „Když je nervózní, mačká si palec. Tady nemačká."
 
-Tomáš se na něj podíval s uznáním, jaké jsem u fotografů viděla zřídka. „Přesně." A pak, tišeji, ke mně, zatímco Martin koukal dál do displeje: „On tě vidí. To jsem nečekal. Myslel jsem, že přijedu a najdu tě u chlapa, co tě nevidí, a budu si moct aspoň myslet, že jsem ti dal něco, co on nemá." Pousmál se, smutně. „Nedal jsem ti nic, co on nemá. Jen jsem ti to dal dřív. To je všechno, co mi zůstane."
+Tomáš se na něj podíval. Dlouho. Potom mně, potichu, zatímco se Martin dál hrabal v displeji:
 
-Nevěděla jsem, co na to. Tak jsem neřekla nic.
+„On tě vidí. S tím jsem nepočítal. Myslel jsem, že přijedu a najdu tě vedle chlapa, co neví, co má doma. A že si budu moct říkat, že jsem ti dal něco, co on ne." Poškrábal se ve vousech. „Nedal jsem ti nic, co on nemá. Jen jsem to stihnul dřív. To je všechno, co si odvezu."
 
----
-
-Tomáš odjel v devět. U dveří mi podal USB. „Výběr. Asi deset snímků. Dělej s nima, co chceš."
-
-„Díky. Tomáši—"
-
-„Nemusíš." Zastavil mě zvednutou dlaní, mírně. „Minule jsem ti řekl, že ta ženská hledá. Dneska vypadáš jako někdo, kdo přestal hledat — ne že by našla, jen hledat přestalo bejt potřeba." Pohled mu na vteřinu sklouzl k Martinovi v pozadí a zpátky ke mně. „Buď na něj hodná. Vyhrál férově."
-
-Odešel. A já jsem za ním zavřela. Ten rok ho stál víc než kohokoli z nás — přítomnost, kterou mi dal jako první, teď splácí tím, že se na ni musí dívat zpovzdálí a fotit ji pro jiného.
+Nevěděla jsem, co na to říct. Tak jsem neřekla nic, podruhé za půl roku, a podruhé to bylo málo.
 
 ---
 
-Zůstali jsme s Martinem sami. USB na stole, kov vlažný od Tomášovy dlaně, venku listopadový déšť na skle.
+Balil dlouho. Každý objektiv zvlášť do hadříku. V devět stál u dveří a podával mi flashku.
 
-Otevřela jsem snímky. Deset fotek. Žena, která ví, kde je — vědomě, i když ne dokonale a ne bez pochyb. A na jednom byl v pozadí Martin: neostrý a přítomný zároveň. Tak nějak to celé bylo.
+„Deset fotek. Dělej si s nima, co chceš." Zarazil se. „Jo, a v březnu budu mít výstavu. Ty prázdný místa. Bude tam i jaro odsud. I ty dvě s tebou, ty záda. Jestli ti to vadí, řekni teď."
 
-„Tahle, kde jsi rozmazaný," řekla jsem. „Líbí se mi."
+Byla to moje záda. Nikdo by je nepoznal.
 
-„Proč?"
+„Nevadí."
 
-„Jsi v ní. Ale nejsi střed. A je to v pořádku."
+„Dobře." Kývl. Pohled mu sjel k Martinovi, který v koutě skládal odraznou desku a nešlo mu to. „Buď na něj hodná."
 
-„Před rokem bych to slyšel jinak," řekl Martin.
+„Tomáši."
 
-„Vím."
+„Ne. Dobrý." Zvedl dlaň. „Fakt dobrý."
 
-„Teď to slyším dobře." Vzal mě kolem ramen a chvíli jsme se dívali na tu fotku — na mě ostrou a na něj rozostřeného za mnou —, a já jsem v duchu skládala účet celého toho podzimu a vyšlo mi, že jsem za svoji ostrost zaplatila tím, že jeden člověk teď bude navždycky trochu rozostřený bolestí, a že se ten účet nedá vyrovnat, jen unést.
+Nebylo. Šel po schodech pomalu a v každém patře se zastavil, slyšela jsem to. Potom domovní dveře.
+
+---
+
+Martin konečně složil desku do toho kruhu, do kterého patřila, a uviděl, že ji Tomáš zapomněl. Stál s ní v ruce.
+
+„Poběžím za ním?"
+
+„Nech to. Pošlu mu ji."
+
+Položil ji na křeslo. Flashka ležela na pultu, ještě teplá z cizí kapsy. Zastrčila jsem ji do notebooku a prošli jsme těch deset snímků znova, na větší obrazovce. Na jednom byl v pozadí Martin: rozostřená šmouha v rohu, kolena, světlá skvrna obličeje.
+
+„Tahle se mi líbí," řekla jsem.
+
+„Vždyť jsem tam rozmazanej."
+
+„Seš tam."
+
+Díval se na to. Venku pršelo na parapet.
+
+„Je hezkej," řekl po chvíli. „To jsi mi neřekla."
+
+„Neptal ses."
+
+„Ne." Zaklapl mi notebook, ne prudce. „A bylo mi ho líto. To jsem taky nečekal. Přišel jsem se od něj učit a celou dobu jsem myslel na to, jak mu asi je." Vstal. „Pojď domů. Nechci tu dneska bejt."
+
+Zhasla jsem. Na křesle zůstala ležet složená odrazná deska, stříbrnou stranou nahoru, a chytala poslední světlo z ulice.
 
 
-## Kapitola jedenáctá: Střecha
+## 16. Střecha
 
-Pozvánka přišla mailem koncem listopadu. Žádný název, žádná organizace — jen adresa v Žižkově, datum, čas a instrukce: *soukromá párty pro vyzvané, dress code volný, kapacita třicet, vstup párem nebo sólo ženou.* Pozval nás Filip.
+Pozvánka přišla mailem začátkem listopadu. Adresa na Žižkově, datum, čas a tři řádky: *soukromý večer, třicet lidí, oblečení podle sebe.* Podepsán Filip.
 
-„Čím se to liší od Salonu?" zeptal se Martin.
+„V čem je to jiný než Salon?" zeptal se Martin.
 
-„Salon je instituce — pravidla, Patroni, registrace. Tohle je kruh lidí. Salon je bezpečný strukturou, tohle sítí."
+„Salon má pravidla na zdi a lidi s páskama. Tohle je parta známých. Drží to tím, že se znají."
 
 Přečetl si mail ještě jednou. „Chceš jít?"
 
 „Jo. A ty?"
 
-Přemýšlel doopravdy. „Jo. Taky." A pak dodal něco, co by před rokem neřekl: „A chci jít jako já. Ne jako tvůj doprovod, co tě hlídá. Chci tam bejt člověk."
+Přemýšlel. Od toho večera se Simonou přemýšlel nahlas častěji.
+
+„Jo. Ale půjdu tam za sebe. Ne jako ten, co ti drží kabelku."
+
+„Nikdy jsi mi nedržel kabelku."
+
+„Obrazně." Zavřel mail. „Víš, jak to myslím."
+
+Věděla jsem. Řekla jsem, že samozřejmě, a znělo to velkoryse. Na to, co to bude znamenat, jsem se sama sebe nezeptala.
 
 ---
 
-Akce byla na střeše — polouzavřená terasa nad žižkovskými domy, sklo, ocel, topení schované do podlahy, Praha až k horizontu. Konec listopadu, ten ostrý čistý chlad, co Praha umí. Třicet lidí, jiný věk než Salon, víc třicátníků a čtyřicátníků, míň formálnosti, živý DJ potichu.
+Bylo to v posledním patře činžáku pod Vítkovem: podkrovní byt a z něj zasklená terasa nad střechami, topení v podlaze, Praha až na Petřín. Polovina listopadu, suchá zima. Třicet lidí, většinou kolem čtyřicítky, víc svetrů než obleků, někdo pouštěl hudbu z notebooku.
 
-Filip byl u vchodu. „Jana dneska nemůže, rodičák," řekl a objal mě. „Vzkazuje, že ani u nás swingers večer nevyhraje nad třídní schůzkou." Zasmáli jsme se. „Koho znáte: Lucie, přijela z Berlína, dělá muziku. Radek, dneska z Vídně, architektura. A Dana — chodí sama, poznáte ji, je to ta klidná blondýna u baru."
+Filip nás objal ve dveřích. „Jana má třídní schůzky. Vzkazuje, že ani tohle je nepřebije." Ukázal do místnosti. „Tamhle u okna Dana, chodí sama, je fajn. A tu vysokou vedle lednice neznáte, to je Lucie, žije v Berlíně, dělá zvuk kapelám. Je tu na tejden."
 
----
+Lucii bylo sedmatřicet, měla krátké hnědé vlasy a kolem krku na šňůrce špunty do uší, jako jiní nosí brýle. Přišla k nám sama, s pivem v ruce, a podívala se na Martinovo tričko pod rozepnutou košilí.
 
-Lucie stála u baru. Sedmatřicet, brunetka s krátkými vlasy, přijela z Berlína na týden a tenhle večer měla v programu, ne jako vedlejšák. Přistoupila k nám jako někdo, kdo nečeká na pozvání, a začala s Martinem mluvit o hudbě.
+„Počkej. To je Root? Ty posloucháš Root?"
 
-Martin o hudbě normálně nemluví — vyrostl na metalu a nikdy se nenaučil o tom mluvit. Tady se rozvázal. Říkal nepřesné věci, kde terminologie nesedí, ale za každou byl zážitek, a Lucie ho poslouchala s opravdovým zájmem.
+Martin se podíval dolů, jako by ho to tričko překvapilo. „Od patnácti."
 
-Dívala jsem se na ně. A přišla ta věc, na kterou jsem nebyla připravená — krátká, tvrdá stopka pod hrudní kostí. *Tahle ženská si rozumí s mým mužem v oboru, o kterém já nevím nic.* Celý rok jsem si vodila do loftu cizí muže a Martin to přijímal s pokorou, kterou jsem brala skoro jako samozřejmost. A teď jsem poprvé stála na druhé straně a sledovala, jak se ON rozsvěcí u někoho jiného, sám od sebe. Nechala jsem tu stopku být, neposlala ji pryč jako dřív. Chtěla jsem ji cítit celou.
+„Já jim zvučila Brutal Assault. Dvakrát. Ten jejich bubeník je úplnej…" řekla něco německy a sama se tomu zasmála. „No. Pedant."
 
-Lucie se obrátila na mě. „A ty co děláš?"
+Martin o hudbě nemluví. Vyrostl na metalu a nikdy se nenaučil o něm vykládat, protože doma nebylo komu. Teď se rozmluvil. Pletl názvy desek, opravoval se, mával rukama. Lucie ho poslouchala s hlavou na stranu a skákala mu do řeči.
 
-„Controlling. Firemní finance."
+Stála jsem vedle s vínem a dívala se. A přišlo to. Krátká tvrdá věc pod hrudní kostí, jako když auto před vámi dupne na brzdu. Tahle ženská si rozumí s mým mužem v něčem, o čem já za devět let nevím nic. Ani jsem nevěděla, že má oblíbeného bubeníka.
 
-„To musí být zajímavý. Vidíš, co se opravdu děje."
+Celý rok jsem si vodila do loftu lidi a Martin to nesl. Brala jsem to skoro jako danou věc. Teď jsem stála na druhé straně a viděla, jak se rozsvěcuje u někoho jiného, sám od sebe, bez mojí režie.
 
-„Přesný popis."
+Lucie se otočila ke mně. „A ty? Taky metal?"
 
-„Já dělám s muzikanty. Taky vidím, co se děje. Jen je to míň o číslech a víc o egu."
+„Controlling."
 
-„Podobný," řekla jsem. „Ego se v číslech schová. Ale nesedí."
+„To je kapela?"
 
-Zasmála se, a já jsem ji měla v tu chvíli ráda a žárlila na ni zároveň.
+„Firemní finance."
 
----
+„Aha." Usmála se, široce a trochu křivě. „Tak to ty víš, kde co doopravdy teče. Já taky. Jen u mě to jsou kabely a ega."
 
-Šla jsem k parapetu. Praha v noci má víc barev, než si přes den uvědomíte — oranžové lampy, bílé reflektory na kostelech, modravá okna. Žižkov pod námi jako tabulka, co nikomu nesedí — hustá, nepravidelná.
-
-„Vypadáte spokojeně," řekl hlas vedle mě. Čtyřicátník, lehce opálený, vlasy delší vzadu, sklenka červeného, čeština s lehkým přízvukem. „Radek. Přijel jsem z Vídně."
-
-„Saša."
-
-„Jezdím sem párkrát do roka. Tohle město je jiný."
-
-„Jak jiný?"
-
-Přemýšlel. „Ve Vídni je všechno na svém místě. Architektura, řád, pravidla. Praha má věci, který na místě nejsou, a stejně sedí. Kabel bez zástrčky. Domy, co měly bejt dávno zbouraný, a jsou krásný."
-
-Zastavila jsem se. „Kabel bez zástrčky?"
-
-„Metafora. Vídeňskej pohled na Prahu."
-
-„Ne. Je to přesný. Znám jeden konkrétní kabel bez zástrčky. Patří k roku, co jsem prožila." A k chlapovi, který se do něj zamiloval, dodala jsem v duchu. A k manželovi, co se teď rozesmívá u cizí ženy.
-
-Radek mě sledoval klidně, bez zvědavosti. Mluvili jsme — o architektuře, kterou dělal jen část týdne, zbytek pro sebe, a neřekl pro co, a já se neptala. Jednou jsem řekla: „Tenhle rok byl o tom naučit se být tam, kde jsem."
-
-„A naučila ste se?"
-
-„Zčásti. Víc než dřív."
-
-„To je dost. Víc se najednou nenaučí nikdo." Pousmál se. „Já to cvičím dvacet let a pořád padám."
+Byla mi sympatická. To na tom bylo nejhorší.
 
 ---
 
-Kolem desáté se párty proměnila — pomalu, bez okamžiku přechodu, jako když se změní světlo. Lidé se rozdrobili do menších skupin, někteří zmizeli za závěsy dovnitř, hudba ztichla o stupínek.
+Odešla jsem ke sklu. Žižkov pod námi vypadal jako tabulka, kterou někdo vyplňoval potmě.
 
-Ke mně přišla Dana — klidná blondýna kolem čtyřiceti, sama. „Co řešíte?"
+„Vy vypadáte, že něco přepočítáváte," řekl někdo vedle. Dana. Blondýna kolem čtyřiceti, klidná, sklenka v ruce.
 
-„Svýho muže." Ukázala jsem k Martinovi a Lucii u sloupu.
+„Svýho muže." Kývla jsem k lednici.
 
-„Vypadáte, jako byste ho viděla nově."
+Podívala se tam. „A nevychází."
 
-„Jak to víte?"
+„Vychází. Jen jinak než celej rok."
 
-Pokrčila rameny. „Ten pohled znám. Přestala jste ho brát jako kulisu. A ta kulisa se mezitím naučila svítit sama — to zabolí, viďte." Řekla to bez hořkosti. „Já chodím sama, jsem rozvedená, mám ráda prostor a nemám ráda ranní otázky. Vyšlo mi to líp než manželství. Ale tohle, co máte vy — když to vydržíte — je těžší a možná za víc."
+„Hm." Napila se. „Přestala jste ho mít za nábytek a on se mezitím naučil chodit. To zabolí, co?" Řekla to bez jedu. „Já jsem rozvedená a chodím sama. Ráno se mě nikdo na nic neptá. Vyšlo mi to líp než manželství. Ale vy dva, když to ustojíte, budete mít něco, co já ne."
 
-„A daří se vám?"
+„A když to neustojíme?"
 
-„Tentokrát jo," řekla jsem.
-
-Dana se usmála. „Tentokrát. To je dobrej kvalifikátor."
+„Tak budete chodit samy," řekla Dana a přiťukla si se mnou.
 
 ---
 
-Martin se ke mně přiblížil kolem jedenácté. „Lucie se ptala, jestli bysme měli zájem." Zastavil se. „My. Nebo… já. Ona to nechala na nás."
+Kolem desáté se večer zlomil, nenápadně, jako když se ve vedlejší místnosti zhasne. Lidi se rozdělili do menších skupin, někteří zmizeli do ložnic. Hudba zeslábla.
 
-Podívala jsem se na Lucii, která stála opodál a nespěchala s ničím, s tím berlínským klidem člověka zvyklého na prostor. Pak na Martina — a viděla jsem, že to chce. Ne kvůli mně. Sám. A tady to bylo — to, co celý rok dělal on, když jsem chtěla já.
+Martin si mě našel v jedenáct. Ruce v kapsách.
 
-„A ty chceš?" zeptala jsem se.
+„Lucie se ptala, jestli bysme měli zájem." Zarazil se. „My. Nebo… já. Nechala to na nás."
 
-„Chci," řekl, a poprvé to neopřel o moje svolení. „Ale neudělám to, jestli ti to vezme víc, než ti to dá. Řekni pravdu, ne to velkorysý."
+Podívala jsem se přes místnost. Lucie stála u dveří na terasu s telefonem u ucha a mluvila německy tím hlasem, kterým se mluví na děti. Zavěsila, všimla si, že se dívám, a pokrčila rameny: *dcera, dobrou noc, co naděláš*.
 
-Přemýšlela jsem. Stopka pod hrudní kostí tam pořád byla. A vedle ní něco jiného, horké a zvědavé — chtění vidět svého manžela, jak chce a je chtěný, jak je celý, i když ne se mnou. Obojí naráz. Tělo je sviňa, ale je upřímná.
+Podívala jsem se zpátky na Martina. Chtěl to. Sám, ne kvůli mně. Bylo to vidět na tom, jak se snažil, aby to vidět nebylo.
 
-„Jo," řekla jsem. „Ber. A já se budu dívat. A jestli mě to v jednu chvíli rozhodí, řeknu výkaz a ty přestaneš. I tady. Platí?"
+„A ty chceš?"
 
-„Platí." Políbil mě, dlouze. „Děkuju, žes neřekla to velkorysý."
+„Chci." Poprvé to neopřel o moje svolení. „Ale nepůjdu, jestli ti to víc vezme, než dá. Řekni mi to doopravdy. Ne to hezký."
 
----
+To hezké jsem měla připravené. *Jasně, běž, přeju ti to.* Řekla bych to hladce a on by mi to možná uvěřil.
 
-Lucie byla přesná. Řekla nahlas, jasně: *Tohle jo, tohle ne, tohle nevím, uvidíme.* Tu ochotu říct *nevím* místo neutrálního zamručení jsem za celý rok viděla jen u Karly. Voněla parfémem, co ulpíval na krku — kouř a něco rostlinného, fíkový list snad.
+„Štve mě to," řekla jsem. „Nevím, že posloucháš Root. Štve mě, že to ví ona po deseti minutách. A chci tě u toho vidět. Obojí." Nadechla jsem se. „Běž. Budu tam. A když to nedám, řeknu výkaz a přestaneš. I tady. Platí?"
 
-A já jsem se dívala, jak ji můj muž svléká, jak se nad ní sklání s tou novou pozorností, kterou se naučil na mně, jak ji bere pomalu a dívá se jí do očí stejně, jako se učil dívat na mě. Seděla jsem kousek, oblečená, a sledovala chlapa, kterého jsem si v pětadvaceti vzala a devět let přehlížela, jak je žádaný a žádá, jak sténá do krku cizí ženě, a stopka pod hrudní kostí se mi střídala s vlnou tepla tak prudkou, že jsem nevěděla, jestli pláču nebo jsem vzrušená, a byla jsem nejspíš obojí. Lucie natáhla ruku a vzala mě za zápěstí, vtáhla mě blíž, ne do středu, na okraj — a já jsem se nechala vtáhnout, položila dlaň Martinovi na záda, cítila pod ní jeho pohyb, jeho rytmus s ní, a držela jsem to. Nešla jsem se zamknout do koupelny jako kdysi. Zůstala jsem v tom, celá, i s tím ostnem.
-
-Martin měl oči otevřené. Když se udělal, podíval se přes Luciino rameno na mě — ne s vinou, jen aby věděl, že jsem tam. Dýchal pravidelně, ten stejný dech co doma, ale jinak. Viděla jsem ho poprvé za dlouho jako člověka.
+„Platí." Dal mi pusu, dlouhou. „Díky, žes neřekla to hezký."
 
 ---
 
-Jeli jsme domů kolem jedné, ticho v autě, ale dobré. „Jak bylo?" zeptal se Martin.
+Lucie mluvila předem a jasně, napůl česky, napůl jak jí to přišlo na jazyk. „Tak. Tohle jo, tohle jo. Tohle ne. Na pusu ne, to mám jen doma, sorry, to není nic proti tobě. A tohle nevím, uvidíme." Podívala se na mě. „A ty? Chceš bejt kde?"
 
-„Těžší, než jsem čekala. A líp, než jsem čekala. Obojí."
+„Na kraji."
 
-„Žárlila jsi."
+„Dobře. Kdyžtak si řekni."
 
-„Jo. Trochu. Poprvé. A nechala jsem si to, místo abych to schovala. Myslím, že tak se to dělá. Aspoň doufám."
+Byla to ložnice někoho cizího, na nočním stolku brýle a rozečtená detektivka. Sedla jsem si do nohou postele, oblečená, s koleny u brady.
 
-Chvíli jel mlčky. „Já žárlil celej rok," řekl. „Na chlapy, který už ani neuvidím." Chvíli nic. „Tys to ze mě netahala. Nechalas mě s tím bejt. Tak ti to vracím — máš právo to dneska cítit. Nemusíš to hned vyrovnávat do nuly."
+Dívala jsem se, jak ji můj muž svléká. Jak se nad ní sklání s tou pozorností, kterou se naučil na mně. Jak se jí ptá *takhle?* a ona říká *níž* a on poslechne. Voněla kouřem a něčím zeleným, fíkovým listem možná. Dívala jsem se, jak do ní vchází, a slyšela jsem ho sténat do cizího krku. Brzda pod hrudní kostí se mi střídala s horkem tak rychle, že jsem nevěděla, jestli mi je do breku, nebo jestli jsem vzrušená. Bylo mi oboje. Chtěla jsem odejít a chtěla jsem, aby to neskončilo.
 
-Zastavil před Holešovicemi. „Loft?"
+Lucie natáhla ruku, našla moje zápěstí a přitáhla mě blíž. Ne doprostřed. Nechala jsem se. Položila jsem Martinovi dlaň mezi lopatky. Cítila jsem pod ní, jak se hýbe, v rytmu, který nebyl můj a který určovala jiná ženská. Záda měl mokrá.
+
+V dubnu bych se šla zamknout do koupelny a spočítala si tam kachličky. Zůstala jsem.
+
+Když se udělal, podíval se přes její rameno na mě. Neomlouval se. Jen si ověřil, že tam jsem.
+
+Lucie potom ležela na zádech, předloktí přes oči, a smála se. „*Scheiße.* Já zejtra v osm zvučím v Akropoli." Nahmatala špunty na šňůrce a zkontrolovala, že je má oba. Naklonila se a dala Martinovi pusu na čelo, jako synovci. Mně stiskla kotník. „Dík, žes tu byla. Fakt. Ne každá to dá."
+
+---
+
+V autě bylo ticho. Na Husitské naskočila červená.
+
+„Tak co, chutnal Berlín?" řekla jsem.
+
+Vyletělo to ze mě dřív, než jsem to stačila zastavit. Tón jsem znala. Byl to tón mojí matky, když táta přijde z hospody o hodinu později.
+
+Martin se díval před sebe. Prsty na volantu měl tři.
+
+„To bylo hnusný," řekla jsem.
+
+„Bylo."
+
+„Promiň. Nechci to tak. Jen to ve mně je."
+
+„Já vím, že je." Rozjel se. „Já to měl celej rok. Na chlapy, co už nikdy neuvidím. Tys to ze mě tehdy nepáčila a nechalas mě s tím bejt. Tak tě s tím nechám taky. Nemusíš to dneska srovnat do nuly." Blinkr. „Ale tu větu si příště nech."
+
+„Nechám."
+
+Jeli jsme přes Hlávkův most. Dole byla řeka černá a vysoká.
+
+„Loft?" zeptal se.
 
 „Jo."
 
----
+Odemkla jsem si jako vždycky. Rozsvítil lampu u okna. U zdi vedle dveří stály čtyři kartony přelepené hnědou páskou, které tam minule nebyly. Obešla jsem je. Na to, čí jsou a kdo je sem vynesl do čtvrtého patra, jsem se nezeptala ani sama sebe.
 
-Nahoře zapnul tu malou lampu — tu, co jsem mu kdysi dala k gauči v noci, kdy spal sám, a co teď stála zase u okna, v nové poloze. Sedli jsme si na deku.
+Lehli jsme si na deku. Martin se díval do stropu.
 
-„Víš, co si myslím?" Ukázal do rohu. „Ten kabel jako by sledoval celej rok."
+„Sašo."
 
-„Jo. Mně taky."
+„Hm."
 
-Lehl si na záda, díval se do stropu, já vedle něj. Za oknem listopadová noc, řeka, tramvaj.
+„Bylo to dobrý. Nebudu ti říkat, že ne."
 
-„Co teď?" zeptal se.
+„Já vím. Viděla jsem to."
 
-„Nevím," řekla jsem. „A poprvé mi to nevadí. Protože vím, že nevědět budem spolu. To je rozdíl oproti loňsku. Loni jsem nevěděla sama."
+„A mám tě rád. Teď zrovna hodně."
 
-Natáhl ruku a nakreslil mi prstem na hrudník ležatou osmičku, pomalu, znovu a znovu, tu položenou, bez konce, co se vrací k sobě. Ležela jsem na dece v Nelině loftu, vedle muže, kterého jsem si před devíti lety vzala a letos potkala podruhé. Kabel v rohu koukal do tmy. Přitáhla jsem se k Martinovi blíž a nechala ten prst kroužit dál.
+Přitáhla jsem se k němu. Byl cítit cizím parfémem a pod ním sebou. Po chvíli mi začal prstem kreslit na zápěstí tu svoji osmičku a u třetí smyčky usnul.
+
+Já ne. Ležela jsem a dívala se střídavě do rohu a na ty krabice.
 
 
-## Kapitola dvanáctá: Trhlina
+## 17. Trhlina
 
-Do loftu jsem přišla v listopadu, pár dní po střeše, a odemkla si vlastním klíčem jako celej rok. Nezazvonila jsem. Nikdy jsem nezvonila — klíče jsem měla od dubna a zvonek byl pro lidi, co klíče nemají.
+Přišla jsem do loftu koncem listopadu, týden po střeše, a odemkla si jako celý rok. Nezazvonila jsem. Nikdy jsem nezvonila. Zvonek byl pro lidi, co nemají klíče.
 
-Nela klečela uprostřed místnosti mezi krabicema.
+Nela klečela uprostřed místnosti mezi krabicemi.
 
-Ne v módu hostitelky. Džíny, stará mikina se skvrnou od tiskařský barvy na rukávu, vlasy stažený dozadu. Kolem ní čtyři kartony, jeden otevřenej, izolepa odmotaná a přeložená přes hranu. Táhlo z něj starým papírem a prachem. Na podlaze složka fotek, svazek dopisů převázanej gumičkou, porcelánovej ptáček bez ocasu. Listopad tlačil oknem to svý šedý světlo, co Praze říká, že za chvíli bude tma.
+Džíny, stará mikina s flekem od tiskařské barvy na rukávu, vlasy stažené gumičkou. Čtyři kartony, ty od zdi. Jeden otevřený, táhl z něj starý papír a prach. Na betonu složka fotek, svazek dopisů převázaný stuhou od bonboniéry, porcelánový ptáček bez ocasu. Oknem se dovnitř tlačilo to šedé listopadové světlo, které ve čtyři oznamuje, že za chvíli bude tma.
 
-Zvedla hlavu. Nezvedla ji rychle.
+Zvedla hlavu. Nespěchala s tím.
 
 „Aha," řekla. „Ty."
 
-„Já." Zůstala jsem stát u dveří. „Nevěděla jsem, že tu seš."
+„Já." Zůstala jsem stát u dveří s klíči v ruce. „Nevěděla jsem, že tu seš."
 
-„To je právě ono." Vrátila se ke složce fotek. „Ty to nikdy nevíš. Ty přijdeš."
+„No právě." Vrátila se k fotkám. „Ty to nevíš nikdy. Ty prostě přijdeš."
 
-Řekla to bez zvýšení hlasu, věcně, a stejně to sedlo jako položka, kterou jsem přehlídla v uzávěrce a teď se vynořila v auditu.
+Nezvýšila hlas. Sedlo to jako položka, kterou jsem přehlédla při uzávěrce a teď ji vytáhl audit.
 
 ---
 
-Sundala jsem si kabát pomalejc, než bylo potřeba.
+Kabát jsem si sundávala déle, než bylo třeba.
 
-„Můžu pomoct?"
+„Můžu ti pomoct?"
 
 „S čím."
 
-„S krabicema."
+„S těma krabicema."
 
-„To jsou věci po tetě Ireně, Saško. Ne stěhování nábytku." Vytáhla ze složky fotku, otočila ji, položila lícem dolů. „Některý věci si člověk chce probrat sám."
+„To jsou věci po Ireně, Saško. Ne stěhování." Vytáhla ze složky fotku, otočila ji a položila lícem dolů. „Některý věci si člověk chce probrat sám."
 
-Sáhla jsem po tom studeným porcelánovým ptáčkovi bez ocasu — nevědomky, jen abych něco držela.
+Sáhla jsem po tom ptáčkovi. Ani nevím proč, jen abych něco držela.
 
-„Nech ho." Neřekla to ostře. Ale hned.
+„Nech ho."
 
-Položila jsem ho zpátky přesně tam, kde byl.
+Neřekla to ostře. Řekla to hned.
 
-Sedla jsem si na kraj pohovky. Chvíli jsem mlčela, protože jsem nevěděla, co je špatně, a když nevím, co je špatně, počítám — projedu poslední týdny a hledám položku, co nesedí.
+Vrátila jsem ho přesně tam, kde stál. Sedla jsem si na kraj postele. Nevěděla jsem, co je špatně, a když nevím, co je špatně, počítám. Projela jsem poslední týdny a hledala, co nesedí.
 
-„Něco se stalo?"
+„Stalo se něco?"
 
-Zasmála se. Tím krátkým, co má, když jí něco nepřijde vtipný. „Něco se stalo. Jo." Sedla si na paty. „Víš, co bylo v říjnu?"
+Zasmála se, tím krátkým, kterým se směje, když jí něco vtipné nepřijde. „Stalo se něco. Jo." Sedla si na paty. „Víš, co bylo v červnu?"
 
 „Terka."
 
-„Terka. A tys u toho byla — seděla se mnou do rána, dala mi ruku. To ti nikdo nebere." Prohrábla dopisy. „Ale pak jsem odjela za Terkou a tys mi napsala *ozvi se, kdyby něco*. Vzpomínáš?"
+„Terka. A potom jsi se mnou seděla do rána a dalas mi ruku. To ti nikdo nebere." Prohrábla dopisy. „Jenže předtím jsem za ní odjela a tys mi napsala *ozvi se, kdyby něco*. Vzpomínáš?"
 
 „Vzpomínám."
 
 „To jsi psala mezi dvěma mailama."
 
-Zvedla oči.
+Zvedla ke mně oči.
 
-„Já to poznám. Ten druh věty. Píše se, aby se odškrtla. *Ozvi se, kdyby něco* — a přitom oba víme, že kdybych se ozvala, tak zrovna tehdy ne. Tys měla svůj rok."
+„Já tu větu poznám. Píše se, aby se odškrtla. Kdybych se byla ozvala, zrovna tehdy by ti to nehrálo. Tys měla svůj rok."
 
-„Nikdy jsem ti neřekla ne, když jsi přišla," řekla jsem.
+„Nikdy jsem ti neřekla ne, když jsi přišla."
 
-„Neřeklas. Vždycky jsi mi otevřela dveře. Jenom jsi za nima nebyla." Odmlčela se. „Otevřený dveře a prázdnej byt. To se dá dělat celý roky a vypadá to jako pohostinnost."
+„Neřeklas. Vždycky jsi otevřela." Odmlčela se. „Jenom jsi za těma dveřma nebyla. Otevřený dveře a prázdnej byt. To se dá dělat roky a vypadá to jako pohostinnost."
 
-„Byla jsem u toho pokaždý, když jsi přišla," řekla jsem. „Sobota s proseccem. Byla jsem doma. Říjen, Terka, seděla jsem s tebou do —"
+„Byla jsem u toho pokaždý. Ta sobota s proseccem. V červnu jsem s tebou seděla do…"
 
 „Slyšíš se?"
 
-Zastavila jsem se.
+Zmlkla jsem.
 
-„Ty mi předčítáš docházku." Nela se opřela zády o krabici. „Byla jsem tady, tady a tady. Jako bys mi fakturovala hodiny."
+„Ty mi čteš docházku." Opřela se zády o krabici. „Byla jsem tady, tady a tady. Jako bys mi fakturovala hodiny."
 
-A slyšela jsem to. Přesně tohle jsem dělala — projela jsem záznam a předložila ho jako důkaz, že saldo je vyrovnaný. *Fakturuješ jí přátelství po hodinách.*
+Slyšela jsem to. Přesně tohle jsem dělala. Vytáhla jsem záznam a předložila ho jako důkaz, že saldo je vyrovnané.
 
-„Nelo. Když jsem něco pokazila, řekni to rovnou."
+„Nelo. Jestli jsem něco podělala, řekni to rovnou."
 
-„To je legrační, jak chceš, abych to řekla rovnou. Ty, co jsi rok mluvila v náznacích." Neřekla to zle. Řekla to přesně, a přesný byla horší. „Celej rok jsem tě poslouchala. Tomáš, Vítek, Martin, Simona, Salon, střecha. Rostla jsi. Přeju ti to, fakt." Odmlčela se. „Půl Holešovic ví, že Saša letos vykvetla. Já jediná vím, u koho se to kvetlo. A kdo u toho dělal stafáž."
+„To je dobrý, že zrovna ty chceš rovnou." Neřekla to zle. Řekla to přesně, a přesná byla horší než zlá. „Celej rok jsem tě poslouchala. Tomáš, Vítek, Martin, Simona, Salon, střecha. Rostlas. Přeju ti to, fakt že jo." Vzala svazek dopisů a přejela palcem po stuze. „Půlka Holešovic ví, že Saša letos vykvetla. Já jediná vím, u koho se to kvetlo. A kdo u toho dělal květináč."
 
 „To není fér."
 
 „Není fér, nebo není přesný? To je rozdíl a ty ho znáš."
 
-Mlčela jsem, protože přesný to bylo.
+Mlčela jsem, protože přesné to bylo.
 
-Natáhla se pro svazek dopisů, přejela palcem přes gumičku, ale nerozvázala ho.
+„A víš, co je nejlepší?" Položila dopisy. „Vítek. Jsem s ním od července. Od července, Saško. Stěhovali jsme se v říjnu, pět minut odsud. A tys to zjistila v září od něj, protože se prokec. Řek mi to, byl z toho celej špatnej." Dívala se na mě. „Já čekala. Od září čekám, jestli přijdeš a zeptáš se. Dva měsíce. Poslalas mi fotku z nějaký střechy."
 
-„Víš, co je nejhorší? Že tělem u toho umíš bejt. To ti jde. Ve čtyři ráno jsi mi dala ruku a já ji vzala." Položila dopisy zpátky. „Ale ta druhá půlka tebe u toho počítala něco jinýho. Já nevím co. Vím jenom, že tam byla a nebyla u mě."
+Otevřela jsem pusu. *Chtěla jsem počkat, až mi to řekneš sama.* Slyšela jsem tu větu předem a slyšela jsem, co na ni řekne.
 
-„To se nedá vyvrátit, když si to jednou postavíš."
+„Nevěděla jsem, jak začít," řekla jsem místo toho.
 
-„Nedá. Protože to nevyvracíš." Podívala se na mě. „Ty to víš."
+„Otázkou. Tak se začíná. *Nelo, jak se máš.* Počkat na odpověď."
 
-Věděla. Tu noc jsem ležela ve tmě a přepočítávala, kolik z ní je o Nele a kolik o tom, jak ráda mám, když mě někdo potřebuje. Neřekla jsem jí to tehdy a neřekla jsem jí to teď.
+Vzala ptáčka a otáčela jím v prstech.
+
+„Víš, co je na tom nejhorší? Že tělem u toho bejt umíš. To ti jde. Ve čtyři ráno jsi mi dala ruku a já ji vzala. Ale druhá půlka tebe u toho něco počítala. Já nevím co. Jenom vím, že tam byla a nebyla u mě."
+
+„To se nedá vyvrátit, když si to takhle postavíš."
+
+„Nedá. A ty to ani nevyvracíš." Podívala se na mě. „Protože to víš."
+
+Věděla jsem to. Tu noc jsem ležela ve tmě a přepočítávala, kolik z ní je o Nele a kolik o tom, jak ráda jsem potřebná. Neřekla jsem jí to tehdy. Neřekla jsem jí to ani teď.
 
 ---
 
 Zkusila jsem to jinak.
 
-„Máš pravdu. Byla jsem sobecká. Brala jsem tě jako danou věc a —"
+„Máš pravdu. Byla jsem sobecká. Brala jsem tě jako samozřejmost a…"
 
 „Ne." Zvedla ruku. „Tohle nechci."
 
 „Co nechceš?"
 
-„Aby ses přiznala a odškrtla si to. Souhlas je zadarmo, Saško. Ty seš dobrá v tom dát mi za pravdu tak rychle, že se o tom nedá dál mluvit." Otočila fotku zpátky lícem nahoru, dívala se na ni. „To dělá kontrolní úřad. Uzná chybu, napíše nápravný opatření, zavře spis."
+„Aby ses přiznala a odškrtla si to. Souhlas je zadarmo, Saško. Ty mi umíš dát za pravdu tak rychle, že se o tom už nedá mluvit. To dělá úřad. Uzná pochybení, sepíše nápravný opatření, zavře spis."
 
-Naprázdno jsem otevřela pusu a zase ji zavřela. Neměla jsem co dát, co by nebylo další položka.
+Seděla jsem s otevřenou pusou. Neměla jsem co nabídnout, co by nebyla další položka.
 
-Podala mi tu fotku přes krabici.
+Otočila tu fotku zpátky lícem nahoru a podala mi ji přes krabici.
 
-Černobílá, sedmdesátý léta. Ženská kolem čtyřiceti, krátký vlasy, v kabátě, na ulici, kterou jsem nepoznala. Smála se — ne do foťáku. K někomu vedle, kdo v záběru nebyl.
+Černobílá, sedmdesátá léta. Žena kolem čtyřiceti, krátké vlasy, kabát s velkým límcem, na ulici, kterou jsem nepoznala. Smála se. Ne do objektivu. Na někoho vedle, kdo se do záběru nevešel.
 
-„Teta Irena," řekla Nela. „Takhle se smála pořád. K lidem, ne pro foťák."
+„Irena," řekla Nela. „Takhle se smála pořád. Na lidi, ne na foťák."
 
-Držela jsem to za rohy, opatrně.
+Držela jsem to za rohy.
 
-„Divadlo, sedmdesátý léta, Praha. Měla ženský i chlapy, otevřeně, v době, kdy nebylo bezpečný bejt otevřeně cokoliv. Říkávala, že prostor je pro lidi, co se nedostanou jinam. Pro lidi na okraji kruhů." Palcem si přejela přes koleno. „Tenhle loft je po ní. To víš. Co nevíš —"
+„Divadlo, normalizace, Praha. Měla ženský i chlapy a netajila to, v době, kdy nebylo bezpečný netajit nic. Říkala, že tenhle byt je pro lidi, co se jinam nevejdou." Přejela si dlaní po koleni. „To víš. Co nevíš…"
 
-Zaváhala. Poprvý za celou dobu.
+Zarazila se. Poprvé za celou dobu.
 
-„Moje matka mě učila, že dobří lidi o tom nemluvěj. Že tělo je za zavřenýma dveřma a za nima zůstává." Vzala ptáčka bez ocasu, otáčela ho v prstech. „První ženský jsem se dotkla ve třiadvaceti, v Brně. První, co jsem cítila potom, byl stud. A hned za studem otázka: kdo rozhod, že tohle je za stud. Bondage mě učil chlap, kámoš, ne milenec. Dobrej učitel. Věděl, že techniku se naučíš. Že úctu ne."
+„Moje máma mě učila, že slušný lidi o těle nemluvěj. Že to je za zavřenýma dveřma a tam to zůstane. První holky jsem se dotkla ve třiadvaceti v Brně a první, co jsem potom cítila, byl stud. A hned za ním vztek: kdo rozhod, že se za tohle stydí. S tím vztekem jsem přijela sem. Irena mi uvařila ten svůj hroznej guláš a řekla, ať si lehnu tamhle pod okno a spím, jak dlouho chci." Postavila ptáčka na beton a pootočila ho, aby stál rovně. „Spala jsem čtrnáct hodin."
 
-Postavila ptáčka na podlahu, pečlivě, aby stál.
+Dívala se na mě.
 
-„Říkám ti to teď a neříkám to jako dárek. Nechci, aby ses cítila líp. Říkám ti to, abys věděla, co ti půjčuju." Zvedla ke mně oči. „Ten klíč. Ten roh s dekou. To, žes sem rok mohla tahat lidi a hledat se. To není samozřejmost. To je něčí historie. A tys v ní bydlela jak v pronájmu."
+„Neříkám ti to, aby ti bylo líp. Říkám ti to, abys věděla, co ti půjčuju. Ten klíč. Ten roh s dekou. To, žes sem mohla rok tahat lidi a hledat se. To není prázdnej byt. To je něčí život. A tys v něm bydlela jak na Airbnb."
 
-„Já jsem to tak necítila."
+„Já to tak necítila."
 
-„Já vím, žes to tak necítila. To je právě ono. Tys to necítila nijak."
+„Já vím, žes to tak necítila. Tys to necítila nijak. Ani jednou ses nezeptala, kdo tu bydlel."
 
-Fotku jsem pořád držela. Ženská na ní se smála k někomu, koho nebylo vidět. Celej rok jsem stála zrovna tak — ve světle, co na mě padalo odjinud, a nezvedla jsem hlavu podívat se, kdo ho drží.
-
----
-
-Nela vstala, otřela si dlaně o džíny.
-
-„S Vítkem jsme se v říjnu sestěhovali," řekla jiným hlasem, věcnějším, jako když se přejde z jedné místnosti do druhé. „Kus odsud. Pár ulic. Jinej byt."
-
-„To jsem —" Nevěděla jsem to. „To je dobře."
-
-„Teď jel na půl roku do Berlína. Projekt." Zvedla jeden karton, přenesla ho ke zdi. „Takže mám čas probírat krabice. Sama."
-
-„Bylo to tvý rozhodnutí, nebo jeho?"
-
-Podívala se na mě, jestli to myslím vážně. „Vidíš. Zase počítáš, čí je to položka." Postavila karton ke zdi. „Bylo naše. Zůstane u mě, loft zůstane loftem. Trvalo to. Ale došli jsme tam."
-
-„A loft?"
-
-„Loft zůstává. Otevřenej, pro lidi. To se nemění." Postavila karton, srovnala ho ke druhýmu. „Teta Irena říkala, že prostor je dobrej, když z něj lidi odejdou jiný. Kdo odejde stejnej, přišel moc brzo, nebo prostor selhal." Podívala se na mě. „Tys odešla jiná. Prostor neselhal. Jenom ses nikdy nezeptala, co to stálo jeho."
+Pořád jsem držela tu fotku. Žena na ní se smála na někoho, kdo nebyl vidět. Stála jsem celý rok podobně: ve světle, které na mě dopadalo odjinud, a nezvedla jsem hlavu, kdo ho drží.
 
 ---
 
-Vstala jsem taky. Nevěděla jsem, jestli mám ještě sedět, nebo jít, a to samo bylo nový — u Nely jsem devět let vždycky věděla.
+Nela vstala a oprášila si kolena.
 
-Vzala jsem si kabát ze židle.
+„Vítek odjel ve středu do Berlína. Na půl roku, otvíraj tam s jedním Čechem podnik." Mluvila jiným hlasem, věcnějším. Zvedla karton a přenesla ho ke zdi. „Takže mám čas na krabice. A na to, abych seděla v novým bytě a poslouchala, jak tam nic není."
+
+„To je mi…"
+
+„Neříkej, že je ti to líto." Postavila karton, srovnala ho k druhému. „Irena říkala, že dobrej byt je ten, ze kterýho lidi odejdou jiný, než přišli. Kdo odejde stejnej, přišel moc brzo." Narovnala se. „Tys odešla jiná. Byt udělal, co měl. Jen ses nikdy nezeptala, co to stálo."
+
+Vstala jsem taky. Nevěděla jsem, jestli mám ještě zůstat, nebo jít. U Nely jsem to devět let věděla vždycky.
+
+Vzala jsem si kabát.
 
 „Saško."
 
 Otočila jsem se.
 
-„Klíče si nech." Dívala se na mě rovně. „Máš je od dubna, ať je máš dál. Ale příště zazvoň."
+„Klíče si nech." Dívala se na mě rovně. „Máš je od dubna, tak je měj. Ale příště zazvoň."
 
-„Zazvonit," zopakovala jsem.
+„Zazvonit."
 
-„Jo. Zazvoň a počkej, jestli řeknu dál. Není to trest. Chci jenom vědět, kdo mi jde do bytu, dřív než v něm stojí."
+„Zazvoň a počkej, jestli řeknu dál. Není to trest. Jen chci vědět, kdo mi jde do bytu, dřív než v něm stojí."
 
-Dřív by řekla *klíče máš, přijď kdykoli.* Řekla to v dubnu, na prahu, s lahví v ruce. Teď stála mezi krabicema po mrtvý tetě a říkala *zazvoň*, a mezi těma dvěma větama byl celej rok, kterej jsem prožila hlavně já.
+V dubnu, na tomhle prahu, s lahví v ruce, řekla *choď si, kdy chceš*. Teď stála mezi krabicemi po mrtvé tetě a říkala *zazvoň*. Mezi těmi dvěma větami byl rok, který jsem prožila hlavně já.
 
-Přikývla jsem. Nezeptala jsem se, jestli je to mezi náma v pořádku, protože to nebyla otázka, na kterou čekala odpověď.
+Přikývla jsem. Nezeptala jsem se, jestli je to mezi námi dobré. Na tu otázku by neodpověděla a měla by pravdu.
 
-„Dej mi vědět, jestli s těma krabicema budeš něco potřebovat," řekla jsem. „Zazvoním."
+„Kdybys s těma krabicema něco potřebovala," řekla jsem a slyšela se. Zarazila jsem se. „Ne. Zavolám ti. V neděli. A zeptám se, jak se máš."
 
-„Jo." Skoro se usmála. „Zazvoň."
+Poprvé se jí pohnul koutek. „To zkus."
 
-Otevřela jsem dveře. Zavřela je za sebou a slyšela, jak zámek zapadl — z tý druhý strany, poprvý za celej rok. Klíče jsem měla v kapse. Držela jsem je v dlani, až se kov ohřál, celou cestu dolů po schodech a nepustila je, ani když jsem vyšla na ulici do vlhkýho listopadovýho chladu, kde už byla tma.
+Vyšla jsem na chodbu. Dveře se za mnou zavřely a zámek cvakl zevnitř. Šla jsem dolů čtyři patra a klíče jsem svírala v dlani tak, že se mi zuby zaryly do kůže. Venku už byla tma a mrholilo. Na zastávce jsem dlaň otevřela. Měla jsem v ní otisk, celý, i s tím zobáčkem na konci.
 
 
-## Kapitola třináctá: Průsak
+## 18. Průsak
 
-Salon měl i všední večery. Bez DJ, bez barmanů, co uměli víc než čepovat — jen třicet lidí, tlumené světlo, člověk u vchodu, který odškrtával jména. První prosincový čtvrtek. Venku minus dva, uvnitř teplo a vosk ze svíček a někde pomeranč s hřebíčkem, jako by tu měl někdo na plotně svařák.
+V neděli jsem Nele zavolala. Zeptala jsem se, jak se má, a počkala na odpověď. Mluvila čtyři minuty, o topení v novém bytě a o tom, že Vítek v Berlíně nenašel pořádný kmín. Potom řekla, že musí končit. Bylo to málo a věděla jsem, že víc mi teď nepatří.
 
-Přišli jsme s Martinem po deváté. Odložili jsme kabáty, dali si vodu, chvíli stáli u zdi a dívali se do sálu jako lidi, co sem chodí dost dlouho na to, aby nemuseli nikam spěchat. Klára seděla u vedlejšího sloupu, sama, v té své červené sukni, sklenku bílého v ruce. Kývla mi. Kývla jsem zpátky.
+Salon měl i obyčejné večery. Bez DJ, jeden člověk za barem, u dveří někdo se seznamem. První čtvrtek v prosinci, venku minus dva, uvnitř teplo, vosk a odněkud hřebíček s pomerančem, jako by vzadu někdo vařil svařák.
+
+Přišli jsme po deváté. Stáli jsme chvíli u zdi s vodou a dívali se do sálu jako lidi, co sem chodí dost dlouho, aby nikam nespěchali. Klára seděla u sloupu ve své červené sukni. Kývla mi.
 
 „Dozadu?" zeptal se Martin.
 
 „Jo."
 
-V zadním traktu bylo přítmí hustší. Pohovky po stranách, pár lidí, tlumené hlasy. Posadil mě na jednu z nich, do rohu, zády k opěradlu, a klekl si přede mě. Ruku mi položil na koleno, teplou a těžkou, a nechal ji tam, dokud jsem se nepřestala dívat po místnosti a nezačala dívat na něj.
+Vzadu bylo šero hustší. Posadil mě do rohu pohovky a klekl si přede mě. Položil mi dlaň na koleno a nechal ji tam, dokud jsem se nepřestala rozhlížet a nezačala se dívat na něj.
 
-„Výkaz pořád platí," řekl tiše. Ne jako otázku. Jako inventuru před začátkem.
+„Výkaz platí," řekl. Neptal se, kontroloval stav před začátkem.
 
-„Platí. Jsem v pohodě."
+„Platí."
 
-Shrnul mi šaty přes stehna, rozepnul mi je v ramenou. Klára se dívala odnaproti, ten její pohled, co nechce nic, jen je u toho, a mně to nevadilo — před rokem by mi to vadilo. Martin mi zajel rukou mezi nohy, dva prsty, a byla jsem mokrá dřív, než se pořádně dotkl. Slyšel to. Nekomentoval to, jen mě otevřel víc, palcem na klitorisu, pomalu, tím tempem, co se za ten rok naučil držet i tehdy, když by spěchal. Sáhla jsem mu do klína, přes látku, tvrdý. Rozepnula jsem ho. Vzala jsem ho do ruky a pak níž, ústy, krátce, jen tak akorát, aby věděl, že to je moje volba a ne provoz.
+Vyhrnul mi šaty nad stehna. Zajel mi rukou mezi nohy a byla jsem mokrá dřív, než se pořádně dotkl. Slyšel to a neřekl nic, jen mě otevřel víc, palcem, v tempu, které se za půl roku naučil udržet, i když by sám spěchal. Sáhla jsem mu do klína. Rozepnula jsem ho, vzala do ruky a potom do pusy, krátce, aby věděl, že je to moje vůle a ne zavedený postup.
 
-Položil mě do opěradla, zvedl mi kolena a vešel do mě pomalu, celý. Dýchala jsem mu do krku, sůl na jeho kůži, a on se hýbal beze spěchu, dlaň pod mým zátylkem, a já jsem se pod ním otevírala do toho známého tepla, kdy tělo přestane počítat.
+Opřel mě, zvedl mi kolena a vešel do mě pomalu. Dýchala jsem mu do krku, měl slanou kůži. Hýbal se beze spěchu, dlaň pod mým zátylkem, a já se propadala do toho tepla, ve kterém tělo přestane počítat.
 
-A přesně tam, přes celý sál, u baru — oči.
+A v tu chvíli, přes celý sál, u baru: oči.
 
-Žena kolem pětačtyřiceti, ocelově šedé pouzdrové šaty, sklenka červeného. Dívala se přímo na mě. Znala jsem ji. Trvalo mi vteřinu ji zařadit mimo chodbu ve třetím patře naší budovy, mimo světlo zářivek. Hana. Personalistka. Ta, od které se na jaře David dozvěděl o loftu.
+Žena kolem pětačtyřiceti, ocelově šedé pouzdrové šaty, sklenka červeného. Dívala se přímo na mě. Ta od schodů, ze srpna. Tentokrát jsem ji zařadila, protože se pootočila a světlo jí padlo na profil, který znám ze zasedačky ve třetím patře.
 
-Martin se hýbal ve mně a moje tělo šlo dál — bylo blízko, nedalo se zastavit, ani jsem nechtěla —, ale hlava už seděla u výkazu, který nesedí. *Ona mě vidí. Vidí Martina. Ví, kde pracuju.* Udělala jsem se s obličejem v jeho rameni, potichu, stažením, které bylo skutečné a přitom mi patřilo jen z poloviny. Martin hned za mnou, čelo o moje. Pár vteřin jsme jen dýchali.
+Hana. Personální. Ta, od které se David na jaře dozvěděl o loftu.
 
-„Jsi zpátky?" zeptal se.
+Martin se ve mně hýbal a moje tělo šlo dál; bylo blízko a zastavit se nedalo. Hlava už seděla jinde. *Vidí mě. Vidí Martina. Ví, kde pracuju. Vidí mě od srpna.* Udělala jsem se s obličejem v jeho rameni, potichu. Byl to skutečný orgasmus a patřil mi z půlky. Martin hned po mně, čelo o moje.
 
-„Jo." Nebyla to pravda celá. Ale nebyl čas ji rozepsat.
+„Seš tu?" zeptal se.
 
----
+„Jo."
 
-Nechala jsem Martina v hlavním sále a šla k baru pro vodu. Za pultem stála Jana — všední večer si vzala sama, fialovou vyměnila za obyčejný svetr — a nalévala tonik.
-
-„Chci se na něco zeptat," řekla jsem. „Diskrétnost. Jak to tady funguje s tím, kdo koho zná zvenčí."
-
-Jana postavila sklenici. Nezvedla obočí, nezeptala se proč. Tuhle otázku už slyšela.
-
-„Pravidlo je jednoduchý. Co se stane tady, zůstává tady. Nikdo tě venku nepozdraví první. Nikdo neřekne kolegovi u oběda, koho potkal. Kdo to poruší, letí a už se nevrátí."
-
-„A drží to?"
-
-„Drží to ty, kdo to potřebují dodržovat." Otřela pult. „Většina lidí sem chodí, protože mají co ztratit. To je nejlepší pojistka, jakou znám. Není to zákon. Je to společnej zájem." Podívala se na mě. „Proč se ptáš až dneska?"
-
-„Protože do dneška tu odnaproti neseděl nikdo z mojí práce."
-
-Jana přikývla pomalu. „Aha." A pak, věcně, bez konejšení: „Tak to platí i naopak, Sašo. Ona teď ví o tobě to samý, co ty o ní."
-
-Uložila jsem si to. Nebylo to úplně uklidnění. Bylo to saldo — na obou stranách stejná položka, a člověk doufá, že se to vynuluje samo.
+Poznal, že ne. Nechal to být.
 
 ---
 
-Přišla k baru sama, když jsem tam ještě stála. Ne rozpačitě. S tou samozřejmostí člověka, který sem chodí dýl než já.
+Šla jsem si k baru pro vodu. Stála za ním Jana, ve svetru místo fialových šatů, a krájela limetku.
 
-„Saša Kratochvílová z controllingu," řekla. „To je večer." Objednala si další víno. „Neboj, nekoušu. A hlavně — nemluvím. To je tady první pravidlo a já ho beru vážně dýl, než tě znám."
+„Jano, jak je to tady s diskrétností? Když někdo někoho zná zvenku."
+
+Odložila nůž. Nezeptala se proč. Tuhle otázku už slyšela mockrát.
+
+„Co je tady, zůstane tady. Venku nikoho nezdravíš první. Nikomu neříkáš, koho jsi potkala. Kdo to poruší, letí a už se nevrátí."
+
+„A funguje to?"
+
+„Funguje to u lidí, co maj co ztratit. A sem choděj skoro jenom takoví." Otřela si prsty do utěrky. „Není to zákon. Je to společnej zájem. Proč se ptáš až teď?"
+
+„Protože do dneška tu neseděl nikdo z mojí firmy."
+
+Jana pomalu přikývla. „Tak to platí oběma směrama, Sašo. Ona toho teď o tobě ví přesně tolik, co ty o ní."
+
+Saldo. Na obou stranách stejná částka. Člověk doufá, že se to vynuluje samo, a ví, že takhle účty nefungují.
+
+---
+
+Přišla k baru sama, když jsem tam ještě stála. Žádné rozpaky. Chodila sem déle než já a bylo to znát na tom, jak si bez ptaní vzala ubrousek.
+
+„Saša Kratochvílová z controllingu," řekla. „To je večer." Ukázala barmance na víno. „Klid. Nekoušu a hlavně nemluvím. To je tu první pravidlo a já ho držím o pár let dýl, než tě znám."
 
 „Jak dlouho sem chodíš?"
 
-„Šestým rokem." Napila se. „Takže když na jaře někdo v kanceláři hodil slovo *loft*, věděla jsem přesně, o kterej jde — ten prostor se v komunitě zná dýl, než tě znám já. A v létě jsem tě tady pak jednou zahlídla u schodů. Lidi mysleli, žes koupila zajímavou nemovitost. Já věděla, žes našla zajímavý místo." Krátce se usmála. „Personálně vzato jsem o tobě věděla víc než tvůj vlastní spis."
+„Šestej rok." Napila se. „Takže když na jaře Petra řekla u oběda, že máš loft v bejvalý tiskárně v Holešovicích, věděla jsem přesně kterej. Do Irenina bytu chodila půlka lidí, co vidíš tady. A pak jsem tě v srpnu uviděla u schodů." Krátce se usmála. „Ve spisu máš, že jsi spolehlivá, přesná a nekonfliktní. Chtělo by to aktualizovat."
 
-„Tos řekla Davidovi."
+„Tys to řekla Davidovi."
 
-„Řekla jsem *loft*. Jedno slovo, u kávovaru, a mrzí mě to. Neřekla jsem, co to je. To si domyslel sám a domyslel si to blbě, což je jeho parketa." Odmlčela se, otočila sklenku v prstech. „Ale abys to věděla celý — na jaře se David vyptával. Kdo tam s tebou chodí, jestli tam byl tvůj muž. Ne u mě, kolem. Neřekla jsem mu nic. Jen abys to nesla ve výkaze."
+„Řekla jsem *loft*. Jedno slovo u kávovaru. Mrzí mě to." Točila sklenkou. „Co to znamená, jsem mu neřekla. To si domyslel sám, a blbě, jak jinak. Ale abys měla všechno: on se potom vyptával. Kdo tam s tebou jezdí. Jestli o tom ví tvůj muž. Ne mě. Lidí kolem. Nikdo mu nic neřek, protože nikdo nic neví. Jen ať to máš v evidenci."
 
-Stála jsem a nechala tu větu dosednout. Odkudsi zezadu k ní přišel muž, tichý, s pivem, položil jí ruku na kříž — její člověk, poznala jsem to podle toho, jak se opřela, aniž se otočila.
+Zezadu k ní přišel hubený chlap s pivem a položil jí ruku na kříž. Opřela se do ní, aniž se otočila.
 
-„To je Ondra," řekla. „Ten taky nemluví." Podívala se na mě přes okraj sklenky. „Držíme se navzájem za slovo, Sašo. Ty moje, já tvoje. Jenže já dělám v HR. A HR si věci pamatuje, i když je nechce." Dopila. „Hezkej večer. Venku zítra."
-
-Odešla. Hrozba se nezažehnala. Jen dostala jméno a zůstala ležet v zásobníku, jako otázka, kterou nevytáhnete nahoru, protože nevíte co s ní.
+„Ondra. Ten taky nemluví, viď." Ondra zavrtěl hlavou a usmál se. Hana se na mě podívala přes okraj sklenky. „Držíme se navzájem pod krkem, Sašo. Já tebe, ty mě. Je to docela pevnej úchop. Jen dělám v personálním, a personální si věci pamatuje, i když by radši ne." Dopila. „Hezkej večer. Zejtra na chodbě se neznáme."
 
 ---
 
-O týden později, kvartální prezentace: třináct lidí kolem stolu, já s reportingem. David seděl přes roh, modrá košile, hodinky. Kovář — šedesát, unavený — mě pustil ke slovu a pak se zeptal to svoje:
+O týden později kvartální prezentace. Třináct lidí kolem stolu, já u plátna. Hana ob čtyři židle, hleděla do notebooku. David přes roh, modrá košile.
 
-„Saša, co v těch číslech vidíte vy?"
+Kovář, šedesát, unavený, mě nechal domluvit a zeptal se jako vždycky: „A co v tom vidíte vy, Sašo?"
 
-„Vidím, že HR drží energii firmy. Čísla sedí, protože oni drží. Když řízneme do HR, uvidíme to za půl roku."
+„Že marže obchodu za poslední kvartál stojí na jedný neuzavřený věci. Zpětný bonusy pro tři velký odběratele. Když je zaúčtujeme do prosince, kam patří, jsme pod plánem."
 
-„To z čísel nevyčtete."
+„O kolik?"
 
-„Ne. Ale z čísel je vidět, kde energie teče. A kde teče líp, někdo ji drží."
+„O čtyři sta tisíc."
 
-Kovář přikývl. Porada šla dál. A ve chvíli, kdy jsem sbírala papíry, se David naklonil přes roh stolu a řekl potichu, jen pro mě: „Zajímavej rok jsi měla." Díval se přitom na obrazovku, ne na mě. Nedopověděl, jestli myslí čísla nebo něco jiného. Nezeptala jsem se. Nechala jsem to viset tam, kde to nechal on.
+David se nepohnul. Kovář si něco zapsal a šlo se dál.
 
-Po poradě za mnou přišla Petra.
+Když jsem sbírala papíry, naklonil se David přes roh stolu. Díval se přitom na plátno.
 
-„Saša. Budu upřímná. Je o tebe zájem. Z jiný firmy, z druhý ruky. Chci, abys věděla, že máš možnosti."
+„Zajímavej rok jsi měla."
 
-„Díky."
+Neřekl, jestli myslí čísla. Nezeptala jsem se.
 
-„Jo." Odmlčela se. „Změnila ses letos. Lidi to kolem tebe vidí."
+Mail přišel ve čtyři. *Sašo, ty bonusy bych posunul do ledna, smlouvy se stejně podepisují až po Novém roce. Formálně to obhájíme. Byl bych ti vděčný. D.*
 
-Dřív bych na to řekla *to je přesnej popis* a byla by to poklona. Teď mi ta věta dosedla dvakrát. *Lidi to kolem tebe vidí.* Petra myslela klid, jistotu, ženu, co ví, kde stojí. Ale slyšela jsem v tom i to druhé — že lidi vidí víc, než řeknou, a řeknou míň, než vidí, a mezi tím je prostor, kde se drží celý ten můj rok.
+Formálně se to obhájit dalo. To na tom bylo to chytré. Nebyl to podvod, jen zaokrouhlení ve správnou chvíli správným směrem, a jeho lidi by dostali roční prémie. Žádná hrozba v tom mailu nebyla. Jen to *byl bych ti vděčný*, a o pět hodin dřív *zajímavej rok*.
 
-„Jak konkrétně," zeptala jsem se.
+Čtyři sta tisíc. V dubnu jsem ležela pod Martinem a hledala čtyřicet. Tehdy to byla chyba ve vzorci. Teď mi někdo nabízel, abych ji udělala schválně, a oba jsme věděli, čím se platí.
+
+Seděla jsem nad tím dvacet minut. Zkoušela jsem si představit, že to pustím. Nikdo by to nepoznal. Jenže já bych věděla, že jsem to pustila proto, že někdo ví, kde jsem byla v srpnu v pátek večer. A potom už by to tak šlo pokaždé.
+
+*Davide, bonusy patří do Q4, věcně vznikly v prosinci. Nechávám je tam. S.*
+
+Odeslala jsem to a šla si pro kávu. Třásla se mi ruka, takže jsem si polila manžetu.
+
+Na chodbě mě dohonila Petra.
+
+„Sašo, hele. Jen mezi náma. Od ledna se bude obsazovat ten novej reporting, celofiremní. Kovář chce, aby to někdo ved. Padlo tvoje jméno." Usmála se. „Změnila ses letos. Lidi to viděj."
+
+Dřív by mě ta věta zahřála.
+
+„Jak změnila?"
 
 „Klidnější. Víc v místnosti." Pokrčila rameny. „Jako bys věděla, kde stojíš."
 
-„Jo. Tak to je."
+„Jo," řekla jsem. „Tak nějak."
 
-Petra odešla. Seděla jsem u tabulek, ventilace nad hlavou, suchá, nepřetržitá, a poprvé mě to *vidí* nezahřálo.
-
----
-
-Doma večer. Martin krájel kuřecí prsa, brokolici, česnek. Sedla jsem si k lince, byl cítit česnek, a řekla mu o Haně — celé, i to o Davidovi.
-
-Neotočil se hned. Dokrájel.
-
-„Co se stane, když se to provalí," řekla jsem. „V práci. U rodičů v České Lípě."
-
-„Konkrétně co tě děsí."
-
-„Že to táta uslyší od někoho v Lípě dřív, než by to pochopil ode mě. Že v práci budu ženská, o který se něco ví. Ne odbornice. Ta druhá věc."
-
-Hodil brokolici na pánev, zasyčelo to. „Ty jim lžeš?"
-
-„Nelžu. Vynechávám." Slyšela jsem, jak to zní, když to řeknu nahlas. „Účetně to sedí. Ale účetnictví umí bejt sebevědomý zrovna tam, kde něco nesedí jinde."
-
-Martin míchal. Nechal ticho doběhnout, tak jak to umí.
-
-„Nedá se to ubránit," řekl. „Když někdo bude chtít, řekne to. Hana, David, kdokoli. To neuhlídáš."
-
-„To mě má uklidnit?"
-
-„Ne." Ochutnal, přisolil. „Jenom to je fakt. Můžeš žít tak, že se toho bojíš každej den. Nebo tak, že když to přijde, budeme to řešit, až to přijde." Otočil se. „Já v tom stojím s tebou. To je jediný, co ti můžu slíbit. Zbytek neuhlídám ani já."
-
-„A když to přijde ošklivě."
-
-„Tak to budeme vědět." Postavil přede mě talíř. „Jez, než to vystydne."
-
-Vzala jsem vidličku. Za oknem svítila Praha, dole cvakla tramvaj do výhybky. Nevěděla jsem, jestli to unesu do jara, do léta, jak dlouho se dá žít s položkou, která je pořád živá a čeká, až ji někdo vytáhne nahoru. Nevěděla jsem to.
-
-Jedla jsem.
-
-
-## Kapitola třináctá a půl: Matka
-
-Maminka zavolala v pondělí, že ve středu přijede vlakem. Kupovat věci, co v České Lípě nejsou — marcipán z toho krámku u Prašné brány, látku na štědrovečerní ubrus, dárek pro tátu, o kterém nesmím říct ani slovo. A pak, na konci, jako přílepek k nákupnímu seznamu: „A chtěla jsem tě vidět."
-
-Vzala jsem si na středu volno. Do práce jsem napsala, že mám rodinnou návštěvu, Radek odepsal palec nahoru a smajlíka, a na tom smajlíkovi mi něco vadilo, ale nevěděla jsem co.
-
-Přijela v 10:14 na hlavní. Poznala jsem ji dřív, než ona mě — menší, než si ji pamatuju, v tom šedém kabátě, co nosí osm zim, s taškou, kterou nepustí z ruky, i když jí ji beru.
-
-Advent v Praze není z pohlednice. Šly jsme na trhy na Můstku, maminka chtěla svařák, tak jsme stály ve frontě u stánku, kde chlap v santa čepici naléval z termosky svařák, co táhl hřebíčkem a levným vínem, a bral jen hotově. Fronta se netlačila kupředu, jen houstla. Kolem Němci s foťáky, dvě děti řvaly u dřevěného kolotoče, z reproduktoru hrálo něco o Ježíškovi tak nahlas, že jsme na sebe musely mluvit blíž.
-
-„Za tohle bych doma udělala celej hrnec," řekla maminka, když viděla ceník. Ale vzala si, hřála si o kelímek ruce a byla spokojená. To na ní neumím: být proti něčemu a užívat si to zároveň.
-
-Chlap za námi ve frontě do nás dvakrát vrazil břichem a poprvé se ani neomluvil. Maminka se po něm otočila, ne naštvaně, jen si ho prohlédla, jako se prohlíží počasí, které se kazí.
-
-„V tomhle davu bych bydlet nemohla," řekla, když jsme se vymotaly ven. „Vy si na to zvyknete, na tu tlačenici. Vám to přijde normální." Zavěsila se do mě, což doma nedělá. „Já jsem ráda, že tě z toho na chvíli vytáhnu. Ať jsi na chvíli něčí dcera, ne pořád jenom někoho paní od čísel."
+Odcupitala. Stála jsem s kelímkem pod ventilací, která suše hučela, a to *lidi to viděj* se mi usadilo v žaludku jako něco, co jsem neměla jíst.
 
 ---
 
-Na oběd jsme zapadly do podniku ve vedlejší ulici, kde nebyl trh a nebylo slyšet reproduktor, jen cinkot příborů a teplo z kuchyně. Já polévku, ona svíčkovou, „když už jsem v Praze". A pak mluvila.
+Doma Martin krájel kuřecí prsa. Brokolice, česnek. Od července to jídlo nevařil a teď ho udělal bez komentáře, a já to pochopila tak, že se smí zase jíst.
 
-O sousedce Boženě, co si po smrti starého kocoura pořídila nového a ten je prej blázen, leze po záclonách a v noci loví igelitové sáčky. O zavařování — meruňky se letos povedly, švestky zplesnivěly, protože přišly deště zrovna, když neměly. O tátovi.
+Sedla jsem si na linku a řekla mu všechno. Hanu, Davida, mail.
 
-„Táta nejde k doktorovi," řekla a nabrala si omáčku. „Kolena na maděru, do schodů leze bokem jak krab, a nejde tam. Prej doktoři chtěj hned operovat. Já mu říkám, Jirko, oni ti řeknou, co je, a ty se rozhodneš. On ne. Radši bude chodit jak krab."
+Dokrájel. Neotočil se hned.
+
+„Čeho se bojíš. Konkrétně."
+
+„Že to táta uslyší od někoho v Lípě dřív, než mu to stačím nějak říct sama. Že v práci budu ta, o který se něco ví. Ne ta, co umí čísla. Ta druhá."
+
+Hodil brokolici na pánev. Zasyčela. „Tys mu to napsala správně. Tomu Davidovi."
+
+„Já vím, že správně. To mě neuklidňuje."
+
+„Nemá." Míchal. „Nedá se to uhlídat. Když bude chtít, řekne to. On, ona, kdokoli. S tím nic neuděláš."
+
+„To mě má utěšit?"
+
+„Ne." Ochutnal, přisolil. „Je to jen fakt. Můžeš se toho bát každej den dopředu, to umíš. Nebo to budem řešit, až to přijde." Otočil se. „Já v tom stojím s tebou. Víc ti slíbit nemůžu. Zbytek neuhlídám ani já."
+
+„A když to přijde hnusně?"
+
+„Tak to přijde hnusně a budem dva." Postavil přede mě talíř. „Jez, než to vystydne."
+
+Vzala jsem vidličku. Nevěděla jsem, jak dlouho se dá žít s položkou, která je pořád otevřená a čeká, kdo po ní sáhne. Do jara? Do důchodu?
+
+Kuře bylo dobré. Bylo úplně stejné jako v červenci.
+
+
+## 19. Matka
+
+Maminka zavolala v pondělí, že ve středu přijede vlakem. Nakoupit věci, které v Lípě nejsou: marcipán z toho krámku u Prašné brány, látku na štědrovečerní ubrus, dárek pro tátu, o kterém nesmím ani ceknout. A na konec, jako přílepek k seznamu: „A chtěla jsem tě vidět."
+
+Vzala jsem si volno. Do práce jsem napsala, že mám rodinnou návštěvu. Radek z vedlejšího stolu odepsal palec nahoru a mrkajícího smajlíka. Dívala jsem se na toho smajlíka déle, než si zasloužil. Před měsícem bych ho ani nezaregistrovala.
+
+Přijela v 10:14 na hlavní. Poznala jsem ji dřív než ona mě. Byla menší, než si ji pamatuju, v šedém kabátě, který nosí osmou zimu, s taškou, kterou nepustí z ruky, ani když jí ji beru.
+
+Advent v Praze není z pohlednice. Na Můstku chtěla svařák, tak jsme stály ve frontě u stánku, kde chlap v santovské čepici naléval z barelu něco, co táhlo hřebíčkem a krabicovým vínem, a bral jen hotovost. Kolem Němci s foťáky, dvě děti řvaly u kolotoče, z reproduktoru hrála koleda tak nahlas, že jsme se k sobě musely naklánět.
+
+„Za tyhle peníze udělám doma celej hrnec," řekla, když uviděla cenu. Vzala si, hřála si o kelímek ruce a byla spokojená. Tohle na ní neumím: být proti něčemu a užít si to.
+
+Chlap za námi do nás dvakrát vrazil břichem. Maminka se po něm otočila a prohlédla si ho, jako se prohlíží nebe, když se kazí.
+
+„V tomhle bych žít nemohla," řekla, když jsme se vymotaly. „Vy si na to zvyknete. Vám to přijde normální." Zavěsila se do mě, což doma nedělá. „Jsem ráda, že jsem tě z toho na den vytáhla. Abys byla taky chvíli něčí dcera, ne pořád jen něčí paní od čísel."
+
+---
+
+Na oběd jsme zapadly do hospody ve vedlejší ulici, kde nebyl slyšet reproduktor, jen příbory a kuchyň. Já polévku, ona svíčkovou, „když už jsem v Praze". A mluvila.
+
+O Boženě odvedle, která si po starém kocourovi pořídila nového, a ten je blázen, leze po záclonách a v noci loví igelitky. O zavařování: meruňky letos krásné, švestky zplesnivěly, protože pršelo, zrovna když nemělo. O tátovi.
+
+„Táta nejde k doktorovi," řekla a nabrala si omáčku. „Kolena má na odpis, do schodů leze bokem jak krab, a nejde. Že prej chtěj hned řezat. Já mu říkám, Jirko, oni ti řeknou, co s tím je, a rozhodneš se sám. On ne. Radši bude chodit jak krab."
 
 „To je celej táta."
 
-„To je celej táta." Napila se. Podívala se na mě přes stůl tím pohledem, co znám od malička. Chvíli nic. Pak: „Ty seš letos nějaká jiná."
+„To je celej táta." Napila se. Dívala se na mě přes stůl pohledem, který znám od školky. Chvíli nic. „Ty seš letos nějaká jiná."
 
 Zvedla jsem lžíci a zase ji položila.
 
 „Jak jiná?"
 
-„Plnější." Hledala to slovo, jak ho hledá vždycky, a našla jiné, než jsem čekala. „Dřív jsi seděla, jako by ses omlouvala, že zabíráš židli. Teď sedíš, jako by ta židle byla tvoje."
+„Do telefonu jsem říkala plnější, ale to není ono." Hledala to, jak hledá slova vždycky, a našla jiné, než jsem čekala. „Dřív jsi seděla, jako by ses omlouvala, že zabíráš židli. Teď sedíš, jako by byla tvoje."
 
 Nevěděla jsem, co na to.
 
-„A s Martinem — dobrý?" zeptala se a nabírala knedlík, jako by se ptala na počasí. „Neumím to říct jinak, tak to řeknu takhle. Nestalo se něco?"
+„A s Martinem dobrý?" Krájela knedlík a ptala se, jako se ptá na počasí. „Neumím to říct jinak, tak to řeknu takhle. Nestalo se něco?"
 
-„Ne," řekla jsem. „Nestalo."
+„Ne. Nestalo."
 
-Nelhala jsem. Nestalo se nic z toho, nač se ptala — nikdo nebyl nemocnej, nepřišla žádná obálka, neumřel nikdo. Jen jsem neřekla zbytek. Neřekla jsem loft, Tomáše, Nelu, tu srpnovou pohovku, Martina, který se pode mnou mění stejně jako já pod ním. Odsunula jsem talíř o dva centimetry. Svíčková najednou neměla chuť, i když to byla dobrá svíčková. Napila jsem se vody. Dívala jsem se z okna na mokrou ulici, protože přes stůl to nešlo.
+Nelhala jsem. Nestalo se nic z toho, na co myslela. Nikdo nebyl nemocný, nepřišla žádná obálka od soudu. Jen jsem neřekla zbytek. Neřekla jsem loft, neřekla jsem Tomáš, neřekla jsem, že její zeť umí uzel, kterým se vážou zápěstí, a že mě před čtrnácti dny v jednom skladu v Dělnické viděla personalistka. Odsunula jsem talíř o dva centimetry. Polévka přestala chutnat, ačkoli byla dobrá. Dívala jsem se oknem na mokrou dlažbu, protože přes stůl to nešlo.
 
-Maminka to nechala. Vždycky uměla nechat. Ale poprvé jsem u toho nechání necítila úlevu. Něco jsem mezi nás na ubrus položila a přikryla to ubrouskem, a oběma nám bylo jasné, že tam to leží.
+Maminka to nechala. Vždycky uměla nechat věci být. Poprvé jsem u toho necítila úlevu. Položila jsem mezi nás něco na ubrus a přikryla to ubrouskem, a obě jsme věděly, že to tam leží.
+
+„No," řekla po chvíli a přitáhla si košík s chlebem. „Hlavně že jíš."
 
 ---
 
-Odpoledne jsme obešly marcipán a látku a dárek pro tátu — otvírák, který jsme zabalily dvakrát, aby nešel nahmatat — a jely ke mně tramvají. Doma na maminku vyběhla kočka, a to je obřad: maminka si sedne na bobek do předsíně, ještě v botách, a kočka si k ní přijde přičichnout a rozhodnout se. Rozhodla se pro ni, jako pokaždý.
+Odpoledne jsme obešly marcipán, látku a dárek pro tátu, otvírák na víno s páčkou, který jsme nechaly zabalit dvakrát, aby nešel nahmatat. Domů tramvají. V předsíni na maminku vyběhla Kateřina, a to je obřad: maminka si sedne na bobek, ještě v botách, a kočka si ji přijde očichat a rozhodnout se. Rozhodla se pro ni.
 
-„Ona si mě pamatuje," řekla maminka.
+„Pamatuje si mě."
 
 „Pamatuje si, žes jí loni nosila kuřecí."
 
-Martin přišel v šest. Obvykle chodí v půl osmé, v osm. Ve dveřích měl sáček od pekaře — cestou vzal chleba a štrúdl, protože „babička nepřijede nadarmo". Maminka se zasmála a řekla mu, ať jí babička neříká, dokud není, a bylo to milé a pravdivé zároveň.
+Martin přišel v šest. Normálně chodí v půl osmé. V ruce měl sáček z pekárny, vzal cestou chleba a štrúdl, „protože babička nejede přes půl republiky kvůli suchýmu rohlíku". Maminka se zasmála a řekla, ať jí neříká babička, dokud není.
 
-Večeřeli jsme u kuchyňského stolu. Maminka přivezla ve sklenici svůj bramborový salát, „na zkoušku, jestli je dobrej na Vánoce", a nabídla ho nejdřív Martinovi.
+Řekla to lehce. Martin se na mě nepodíval a já na něj taky ne. Tohle téma jsme měli odložené už před loftem a teď na něm ležela vrstva dalších věcí.
 
-„Takže Vánoce," řekla. „Babička volala, že by chtěla Štědrej den u nich. A já povídám, mami, my jezdíme rok u vás, rok u nás, letos jste na řadě vy. A ona, že prej zapomněla." Zavrtěla hlavou. „Nezapomněla. Jenom chce."
+Večeřeli jsme v kuchyni. Maminka přivezla ve sklenici bramborový salát, „na zkoušku, jestli bude na Vánoce", a nabídla ho nejdřív Martinovi.
 
-„A my?" zeptala jsem se. „Přijedem k vám, nebo —"
+„Tak Vánoce. Babička volala, že by chtěla Štědrej den u nich. Já povídám, mami, střídáme se, letos jste u nás. A ona, že prej zapomněla." Zavrtěla hlavou. „Nezapomněla. Jen to zkouší."
 
-„Vy přijedete na Štěpána," řekla, jako by to bylo dávno rozhodnuté. „Štědrej den si dělejte, jak chcete. Vy dva. Už nejste děti, abyste seděli u našeho stromku a čekali na Ježíška."
+„A my?" zeptala jsem se. „Máme přijet, nebo…"
 
-„A kdo letos dělá kapra?" zeptala jsem se. „Loni jsi říkala, že už nikdy, po tom, jak se ti rozpadl v trojobalu."
+„Vy přijedete na Štěpána." Řekla to, jako by to bylo dávno v kalendáři. „Štědrej den si udělejte po svým. Vy dva. Nejste děti, abyste seděli u našeho stromku."
 
-„Dělám kapra," řekla maminka pevně. „Řekla jsem to loni ve vzteku. Kdo jinej by ho dělal. Táta ho koupí živýho, tři dny plave ve vaně a všichni na něj mluvíme, a pak ho stejně sníme. Tak to u nás chodí." Zapíchla vidličku do salátu. „Jenom letos ho nebudu smažit v tom starým hrnci, ten už protejká."
+„A kdo dělá kapra? Loni jsi říkala, že už nikdy."
 
-„Já bych k vám na toho Štěpána jel rád," řekl Martin. „Když nebudem překážet."
+„Dělám kapra. To jsem řekla ve vzteku, když se mi rozpad v trojobalu. Kdo jinej by ho dělal. Táta ho přinese živýho, tři dny plave ve vaně, všichni na něj mluvíme, a pak ho stejně sníme." Zapíchla vidličku do salátu. „Tak to u nás chodí."
 
-Maminka na něj chvíli koukala. Pak na mě. Pak řekla, spíš ke mně než k němu, ale nahlas, aby to slyšel: „On tě poslouchá, když mluvíš. Všimla sis? Předloni, když jste u nás byli, jsi něco vykládala a on koukal do telefonu. Teď ne. Teď se dívá a čeká, až domluvíš." Nabrala si salát. „To dřív nedělával."
+„Já k vám na toho Štěpána jedu rád," řekl Martin. „Jestli nebudem překážet."
 
-Martin nic neřekl, jen zčervenal u uší, jak červená, když ho někdo trefí. Zeptal se maminky, jestli přidá salát, a to je jeho způsob, jak změnit téma, když neví, co s tím.
+Maminka se na něj chvíli dívala. Potom na mě. A řekla, spíš mně, ale nahlas: „On tě poslouchá, když mluvíš. Všimla sis? Předloni jsi u nás něco vykládala a on koukal do mobilu. Teď ne. Teď čeká, až domluvíš." Nabrala si. „To dřív nedělal."
 
-V půl deváté zazvonil mamince telefon. Podívala se na displej. „Táta. Jestli jsem dojela." Mluvila chvíli — jo, dojela, ne, nezmokla, ano, salát jsem přivezla — a pak mi podala telefon přes stůl. „Chce s tebou."
+Martin zčervenal kolem uší a zeptal se, jestli si může přidat. Tak mění téma, když neví, co s tím.
+
+V půl deváté jí zazvonil telefon. „Táta. Jestli jsem dojela." Ano, dojela. Ne, nezmokla. Ano, salát přivezla. Podala mi ho přes stůl. „Chce tebe."
 
 „Ahoj tati."
 
-„Ahoj. Dojely jste dobře?"
+„Ahoj. Tak co, dojely jste?"
 
-„Dobře. Sedíme, jíme salát."
+„Dojely. Jíme salát."
 
-„To je dobrej salát." Slyšela jsem zapraskání křesla, to znám. „A co ty, Sašo? Máš se dobře?"
+„To je dobrej salát." Zapraskalo křeslo, ten zvuk znám. „A ty, Sašo? Dobrý?"
 
-„Mám. Tati, a co koleno?"
+„Dobrý. Tati, co kolena?"
 
-„Co by koleno. Koleno drží."
+„Co by. Držej."
 
-„Mamka říká, že lezeš do schodů jak krab."
+„Mamka říká, že chodíš do schodů jak krab."
 
-„Mamka toho napovídá." Pauza. „Já ti něco řeknu. Já do těch schodů vylezu. Pomalu, ale vylezu. Von mě ten doktor rozřízne, budu na půl roku ležák, a kdo bude sypat ptákům? Ne. Já počkám, až to přejde."
+„Mamka toho napovídá." Odmlčel se. „Hele, já ti něco řeknu. Já ty schody vylezu. Pomalu, ale vylezu. Von mě ten doktor rozřízne, půl roku budu ležet, a kdo nasype ptákům? Já počkám, až to přejde."
 
 „Ono to nepřejde, tati."
 
-„No tak nepřejde. Ale já budu chodit." Odkašlal si. „Ty se starej o sebe, ne o moje kolena. A dej mi zpátky mámu, ať mi řekne, kam schovala prášky na spaní, já je zase nemůžu najít."
+„Tak nepřejde. Ale chodit budu." Odkašlal si. „Starej se o sebe, ne o moje kolena. A dej mi mámu, ať mi řekne, kam dala ty prášky na spaní."
 
 ---
 
-Přespala u nás na gauči a odjížděla ráno. Vyprovázela jsem ji na nádraží, vlak jí jel v 9:32. Koupila jsem jí na cestu kafe z automatu, protože kavárna měla frontu a maminka nesnáší platit za kafe, co si udělá doma líp. Stály jsme pod cedulí s odjezdy a čekaly, až naskočí nástupiště. Kolem se valili lidi s kufry, u topení seděl chlap se psem a spacákem, z reproduktoru hlásili zpoždění do Německa.
+Spala u nás na gauči. Na tom gauči. Ustlala jsem jí a nic jí neřekla.
 
-„Byl to dobrej nápad, přijet," řekla maminka. „Chtěla jsem si tě obhlídnout. Matka na to má jednou za čas právo."
+Vlak jí jel v 9:32. Koupila jsem jí kafe z automatu, protože v kavárně byla fronta a maminka nerada platí za něco, co si doma udělá líp. Stály jsme pod tabulí a čekaly na číslo nástupiště. U topení seděl chlap se psem a spacákem, z reproduktoru hlásili zpoždění z Drážďan.
 
-„Kdykoliv," řekla jsem, a myslela to.
+„Dobře, že jsem jela," řekla. „Chtěla jsem si tě obhlídnout. Na to má matka jednou za čas právo."
 
-Naskočilo nástupiště. Vzala tašku, tu, co nepustí. Objaly jsme se — maminka objímá krátce a pevně, kabát studený zvenčí, nikdy dlouho; dlouhé objetí prej znamená, že se něco děje. Odtáhla se, podržela mě za předloktí a podívala se na mě zdola, protože je menší. Nečekala jsem moudro a nedostala ho.
+„Kdykoli."
 
-„Hlavně ať víš, co děláš," řekla. „Tys vždycky věděla." Poklepala mě po ruce. „A Martinovi řekni, ať k nám na Štěpána jede v tom svetru, ne v saku. U nás se sako nenosí."
+Naskočila trojka. Vzala tašku. Objaly jsme se; maminka objímá krátce a pevně. Dlouhé objímání podle ní znamená, že se něco děje. Potom mě podržela za předloktí a podívala se na mě zdola, protože je o hlavu menší.
 
-Šla k nástupišti, mezi lidi. Ta šedá záda, ta taška. Vlak odjel v 9:32, přesně.
+Čekala jsem otázku. Nebo moudro. Nepřišlo ani jedno.
 
-Měla jsem volno až do oběda. Nešla jsem na tramvaj. Vyšla jsem z nádraží do šedého prosincového rána, dech se mi srážel v páru, zapnula si kabát ke krku a šla pěšky. Domů to bylo přes celé město. Šla jsem to celé.
+„Hlavně ať víš, co děláš," řekla. „Tys vždycky věděla." Poplácala mě po ruce. „A Martinovi vyřiď, ať jede v tom svetru, ne v saku. U nás se sako nenosí."
+
+Šla k nástupišti mezi lidmi s kufry. Šedá záda, taška. Neotočila se, nikdy se neotáčí.
+
+Měla jsem volno do oběda. Na tramvaj jsem nešla. Zapnula jsem si kabát ke krku a šla pěšky, přes Bulhar, přes Těšnov, přes most. Domů to bylo přes celé město. Šla jsem to celé a u Vltavské mi došlo, že jsem celou cestu v duchu skládala větu, která začíná *mami, já ti musím něco říct*, a že ji nemám komu poslat.
 
 
-## Kapitola čtrnáctá: Noc doma
+## 20. Noc doma
 
-Mezi Vánoci a Silvestrem se čas doma rozpustí. Štědrý den jsme strávili sami — kapr od stánku na rohu, dva dárky, žádný stromek do stropu, protože pro dva se to nevyplatí. Na Štěpána jsme jeli do České Lípy; táta vylezl do schodů bokem a vyhrál to, máma smažila v novém hrnci a dvakrát řekla, že je lepší než ten starej. Vrátili jsme se a pak byly ty dny bez jména. Nikdo nikam nemusel. Lednička plná zbytků. Kočka spala půl dne na radiátoru.
+Mezi Vánoci a Silvestrem se čas doma rozpustí. Štědrý den jsme byli sami: kapr od stánku na rohu, dva dárky, stromek na stůl, protože pro dva lidi a kočku se větší nevyplatí. Na Štěpána jsme jeli do Lípy. Táta vylezl schody bokem a tvářil se, že vyhrál. Máma smažila v novém hrnci a dvakrát řekla, že je lepší než ten starý. Martin měl svetr.
 
-Ve středu večer přišel Martin do kuchyně. Myla jsem hrnec od čaje.
+Potom přišly ty dny beze jména. Lednice plná zbytků. Kateřina spala půl dne na topení.
 
-„Saša."
+Ve středu večer jsem myla konvici, když přišel do kuchyně.
 
-„Jo."
+„Sašo."
 
-„Chci zkusit věc." Odmlčel se. „Tady. Ne v loftu."
+„Hm."
 
-Otočila jsem se, hrnec v ruce.
+„Chtěl bych něco zkusit." Opřel se o futro. „Tady. Ne v loftu."
 
-Loft byl na tyhle věci. Deka na betonu, kabel v rohu, prostor, co nic nepamatuje, protože se v něm jen zkoušelo. Tady byla postel, na které spíme devět let. Tady byla předsíň, kam si máma sedá na bobek pozdravit kočku. Martin řekl *tady* a myslel tu postel.
+Otočila jsem se s konvicí v ruce.
+
+Loft byl na tyhle věci. Deka na betonu, kabel v rohu, místo, kde se zkouší. Tady byla postel, ve které spíme devět let. Předsíň, kde si máma sedá na bobek ke kočce. Řekl *tady* a myslel tu postel.
+
+A od listopadu jsme v loftu nebyli. Neřekli jsme si to nahlas. Já nechtěla zvonit kvůli tomuhle a on se neptal proč.
 
 „Proč tady?"
 
-Pokrčil rameny. Věděl proč. „Protože tam to umím. V loftu je to jasný — přijdeš, zavřeš dveře, je to zvláštní místo. Tady je jenom postel a kočka a ráno vstáváme do práce."
+Pokrčil rameny, ale věděl. „Protože tam to umím. Tam přijdeš, zavřeš, je to zvláštní místo a všechno je jasný. Tady je postel a kočka a ráno se vstává do práce."
 
 „A to chceš. Postel a kočku."
 
-„Chci vědět, jestli to jde i tak. Bez toho zvláštního místa."
+„Chci vědět, jestli to jde i bez toho místa. Jestli to umíme my, nebo jen ten byt."
 
-Utřela jsem si ruce. Za oknem na balkoně naproti blikaly zbytky vánočního řetězu, rozladěně, půl žárovek zhaslých. Postavila jsem hrnec do dřezu.
+Na balkoně naproti blikal vánoční řetěz, půlka žárovek mrtvá. Postavila jsem konvici do dřezu.
 
-„Ok," řekla jsem.
+„Tak jo."
 
 ---
 
-Šel pro tašku. Černá, sportovní, ze Zásilkovny — vyzvedával ji na Holešovickém náměstí a přinesl domů a otevřeli jsme ji spolu na kuchyňské lince: kožená pouta, lano, hedvábný šátek, věci, co vypadaly vedle mísy s mandarinkami absurdně. Teď ji vytáhl ze skříně v ložnici. Vzal lano. Vzal šátek. Pouta nechal ležet.
+Vytáhl ze skříně tu černou tašku. Vzal lano a šátek. Pouta nechal ležet.
 
 Sedla jsem si na kraj postele.
 
-„Předem," řekl. „Nevím, jak to půjde. Budu pomalej. Kdyby cokoli —"
+„Předem," řekl. „Nevím, jak to půjde. Budu pomalej. Kdyby cokoli…"
 
 „Já vím."
 
-„Safe word."
+„Slovo."
 
 „Výkaz."
 
-Pousmál se. „Výkaz."
+„Výkaz."
 
----
+Zápěstí k sobě, vpředu. Klečela jsem na posteli a on vázal pomalu, jazyk mezi zuby, jako když doma spravuje něco malého. Když vážu já, čtu lano prsty a čtu z něj toho druhého. Když je na mně, vím jen, jak je těžké a teplé a že rukama necouvnu.
 
-Lano kolem zápěstí. Vpředu, ne vzadu — v kleku na posteli, ruce před sebou. Dělal uzly pomalu. Když vážu já, čtu lano mezi prsty a čtu z něj druhého. Když je na mně, čtu jen tíhu a teplo, hranu bavlny zaříznutou do zápěstí, a to, že se nedá couvnout rukou.
-
-„Ok?" zeptal se.
+„Dobrý?"
 
 „Jo."
 
-Pak šátek. Tmavě modrý, hedvábný, uvázal mi ho přes oči volně, chladný a kluzký na víčkách. Tma nebyla úplná, hedváb pustí trochu světla od lampy, ale zrak přestal být první. Zůstal dech. Zůstala kůže. Zůstal zvuk sousedovy televize skrz zeď, nějaká estráda, potlesk, který sem nepatřil a byl tu.
+Šátek. Tmavě modré hedvábí, chladné a kluzké na víčkách. Tma nebyla úplná, prosvítala lampa. Ale zrak přestal být první. Zůstal dech a kůže a televize od sousedů skrz zeď, nějaká silvestrovská estráda s potleskem ze záznamu.
 
-Položil mě na záda. Svázané ruce mi dal nad hlavu. Nemohla jsem se ho držet, tak jsem se držela jen tím, co dělal — ústa na krku, na prsou, níž, jazyk beze spěchu, ten, co se za rok naučil nemít cíl. Byla jsem mokrá dřív, než se dostal tam, a on to věděl a nekomentoval to, jen mě otevřel dvěma prsty a držel tempo, i když moje boky říkaly rychleji.
+Položil mě na záda a svázané ruce mi dal nad hlavu. Nemohla jsem se ho držet. Držela jsem se tedy toho, co dělal: pusa na krku, na prsou, níž. Jazyk, který se za půl roku naučil nikam nesměřovat. Byla jsem mokrá dřív, než tam došel. Věděl to. Otevřel mě dvěma prsty a držel tempo, i když moje boky říkaly, ať přidá.
 
-„Pořád platí výkaz?" zeptal se odněkud od stehen.
+„Platí výkaz?" zeptal se odněkud zdola.
 
-„Platí. Pokračuj."
+„Platí. Dělej."
 
-Vešel do mě pomalu, celý, a chvíli zůstal bez pohnutí, čelo o moje přes ten šátek, dech horký, kůže cítit potem. Pak se hýbal. Bez zraku přišel každý dotek bez ohlášení — dlaň na boku, pak zub na rameni, pták hluboko a zase míň. Svázané ruce mi zůstaly ležet nad hlavou; nemohla jsem si sáhnout, kam bych si sáhla, nemohla jsem řídit, kdy co přijde. To bylo na tom nové. Celý rok jsem si věci u sebe organizovala. Tady jsem jen ležela a brala, co přišlo, v pořadí, které jsem neurčovala.
+Vešel do mě pomalu a chvíli se nehýbal, čelo na mém čele přes ten šátek. Byl horký a voněl naším pracím práškem. Potom se rozhýbal. Bez očí přicházel každý dotek bez ohlášení: dlaň na boku, zuby na rameni, hluboko, mělčeji. Nemohla jsem si sáhnout, kam bych si sáhla. Nemohla jsem určit, co přijde kdy. Celý rok jsem si všechno organizovala. Tady jsem ležela ve vlastní posteli a brala věci v pořadí, které jsem nesestavila.
 
-Zpomalil, když jsem byla blízko, schválně, a stáhl se. Vydechla jsem něco, co nebylo slovo.
+Když jsem byla blízko, zpomalil. Schválně. Vydala jsem zvuk, který nebyl slovo.
 
-„Ještě ne," řekl klidně, tím hlasem, kterým doma hlásí, že došlo mléko. Ten rozpor mě dostal víc než ruka — věta jako z porady a mezi mýma nohama jazyk.
+„Ještě ne," řekl klidně, hlasem, kterým doma hlásí, že došlo mléko.
 
-Slyšela jsem sebe, jak dýchám nahlas, věcně, bez studu, jako když se dělá práce, co se povede. Prstem mi kreslil na svázaná zápěstí ležatou osmičku, tam a zpátky, pořád dokola, a v té tmě to byla jediná věc, co měla tvar.
+To mě dostalo víc než ruka. Věta z kuchyně a k ní jazyk mezi mýma nohama.
 
-Udělala jsem se tiše, dlouze, stažením, které přišlo zeširoka a nechalo mě ležet. Žádné slzy. U Tomáše byly slzy, v tom trojúhelníku slzy, přetlak, co si našel cestu ven. Teď byl jen klid, který nikam nespěchal. Martin hned za mnou, potichu, obličej v mém krku.
+Na svázaná zápěstí mi kreslil prstem osmičku, tam a zpátky. Ve tmě to byla jediná věc, která měla tvar.
 
-Ležela jsem se svázanýma rukama na hrudi a nechala ho ležet ve mně, dokud nezměkl. Nikam jsem nespěchala. Za zdí doběhla estráda, potlesk, závěrečná znělka, a soused přepnul na zprávy.
+Udělala jsem se potichu a dlouze. Žádné slzy. S Tomášem byly slzy, v té trojce slzy, přetlak, který si hledal díru. Teď nic nepřetékalo. Martin hned po mně, obličej v mém krku, a zůstal ležet.
+
+Za zdí dohrála znělka. Soused přepnul na zprávy.
 
 ---
 
-Sundal šátek. Rozsvítil velkou lampu a hned ji ztlumil. Rozvázal lano, zápěstí po zápěstí, a promnul mi místa, kde bylo. Seděla jsem a protahovala ruce.
+Sundal mi šátek, rozsvítil velké světlo a hned ho ztlumil. Rozvázal lano a mnul mi zápěstí, jedno po druhém.
 
-Pak přinesl hrnek. Čaj, teplý, ne pálivý.
+Potom přinesl hrnek. Čaj. Teplý, ne horký.
 
-„Kdys ho udělal?"
+„Kdys ho stihnul?"
 
-„Před." Sedl si vedle. „Věděl jsem, že budeš chtít."
+„Předtím." Sedl si vedle. „Věděl jsem, že budeš chtít."
 
-„To ti řekla která kniha?"
+Devět let mi nabízel čaj ve špatnou chvíli. Dívala jsem se na ten hrnek a neřekla to. Viděla jsem na něm, že to ví taky.
 
-„Ta o aftercare." Podal mi hrnek oběma rukama. „Píšou tam, že dobrej dominant pamatuje. I na to, co sub neřekne."
+„To máš z který knížky?"
 
-Zasmála jsem se, poprvé nahlas za celý večer.
+„Z tý o aftercare. Píšou tam, že dobrej dominant si pamatuje i to, co mu nikdo neřek." Podal mi hrnek oběma rukama. „Takže jsem si vzpomněl, že po tom vždycky chceš pít a nikdy si o to neřekneš."
 
-Kočka přišla z předsíně, vyskočila na postel, prošla se přes deku a lehla si mezi nás, zády k Martinovi, jako by tam byla vždycky.
+Rozesmála jsem se, poprvé za celý večer nahlas.
 
-„Kočka jako aftercare," řekl Martin.
+Z předsíně přišla Kateřina, vyskočila na postel, přešla přes deku a lehla si mezi nás zády k Martinovi.
 
-„Nedokonalý. Ale funkční."
+„Kočka jako aftercare," řekl.
 
-„Přesně."
+„V těch knížkách to není?"
 
-„Šlo to," řekl po chvíli. Konstatoval to.
+„Ne. Napíšu jim."
+
+Seděli jsme. Čaj byl s medem.
+
+„Šlo to," řekl po chvíli.
 
 „Šlo."
 
 „Doma."
 
-„Doma." Přitáhla jsem si hrnek k hrudi. „Zejtra vstaneme a bude to zase jenom kuchyň a kočka. Myslela jsem, že to jedno rozbije druhý. Nerozbilo."
+„Doma." Přitáhla jsem si hrnek k hrudi. „Ráno to zase bude jen ložnice. Myslela jsem, že jedno druhý rozbije."
 
-Držela jsem hrnek a dívala se na něj. Devět let jsem tohohle člověka znala a večer mě svázal na naší posteli a pak mi předem uvařil čaj. Napila jsem se. Kočka vrněla. Za zdí soused vypnul televizi a byl klid, ten obyčejný, bytový.
+„A?"
+
+„Uvidíme ráno."
+
+Ráno to byla ložnice. Martin hledal ponožku. Na nočním stolku ležel složený šátek a vedle něj jeho brýle na čtení, a nevadilo si to.
 
 ---
 
 Silvestr přišel za tři dny.
 
-Nešli jsme nikam. Martin koupil láhev něčeho šumivého a k tomu řízky, protože „na Silvestra se má jíst rukama", a pustili jsme film, který ani jeden nesledoval. Kolem desáté se zeptal, jestli nechci ještě vyrazit ven, na náměstí, mezi lidi.
+Nešli jsme nikam. Martin koupil sekt a nasmažil řízky, protože „na Silvestra se jí rukama", a pustili jsme film, který nesledoval ani jeden. V deset se zeptal, jestli nechci ještě ven, mezi lidi.
 
 „Ne. Radši tady."
 
-„Ty a tady." Usmál se do skleničky. „Novinka."
+„Ty a tady." Usmál se do skleničky. „To je novinka."
 
-Kolem jedenácté na gauči usnul. Prostě usnul — hlava zvrácená, pusa pootevřená, ruka spadlá z opěradla. Čtyřicátník, co nevydrží do půlnoci. Nechala jsem ho.
+V jedenáct usnul na gauči. Hlava zvrácená, pusa pootevřená, ruka svěšená z opěradla. Čtyřicátník, co nevydrží do půlnoci. Přikryla jsem ho.
 
-Šla jsem do kuchyně. Nalila si sklenici vody a sedla si na zem, zády k lince, dlažba studená přes tepláky. Přes město začaly první rachejtle, netrpělivé, předčasné — tady jedna, tamhle dvě. Z kuchyňského okna je vidět kus Prahy a nad ním, daleko, směrem k Holešovicům, kde stojí loft, vylétla zelená koule a rozpadla se do jisker. Rána dolehla o vteřinu později, tlumená sklem.
+Šla jsem do kuchyně, natočila si vodu a sedla si na zem, zády k lince. Dlažba studila přes tepláky. Nad městem začínaly první rachejtle, netrpělivé. Z kuchyňského okna je vidět kus Prahy a daleko, směrem k řece, kde jsou Holešovice, vyletěla zelená koule a rozsypala se. Rána dorazila o vteřinu později.
 
-Chvíli jsem jen seděla. Voda v ruce, nohy studené od dlažby, a v hlavě nic, co by se hnalo stát větou.
+Vytáhla jsem telefon a otevřela poznámky. Zápisník byl v kabelce v předsíni a nechtělo se mi vstávat. Napsala jsem to, jak to umím. Po položkách.
 
-Vytáhla jsem telefon. Otevřela notes — ten je na to, co přijde v noci a nepočká; papírový zápisník z Papelote zůstal v tašce. Napsala jsem nadpis a pod něj to, jak to šlo, po položkách, protože jinak to neumím.
+*Výkaz za rok. Neauditováno.*
 
-*Výkaz. Rok v číslech. Neprochází oponenturou.*
+*Aktiva. Martin, který zůstal. („Zatím," řekl v červenci. Od té doby to slovo nepoužil.) Deset fotek na flashce. Vím, co umí moje tělo, z obou stran.*
 
-Přijatá rizika. Riziko odhalení — pořád živé, teď má jméno: Hana, personální. Položka otevřená. Riziko, že se stanu jinou osobou — pravděpodobnost stoprocentní, naplněno. Jinak jiná, než jsem se bála.
+*Pasiva. Tomáš: zaplatil za mě a už to nevrátím. Nela: volám každou neděli, čtyři minuty, minule šest. Máma: něco leží pod ubrouskem.*
 
-Aktiva. Martin, který se naučil zůstat, a řekl to nahlas: mám tě rád, ale jinak. Vědomí sebe, nealienabilní, nedá se prodat. Deset Tomášových fotek na disku.
+*Podmíněné závazky. Hana. David a jeho čtyři sta tisíc. Stav: bez pohybu. Což neznamená nic.*
 
-Pasiva. Tomáš — pryč. Cena zaplacená, nevratná. Nela — otevřený dluh; příště zazvoň, čekej, jestli řekne dál. Máma — položka, kterou jsem jí přikryla ubrouskem na stole v hospodě u trhu. Leží tam pořád.
+*Odpisy: přesvědčení, že jsem dobrá kamarádka. Odepsáno v plné výši.*
 
-Cash flow kladný. Ale poprvé letos mě nezahřálo, když někdo v práci řekl, že mě vidí.
+Chvíli jsem se na to dívala. Chyběl tomu součet a žádný jsem neměla. Připsala jsem dole:
 
-Číslo roku: 386. Soukromé. Bez auditu.
+*Cigarety: 0 od května. Aspoň něco se dá spočítat.*
 
 ---
 
-Zvedla jsem hlavu od telefonu, když venku začalo naráz všechno. Půlnoc. Nad městem to bouchalo ze všech stran, okno se rozsvěcelo a zháslo, pes někde dole šílel. Zavřela jsem notes.
+Zvedla jsem hlavu, když venku začalo všechno najednou. Okno se rozsvěcovalo a zhasínalo, dole se zbláznil něčí pes. Kateřina prolétla předsíní pod postel.
 
-V předsíni zašoupaly bosé nohy. Martin se objevil ve dveřích kuchyně, rozespalý, vlasy na jednu stranu, mžoural k oknu.
+Zašoupaly bosé nohy. Martin stál ve dveřích, vlasy na jednu stranu, a mžoural.
 
 „Zaspal jsem to?"
 
-„Zrovna to začalo. Pojď."
+„Zrovna začali. Pojď."
 
-Sedl si vedle mě na dlažbu, zasyčel, jak byla studená, a nechal to být. Vzala jsem z linky láhev, otevřenou od večeře, nalila mu do sklenice zbytek vína a sobě dolila vodu.
+Sedl si vedle mě na dlažbu a sykl. Natáhla jsem se pro láhev na lince a nalila mu zbytek sektu do hrnku od čaje, protože skleničky zůstaly v obýváku.
 
-„Ty víno ne?"
+„Ty nic?"
 
 „Mám vodu."
 
-Přiťukli jsme si. Sklo o sklo, tiše, pod tím rámusem venku.
+Ťukli jsme si. Hrnek o sklenici, pod tím rámusem to nebylo slyšet.
 
-„Šťastnej," řekl.
+„Tak šťastnej," řekl.
 
 „Šťastnej."
 
-Díval se z okna, jak nad Holešovicemi vylétají koule a padají. Chvíli nic. Pak si všiml telefonu v mé ruce.
+Díval se z okna, jak to nad řekou vyletuje a padá. Potom si všiml telefonu.
 
-„Píšeš si?"
+„Co píšeš?"
 
-„Dělám výkaz."
+„Výkaz."
 
 „O půlnoci."
 
 „Nejlíp se dělá, když nikdo nekouká."
 
-Zasmál se do skla, opřel se ramenem o mě. Venku nad městem třeskla poslední velká salva a pak řídly, jednotlivě, jak lidem docházely rachejtle. Seděli jsme na studené dlažbě, dokud nebylo skoro ticho, a pak jsem vstala a šla pro deku, aby nám nebyla zima.
+„A jak jsme dopadli?"
+
+Podívala jsem se na displej. Na *zatím*. Na ubrousek. Na odpisy.
+
+„Nevím. Nesčítá se to."
+
+„Tak to nesčítej," řekl a opřel se o mě ramenem.
+
+Seděli jsme na studené dlažbě, dokud rány neprořídly na jednotlivé. Potom jsem vstala a došla pro deku.
 
 
-## Kapitola patnáctá: Leden
+## 21. Leden
 
-Volný den v lednu jsem si vzala naschvál. Ne abych něco vyřídila — na nic. Věděla jsem, že ho budu potřebovat, tak jak se v prosinci ví, že v lednu dojde světlo. Silvestr už z bytu vyprchal, jen v okně u sousedů ještě visel řetěz světýlek, co nikdo nesundal, a svítil i ráno, zbytečně, do šedivýho dne. Praha byla jako mat, bez odlesků, každá věc měla přesnej obrys. Přes noc napadla tenká vrstva sněhu a na střeše protějšího domu v ní byly stopy — pták, možná kočka, možná jen vítr. Seděla jsem v kuchyni s kávou bez cukru, s trochou mléka, a dívala se na ně.
+Kovář si mě zavolal druhý lednový čtvrtek, deset minut před obědem.
 
-Martin ještě snídal, když jsem mu vyprávěla ten sen.
+Měl kancelář v rohu, s fíkusem, který zalévala jeho asistentka, a s výhledem na stejné střechy jako já, jen o patro výš. Nabídl mi židli. To nedělá, když jde o dobrou zprávu.
 
-„Zdálo se mi o kabelu."
+„Sašo, ten nový reporting. Vím, že se o vás mluvilo." Rovnal si na stole propisky. „Povede to Libor Žák z plánování."
 
-„O tom v loftu?" Nezvedl oči od chleba.
+Žák byl ve firmě dva roky. Uměl kontingenční tabulky a chodil s Kovářem na tenis.
 
-„Jo. Někdo mu dal zástrčku. Bílou, plastovou, úplně normální. Zapojila jsem ji do zásuvky a čekala." Nalila jsem si druhou. „A nic. Žádný světlo, žádnej zvuk. A pak mi ve snu došlo, že ten kabel nikam nevede. Že není připojenej k ničemu."
+„Můžu se zeptat proč?"
 
-Martin dojedl, otřel nůž o kraj talíře, položil ho.
+„Je to hodně práce s lidmi z obchodu. Budou muset dodávat data, bude se s nimi muset vyjít." Zvedl oči a zase je sklopil. „Z obchodu zaznělo, že jste teď v některých věcech… míň pružná. A že býváte hůř k zastižení. Odpoledne, v pátek." Pokrčil rameny, jako by mu to bylo samotnému nepříjemné. „Já vím, že čísla máte v pořádku. Ty bonusy jste měla správně, mimochodem. Ale tohle je o chemii."
 
-„No jasně že nevede," řekl. „Nikdy nevedl."
+*V pátek odpoledne hůř k zastižení.* V pátek odpoledne jsem na jaře bývala v loftu. Nikdo to neřekl. Nikdo neřekl nic, co by se dalo chytit, vytisknout a položit na stůl. David se jen zmínil o pružnosti a o pátcích a nechal Kováře, ať si z toho složí, co chce.
 
-„To je celý."
+„Rozumím," řekla jsem.
 
-„Chceš k tomu čaj?"
+„Nic to nemění na tom, jak si vás vážím."
 
-„Mám kafe."
+„Jistě."
 
-„Vidíš." Vstal, dal talíř do dřezu a šel se obout. Na sen se už nezeptal, a já jsem byla ráda, protože jsem k němu neměla výklad a on ho po mně nechtěl. Políbil mě na temeno, řekl „Smells like nic," což nedávalo smysl, a odešel do práce.
+Mohla jsem se bránit. Stačilo říct: tohle je za ty prosincové bonusy, tady je mail. Jenže hned za tím mailem by přišla otázka, proč by mi to David dělal, co na mě má. Na tu jsem odpovědět nemohla. Držel mě přesně v tom místě, kde se nedá křičet.
 
----
+Vyšla jsem na chodbu. U výtahu stála Hana s deskami pod paží. Byly jsme tam samy.
 
-Nela zavolala dopoledne, když jsem seděla sama a kočka mi ležela na klíně jako závaží.
+Dívala se na čísla pater nad dveřmi. Když výtah cinkl, řekla tiše, aniž otočila hlavu: „Já to nebyla."
 
-Zavolala. Ne napsala mezi dvěma jinýma věcma — zavolala a měla čas. Po listopadu to nebyla maličkost, i když to tak neznělo. A já jsem si to zaznamenala a nechala ležet, protože rozebírat to nahlas by bylo zase to moje.
+„Já vím."
 
-„Sašo. Chci ti něco říct."
-
-„Říkej."
-
-„Přemýšlím, co s loftem."
-
-Něco se ve mně napjalo, drobně, pod žebry. „A?"
-
-„Uvažuju, že ho prodám. Není to rozhodnutý." Slyšela jsem, jak si na svý straně sedá, jak něco zavrzalo. „Vítek jel do Berlína na půl roku, projekt. Budu sama. A nevím, jestli chci držet prostor, kterej potřebuje přítomnost."
-
-Chvíli jsem mlčela. Rok zpátky bych do tý mezery hned něco dala. Teď jsem ji nechala být.
-
-„Chápu," řekla jsem nakonec.
-
-„Ale zároveň — loft funguje. Chodí tam lidi, co ho potřebujou. Víš jak."
-
-„Vím." A pak, protože jsem jí po podzimu dlužila pravdu rovnou, ne odškrtnutou: „Nelo. Já ho nepotřebuju. Zní to blbě — mám ho ráda. Ale potřebovat byl správnej čas. Teď je to volba."
-
-Ticho na lince. Jiný ticho než kdysi. Dřív jsem v jejím tichu slyšela, že čeká, až domluvím, aby mi řekla, jak to je. Teď jsem slyšela, že si to přebírá sama.
-
-„To je dobrej posun," řekla Nela.
-
-„Jo. Jak jsi na tom ty? Sama, s Vítkem pryč."
-
-„Zvládám. Probírám krabice po tetě Ireně, mám na to konečně čas." Odmlčela se. „Někdy je ten byt až moc tichej. Ale to je můj problém, ne loftu."
-
-„Můžu přijít," řekla jsem. „Jestli budeš chtít. Zazvoním."
-
-„Vím, že zazvoníš." V tom bylo skoro zase to staré teplo, jen prošlý listopadem. „Takže kdybych ho prodala, bylo by to ok?"
-
-Přemýšlela jsem dýl, než bych před rokem.
-
-„Je to tvý rozhodnutí. V pořádku. Jestli chceš iracionální položku — bylo by mi ho líto. Ten kabel a tak."
-
-Nela se zasmála, krátce, tím svým. „Ten kabel."
-
-„Je symbolickej."
-
-„Já vím. Zatím neprodávám. Jen počítám nahlas." Odmlčela se. „Zazvoň, až budeš chtít přijít. Klíče máš pořád."
-
-„Zazvoním."
-
-Zavěsily jsme. Držela jsem telefon v dlani ještě chvíli po tom, co zhasla obrazovka. *Zazvoním* — to slovo mezi náma teď stálo jako nová položka v rozvaze, a já jsem si nebyla jistá, na který je straně.
+Nastoupila. Já šla po schodech.
 
 ---
 
-Odpoledne jsem šla ven, bez záměru. Mráz byl suchej, štípal do nosu a do konečků prstů skrz rukavice. Chodníky prošlapaný do lesklýho, na okrajích šedý sníh smíchanej s posypem, co skřípal pod podrážkama.
+Ve dvě jsem napsala šéfovi, že mi není dobře, a nebyla to lež. Vzala jsem si kabát.
 
-Došla jsem dolů k přístavu. Voda nebyla zamrzlá, jen zpomalená, tmavá jak asfalt, u břehu blána ledu, kterou nikdo nerozbil. Lodě přivázaný, kryty plachtama, co vítr nadzvedával a pouštěl s plesknutím. Jeřáby stály nad tím vším jak vždycky. Nehybný, čekající na instrukce, který v lednu nikdo nedá. Stála jsem chvíli u zábradlí, ruce v kapsách, dokud mi mráz nezalezl pod límec, a pak jsem se otočila zpátky nahoru do ulic.
+Mrzlo, suše, tak, že to štípalo v nose. Chodníky byly ušlapané do lesku, u obrubníků šedý sníh se štěrkem. Nešla jsem domů. Šla jsem, kam jsem ten rok chodila pokaždé, když mi něco nesedělo a potřebovala jsem místo, kde nejsem nikomu nic dlužná.
 
-Kavárna na rohu, kam chodím, měla zamžený sklo a uvnitř zlatý světlo a pach mokrý vlny a mletý kávy. Objednala jsem si flat white, sedla ke stolu u okna a hřála si prsty o hrnek, dokud nezčervenaly a nezačaly píchat, jak se vracely k životu.
+Před domem jsem se zastavila. Klíče jsem měla v kapse. Držela jsem je celou cestu od tramvaje.
 
-Telefon zabzučel. Vítek, z Berlína: *Pivo levný, architektura vážná. Chybí mi výhled z Holešovic.*
+Zazvonila jsem.
 
-Napsala jsem: *Holešovice jsou doma.*
+Dlouho nic. Potom zapraskal reproduktor.
 
-Vítek: *Ty máš talent na pravdy v jedný větě.*
+„Prosím?"
 
-Já: *Controlling. Trénuju stručnost.*
+„To jsem já. Saša."
 
-Vítek: *Pozdravuj Martina.*
+Ticho. Slyšela jsem, že tam není sama; někde za ní se zavřely dveře, možná koupelna.
 
-Odložila jsem telefon lícem dolů a dívala se ven. Žena s kočárkem přes náledí, krok za krokem. Chlap na kole, co věděl, že jede blbě, a jel pomalu, protože to věděl.
+„Saško, dneska ne."
 
-A pak, bez pozvání, mi to naskočilo: v pondělí je porada. Hana z HR bude sedět ob pár lidí ode mě a nikdo nic neřekne. David přes roh stolu, modrá košile, hodinky, ten jeho *zajímavej rok jsi měla* visící ve vzduchu z prosince. Ta položka ležela dál, živá, nevynulovaná, na obou stranách stejná. Napila jsem se flat white, pěna mi zůstala na rtu, a nechala jsem tu položku ležet. Dneska jsem ji otevírat nemusela.
+„Jen na chvíli. Měla jsem hnusnej den, já jen potřebuju…"
 
-Karla zavolala, sotva jsem dopila.
+„Já vím, že potřebuješ." Neřekla to zle. „Mám tu někoho. Jednu holku. Není jí dobře a potřebuje bejt někde, kde ji nikdo nenajde. Slíbila jsem jí, že sem dneska nikdo nepřijde."
 
-„Mám prosbu."
+Stála jsem na chodníku s klíči v ruce. Čtyři patra nade mnou byla deka, parapet a roh. Mohla jsem si odemknout dole. Mohla jsem vyjít nahoru. Nela by mi otevřela, protože by nechtěla scénu před tou holkou.
 
-„Říkej."
+„Dobře," řekla jsem do mřížky.
 
-„Vedeme v únoru malej workshop pro nový lidi. Úvod do etiky, základy komunikace. Chtěla jsem tě jako hosta. Ne přednášet — jen sedět a odpovídat."
+„Zavolám ti večer."
 
-„Já submisivní jako taková nejsem, Karlo."
+„Dobře."
 
-„Vím. Proto tě chci. Lidi si myslej, že submisivní a dominantní jsou pevný role. Ty jsi přišla bez kategorie. To je cenný."
+Reproduktor cvakl.
 
-Mlčela jsem. Před rokem bych řekla ne hned, vymyslela bych si důvod — termín, práce, nejsem ta pravá. Teď jsem jen mlčela a dívala se, jak se mi na skle sráží pára z kávy.
+Zastrčila jsem klíče do kapsy. Bylo mi tak, jak bylo asi Nele každý z těch dnů, kdy potřebovala a já měla svůj rok. Nebylo to poučení. Byla to jen zima a to, že nemám kam jít.
 
-„Můžu dát vědět?"
+Došla jsem k přístavu. Voda nezamrzla, jen zhoustla, černá, u břehu blána ledu, kterou nikdo neprorazil. Lodě pod plachtami, vítr je nadzvedával a pouštěl s plesknutím. Jeřáby nad tím. Stála jsem u zábradlí, dokud jsem necítila prsty na nohou, a zjistila jsem, že u vody se taky dá nebýt nikomu nic dlužná. Je u toho jen větší zima.
 
-„Dej. Ale ne moc dlouho." A zavěsila, tak jak Karla zavěšuje — bez doběhu.
+Potom jsem si v kavárně na rohu Komunardů hřála ruce o hrnek, až začaly píchat.
 
 ---
 
-Martin přišel v šest. Udělala jsem těstoviny s rajčaty a bazalkou z okna, tou, co leden přežila jen se štěstím a v prstech zavoněla ostře. V kuchyni byla ostrá pára z hrnce, srážela se na skle do kapek a stékala.
+Nela zavolala v osm. Zavolala, nenapsala.
 
-„Nela volala," řekla jsem, když jsme jedli. „Přemýšlí, že prodá loft."
+„Sorry za to odpoledne."
 
-Martin se zarazil s vidličkou v ruce. „Vážně?"
+„Nemáš za co. Zazvonila jsem a řeklas ne. Tak to má bejt."
 
-„Uvažuje. Vítek je v Berlíně, ona sama. Není to rozhodnutý."
-
-Chvíli jedl. „Byl to důležitej prostor."
+Chvíli bylo ticho. „Tos řekla hezky. A stálo tě to dost, co?"
 
 „Jo."
 
-„Nebo jsi ho důležitým udělala ty."
+„To je dobře." Slyšela jsem, jak si sedá. „Ta holka je z našeho studia. Třiadvacet. Rozešla se s chlapem, co jí chodí pod okna. Bude tam pár dní." Odmlčela se. „Irena by ji tam nechala měsíc."
 
-Podívala jsem se na něj. Nechala jsem tu větu být tím, čím byla, a nesahala na ni.
+„Nelo, jak se máš ty?"
 
-„Karla mě dneska zvala na ten workshop," řekla jsem místo toho. „V únoru. Jako hosta. Váhám —"
+„Blbě." Řekla to hned, bez okolků, a já pochopila, že je to dárek. „Vítek mi chybí víc, než jsem čekala, a v tom novým bytě se nedá bejt. A hele, chtěla jsem ti to říct dřív, než se to dozvíš jinde. Přemejšlím, že loft prodám."
 
-„Kdy je to?"
-
-„V únoru."
-
-„Jo. Jdu."
-
-„Tebe nikdo nezval."
-
-„Zvali tebe a tys řekla, že váháš. Takže jdu, aby ses nevykroutila." Namotal si těstoviny na vidličku. „Budu nervózní. Vždycky jsem. Ale jdu."
-
-Zasmála jsem se do talíře.
-
-„V létě bych chtěla někam jet," řekla jsem. „Jenom my dva. Ne za rodinou, ne na konferenci. Někam, kde jsme nebyli."
-
-„Kam."
-
-„Sicílie? Island? Maďarsko je blíž."
-
-„Maďarsko je na víkend. Sicílie na tejden." Napil se vína. „Kdy?"
-
-„Červen. Září tam je špatný."
-
-„Červen." Přikývl. „Viděl jsem dokument. Trh v Palermu, ryby srovnaný na ledu jak výstava moderního umění. Chobotnice do řady, jedna vedle druhý, jak instalace v galerii."
-
-„To je dobrej důvod jet."
-
-„Chobotnice jako instalace jsou vždycky dobrej důvod," řekl vážně a nabral si další.
-
-„A když Nela loft prodá dřív, než pojedeme?"
-
-Martin pokrčil rameny. „Tak ho prodá. Sicílie bude Sicílie tak jako tak." Odmlčel se, dojedl. „Ten prostor jsme si nepřinesli domů v cihlách, Sašo. Tohle jo." Ukázal vidličkou někam mezi nás dva a talíře, ne na nic konkrétního, a vrátil se k jídlu, jako by neřekl nic velkýho.
-
-Za oknem svítila Praha. Dole cvakla tramvaj do výhybky. Chvíli jsme jen jedli a bylo to obyčejný, a to obyčejný mělo po tom roce cenu, kterou jsem si dřív neuměla naúčtovat.
-
----
-
-Po večeři jsme seděli na gauči, každej se svým — Martin s knihou, já s telefonem —, a po chvíli oba odložili. Kočka se přemístila mezi nás a stočila se. Holešovice za oknem šuměly ledovým zvukem, jinym než srpnovým. Tramvaj, ale jinak. Vítr, ale jinak.
-
-„Saško," řekl Martin.
-
-„Jo."
-
-„Ten kabel v loftu. Kdybys ho dostala jako suvenýr — vzala bys ho?"
-
-Přemýšlela jsem.
-
-„Ne. Potřebuju ho tam, kde je."
-
-Martin přikývl. Natáhl ruku a nakreslil mi prstem na záda ležatou osmičku. Pomalu, znovu a znovu, bez konce, bez začátku. Kočka se mezi náma ani nepohnula.
-
-
-## Kapitola šestnáctá: Workshop
-
-Byl únor, druhá sobota, a byt v Dejvicích, kde Karla vedla workshop, nebyl její — pronajatý prostor nad lékárnou, dvě místnosti spojené v jednu, radiátory přetopené tak, že první, co člověk udělal, bylo sundat svetr. Občas v nich cvaklo. Deset lidí kolem dlouhého stolu. V rohu termoska s kávou, papírové kelímky, cukr v sáčcích a mléko, které zatím nikdo nenalil. Karla u tabule, fixa v ruce, stříbrné vlasy krátce.
-
-Sedla jsem si s Martinem ke kraji. Nalil si kávu a nepil ji, jen ji držel oběma rukama — tak drží nervozitu. Před rokem by tady neseděl a já bych ho sem nezvala.
-
-Rozhlédla jsem se po lidech, jak jsem se naučila rozhlížet po zasedačce — kdo mluví, kdo mlčí, kdo si dělá poznámky, aby nemusel poslouchat. Starší pár naproti, oba přes šedesát: on měl brýle na čtení posunuté na špičku nosu, ona pletený svetr a ruce složené v klíně jako u lékaře. Vedle mě kluk v mikině, kapuci stáhnutou do půlky čela, koleno mu poskakovalo pod stolem v rytmu, který neslyšel nikdo než on. Dvě ženy, co přišly spolu a nebylo z ničeho jasné, jestli jako pár nebo jako opora. A vpředu dívka, dvacátnice, krátké vlasy za uši, blok na kolenou, na kterém zatím nic nebylo.
-
-Nervozita nováčků má svůj pach — přehřátý deodorant a studený pot. Znám ho z prvních porad, kdy jsem ještě nevěděla, že se pauzy nemusím bát.
-
----
-
-Karla nechala první část krátkou — pár slov o tom, proč jsou tady, žádná teorie, kterou by si nenašli sami. Pak se otočila k nám.
-
-„Tihle dva jsou tu jako hosté. Saša a Martin. Nejsou instruktoři — jsou lidi, který prošli procesem. Ptejte se na co chcete."
-
-Ticho, které nastane pokaždé, když se otevře prostor a nikdo nechce jít první.
-
-Šla dívka vpředu. Zvedla oči od prázdného bloku.
-
-„Jak jste se k tomu vůbec dostali?"
-
-Podívala jsem se na Martina. On na mě. Devět let jsme si takhle slovo nepředávali; naučili jsme se to za jediný rok.
-
-„Já šla první," řekla jsem. „Nebyl to plán. Octla jsem se v prostoru, kde se věci dějou jinak. A místo utíkání jsem zůstala."
-
-„A vy?" Otočila se k Martinovi.
-
-Martin nespěchal. Srovnával si větu, než ji řekl.
-
-„Já se to dozvěděl. Saša mi to řekla. Mohl jsem odejít, nebo zůstat." Odmlčel se. „Zůstal jsem."
+Něco se ve mně stáhlo, pod žebry. Před rokem bych do té pauzy hned něco řekla. *To nemůžeš. A co kabel. A co já.*
 
 „Proč?"
 
-„Protože Saša je důležitější než moje pohodlí."
+„Protože ho sama neutáhnu. Ne penězma, hlavou. Ten byt potřebuje, aby v něm někdo byl. Irena tam byla. Já tam chodím zalejt kytku, co tam ani není, a platím zálohy za vzduch." Povzdechla si. „Není to rozhodnutý. Jen počítám nahlas."
 
-Ticho v místnosti. Ne prázdné — plné. Starší paní v pleteném svetru se podívala na svého muže a on na ni a mezi nimi přeběhlo něco, co spolu měli dávno vyřešené nebo dávno neřešené, těžko říct. Kluk v mikině přestal houpat kolenem.
+„Počítej," řekla jsem. „Já poslouchám."
 
-Karla se neusmála. Ale byl tam ten výraz, který jsem se u ní naučila číst.
+Mluvila dvacet minut. O Vítkovi, o tom, že Berlín se možná protáhne. O matce, která se po letech ozvala kvůli dědictví. Seděla jsem na gauči s nohama pod sebou a neřekla o sobě nic. O Kovářovi, o reportingu, o Davidovi. Měla jsem to na jazyku třikrát. Třikrát jsem to spolkla. Dneska to nebylo moje odpoledne ani můj večer.
 
----
-
-Otázky pak přišly. Byly konkrétní, a to je dobré znamení — konkrétní otázka je člověk, který už si tu věc zkoušel v hlavě.
-
-Starší muž, brýle pořád na špičce nosu: „A jak se to… domlouvá? To, kdy se má přestat."
-
-„Slovem," řekla jsem. „Dohodnete si ho předem. Řekne ho kdokoli, kdykoli, a druhý přestane. Bez ptaní proč."
-
-„A funguje to?"
-
-„Funguje jenom tohle. Všechno ostatní je nádstavba."
-
-Starší paní se poprvé ozvala. Mluvila k Martinovi. Jako by ženská odpověď u téhle otázky nestačila. „A vám… vám to nevadilo? Když vám to řekla."
-
-Martin chvíli nic. „Vadilo," řekl. „Spal jsem tři noci na gauči. Nebudu předstírat, že jsem to vzal hned." Podíval se na ni. „To k tomu patří. Ten gauč. Kdyby vám někdo tvrdil, že se to spolkne za jeden večer, lže vám."
-
-Žena přikývla pomalu. Její muž se na ni nepodíval, ale posunul ruku po stole o kus blíž k té její.
-
-Kluk v mikině, poprvé nahlas, tiše: „A jak… jak se to řekne? Tomu druhýmu. Že tohle chci."
-
-Podíval se do stolu hned, jak to dořekl, jako by litoval, že se ozval. Byl mladý dost na to, aby to celé měl ještě před sebou.
-
-„Blbě," řekla jsem. „Nejde to říct dobře. Řekne se to v nevhodnou chvíli a špatnými slovy, a pak se to řekne ještě jednou líp. Důležitý je říct to dřív, než za toho druhýho rozhodnete tím, že mlčíte."
-
-To byla Vítkova věta. Kdysi ji dal on mně. Nechala jsem si ji.
-
-Ta vyšší z těch dvou žen, co přišly spolu, zvedla ruku do půli a zase ji dala dolů. „A když ten druhý… nechce. Když se lekne."
-
-„Tak nechce," řekla jsem. „To se stane. Přemluvit ho nemůžete a neměla byste. Můžete mu říct pravdu a nechat ho, ať s ní naloží po svým. Někdy zůstane. Někdy ne." Pokrčila jsem rameny. „Za to, co udělá, neručíte. Ručíte za to, že jste mu to řekla."
-
-Žena přikývla a něco si napsala. Její společnice se nezeptala nic a celou dobu se dívala na stůl.
+Když zavěsila, bylo mi z toho spolknutého těžko a zároveň líp než za celý den.
 
 ---
 
-Simona seděla u druhého konce stolu. Přišla taky — napsala mi den předtím, jestli může, jako by potřebovala dovolení, a já jí odepsala, že workshop není můj, ať přijde. Vedle ní seděl muž, kterýho jsem neznala. Marek. Velký, tichý, ruce na stole položené klidně. Když Simona mluvila, díval se na ni pozorně, jako by čekal, aby ji zachytil, kdyby zakolísala.
+Martin přišel v devět z futsalu. Ohřála jsem mu těstoviny a sedla si k němu.
 
-Ta menší z těch dvou žen se zeptala do stolu: „A ten… safe word. To se používá jenom když je vážně zle? Nechci nikoho zdržovat kvůli hloupostem."
+Řekla jsem mu o Kovářovi. Přestal jíst.
 
-Než jsem stačila otevřít pusu, ozvala se Simona.
+„To je ten hajzl s hodinkama."
 
-„Smíš ho použít vždycky."
+„Nedá se to dokázat."
 
-„I pro maličkosti?"
+„Já vím, že se to nedá dokázat. Proto je to hajzl." Položil vidličku. „Chceš odtamtud pryč?"
 
-„Pro maličkosti hlavně."
+„Nevím. Deset let tam dělám. Umím to tam." Točila jsem solničkou. „A kdybych odešla, vyhrál by. A kdybych zůstala, budu se s ním potkávat každej kvartál a vědět, že může znova."
 
-Byla to moje věta. Dala jsem jí ji v říjnu, v loftu, přes kávu a přes její strach. Slyšela jsem ji teď z cizí pusy, mířenou na cizí ženu, a nechala jsem si to projít tělem. Neřekla jsem nic. Marek vedle Simony přikývl, jako by tu větu slyšel poprvé a hned jí věřil. Simona ji řekla rovně, bez zaváhání, kratší, než jsem ji tehdy v loftu dokázala říct já. Nepodívala se přitom na mě. Nepotřebovala to.
+„To je hnusná volba."
+
+„To je cena," řekla jsem. Poprvé jsem to slovo použila nahlas pro něco, co se stalo mně. „Za ten rok. Jedna z nich. Tomáš zaplatil, Nela zaplatila. Bylo by divný, kdybych vyšla s nulou jen já."
+
+Martin se na mě díval. „Tohle si ale nezasloužíš."
+
+„Na to se cena neptá."
+
+Jedl dál, pomalu. Potom jsem mu řekla o Nele a o loftu.
+
+„Prodat," zopakoval. „Ten byt."
+
+„Není to jistý."
+
+„Hm." Žvýkal. „Mně by to bylo líto. Kvůli tý posteli. Je to jediná věc, co jsem kdy postavil a drží."
+
+„Malm za čtyři tisíce."
+
+„Tři devět devět devět. A drží."
+
+Zasmála jsem se a bylo to ten den poprvé.
+
+„V létě bych chtěla někam jet," řekla jsem. „My dva. Ne k rodičům, ne na konferenci. Někam, kde jsme nebyli."
+
+„Kam."
+
+„Nevím. Sicílie?"
+
+Zamyslel se nad tím, jako se zamýšlí nad vším. „Viděl jsem dokument. Trh v Palermu. Ryby na ledu, chobotnice srovnaný do řady, jedna vedle druhý. Vypadalo to jak instalace v galerii."
+
+„To je důvod jet na Sicílii?"
+
+„Chobotnice jako instalace jsou důvod jet kamkoli," řekl vážně a nabral si. „Červen. V září je tam vedro."
+
+„A když Nela do tý doby loft prodá?"
+
+Pokrčil rameny. „Tak ho prodá. My jsme si ho stejně domů v cihlách nepřinesli." Ukázal vidličkou někam mezi nás a talíře. „Tohle jo."
+
+Vrátil se k jídlu, jako by neřekl nic zvláštního. Z koupelny bylo slyšet pračku s jeho dresem. Na lednici visel rozpis jeho zápasů a pod ním, magnetem ve tvaru rajčete, účet za plyn.
+
+
+## 22. Workshop
+
+Karla zavolala koncem ledna, že v únoru dělá úvodní sobotu pro nové lidi a chce mě tam jako hosta. Nepřednášet. Sedět a odpovídat. Řekla jsem, že si to rozmyslím. Martin, který to slyšel přes kuchyň, řekl: „Jdu taky, aby ses nevykroutila." Nikdo ho nezval. Karla, když jsem jí to oznámila, řekla jen: „Tím líp. Chlapi se ptaj radši chlapa."
+
+Místnost nad lékárnou, topení puštěné tak, že si první hodinu všichni sundávali svetry. Deset lidí kolem stolu. V rohu termoska, papírové kelímky, cukr v sáčcích. Karla u tabule, hůl opřená o parapet.
+
+Sedli jsme si na kraj. Martin si nalil kávu a nepil ji, jen ji držel v obou dlaních.
+
+Prošla jsem si lidi, jak si procházím zasedačku. Starší manželé, oba přes šedesát; on měl brýle na špičce nosu, ona ruce složené v klíně jako v čekárně. Kluk v mikině, kterému pod stolem poskakovalo koleno. Dvě ženy, co přišly spolu a nedalo se poznat, jestli jako pár, nebo jako doprovod. Vpředu dívka kolem dvaceti s blokem, do kterého zatím nic nenapsala. A na druhém konci Simona. Napsala mi den předem, jestli může přijít, jako by to potřebovala dovolit. Vedle ní seděl velký tichý chlap, kterého představila jako Marka.
+
+Karla to vzala zkrátka. Pár vět, žádná teorie. „Tihle dva nejsou lektoři. Jsou to lidi, co si tím loni prošli. Ptejte se."
+
+Ticho, jaké nastane vždycky, když nikdo nechce být první.
+
+První byla ta dívka. „Jak jste se k tomu vůbec dostali?"
+
+Podívala jsem se na Martina. On na mě. Předávat si slovo jsme se naučili teprve loni.
+
+„Já šla první," řekla jsem. „Sama. Bez něj a bez toho, aby to věděl. Pak jsem mu to řekla."
+
+„A vy?"
+
+Martin si tu větu chvíli rovnal. „Já se to dozvěděl ve středu po večeři. Odešel jsem ke kamarádovi. Pátej den jsem se vrátil."
+
+Starší paní se poprvé ozvala. Mluvila k němu, jako by ženská odpověď tady nestačila. „A vám to nevadilo?"
+
+„Vadilo." Otáčel kelímkem. „Druhej den jsem byl na prohlídce bytu na Palmovce. Třetí den jsem tomu majiteli řek, že to beru, a poslal mu pět tisíc rezervaci. Čtvrtej den jsem tam jel změřit, jestli se mi do kuchyně vejde lednice." Zvedl oči k té paní. „Vešla. Pátej den jsem mu zavolal, že to ruším. Těch pět tisíc mi nevrátil."
+
+Seděla jsem úplně rovně.
+
+V červenci v kuchyni řekl *byl jsem se podívat na dva byty*. O rezervaci neřekl nic. O lednici neřekl nic. Sedm měsíců jsem žila s tím, že se rozmýšlel. On byl mezitím jednou nohou pryč, s metrem v ruce, a já se to teď dozvídala mezi cizími lidmi u termosky.
+
+„Proč jste to zrušil?" zeptala se ta paní.
+
+„Stál jsem v tý kuchyni a došlo mi, že měřím lednici pro jednoho. A že nechci." Pokrčil rameny. „Nebylo to žádný osvícení. Spíš mi tam bylo smutno."
+
+Její muž se na ni nepodíval, ale posunul ruku po stole kousek k její.
 
 ---
 
-O přestávce si lidi šli pro kávu do rohu. Kluk v mikině stál u okna a psal někomu do telefonu. Karla ke mně přišla s kelímkem.
+Další otázky už šly snáz. Jak se domlouvá, kdy přestat. (Slovem, předem, kdokoli, kdykoli.) Kluk v mikině se zeptal do stolu, jak se to tomu druhému vůbec řekne.
 
-„Jde jim to," řekla. „Ptají se dobře."
+„Blbě," řekla jsem. „Dobře to říct nejde. Řeknete to ve špatnou chvíli a špatnejma slovama. Hlavně to řekněte dřív, než za něj začnete rozhodovat tím, že mlčíte."
 
-„Líp než já před rokem."
+To byla Vítkova věta. Nechala jsem si ji.
 
-„Vy ste se neptala. Vy ste počítala." Napila se. Chvíli jsme stály, dvě, u termosky, a bylo mezi námi to ticho, který jí nevadí a mně už taky ne.
+Ta menší z těch dvou žen se zeptala, jestli se stopka používá, jen když je vážně zle. Že nechce nikoho zdržovat kvůli hlouposti.
 
-Zeptala jsem se jí potichu, aby to nebylo pro místnost: „Co jste nechtěla vidět vy? Tehdy, na začátku."
+Nadechla jsem se. Simona byla rychlejší.
 
-Karla se nezarazila. Ženy, co si otázku kladly samy dost dlouho, se u ní nezarazí.
+„Můžeš ho říct vždycky."
 
-„Že mám moc," řekla. „A bála jsem se jí. Ne že by byla špatná. Nevěděla jsem, jestli ji zasloužím."
+„I kvůli blbosti?"
 
-„A teď?"
+„Hlavně kvůli blbosti."
 
-„Moc se nezasluhuje. Uznává se." Dopila. „Buď ji uznáte, nebo ne. Ona tam je tak jako tak."
+Nepodívala se na mě. Řekla to kratší, než jsem to v říjnu dokázala já, a Marek vedle ní kývl. Sklopila jsem oči do kelímku. Bylo to moje a už to nebylo moje, a zjistila jsem, že to takhle má být.
 
-Postavila kelímek a šla svolat zbytek zpátky ke stolu.
+O přestávce jsem šla k termosce. Karla tam bojovala s víčkem od mléka.
+
+„Jde jim to," řekla. „Ptaj se líp než vy loni."
+
+„Já se loni neptala."
+
+„Ne. Vy ste počítala." Podala mi mléko, ať ho otevřu. „Ten váš je dobrej. Jen vám neřek všechno, co?"
+
+„Jak to víte?"
+
+„Seděla ste jak pravítko." Nalila si. „To se stává. Lidi řeknou cizím, co doma nejde. Nezlobte se na něj moc dlouho."
 
 ---
 
-Po skončení se lidi trousili ven, natahovali si na chodbě bundy. Dívka vpředu si sbalila blok, na kterém teď něco bylo, a šla ke dveřím. Pak se otočila a vrátila se ke mně.
+Na konci si ta dívka zepředu sbalila blok a u dveří se vrátila.
 
-„Promiňte. Mám ještě otázku."
+„Ještě jedna věc. Když jste mu to říkala. Jak jste věděla, že zůstane?"
 
-„Ptejte se."
+„Nevěděla."
 
-„Vy jste říkala, že jste šla první. A pak to Martinovi řekla. A on zůstal." Odmlčela se. „Jak jste věděla, že zůstane?"
+„A stejně jste to řekla."
 
-„Nevěděla jsem," řekla jsem.
-
-„A přesto jste mu řekla?"
-
-„Jo. Protože nebýt upřímná bylo horší než riziko, že odejde."
-
-Přikývla.
+„Jo. Lhát dál bylo horší než to, že odejde."
 
 „To je odvaha."
 
-„Nebo zoufalství," řekla jsem. „Tehdy jsem neznala rozdíl."
+„Nebo zoufalství. Tehdy jsem to od sebe nepoznala." Podívala jsem se přes místnost na Martina, který pomáhal starému pánovi do kabátu. „A jak jsem dneska zjistila, bylo to o pět tisíc těsnější, než jsem si myslela."
 
-Chtěla se zeptat na další, viděla jsem jí tu otázku *a teď?* na jazyku. Nezeptala se. Řekla jen díky a šla, a já jsem nevěděla, jak se jmenuje.
+Nerozuměla, ale usmála se a šla.
 
 ---
 
-Domů jsme šli pěšky. Bylo to pár zastávek tramvají, ale vzduch po přetopené místnosti chutnal studeně a ostře a únor byl někde na půl cesty do března. Chodníky suché, sníh jen ve stínu u zdí.
+Šli jsme pěšky po Dejvické dolů. Suchý mráz, sníh jen u zdí.
 
-Kolem prošla tramvaj, skřípla v oblouku a byla pryč. Martin si dal ruce do kapes. Nespěchal ani teď — čekal, až mu chodník ujde pod nohama tolik, kolik potřeboval.
-
-„Ta holka u dveří," řekl nakonec. „Co se ptala podruhý."
+„Palmovka," řekla jsem na první křižovatce.
 
 „Jo."
 
-„Slyšel jsem to. Stál jsem kousek."
-
-Nic jsem na to neřekla. Šli jsme dál, kolem lékárny, co už měla stažené mříže.
-
-Pak, z profilu, jak říká věci, který myslí:
-
-„Ta věta. Co jsem řekl o pohodlí."
+„Rezervace. Lednice."
 
 „Jo."
 
-„Nebyla to fráze. Vím, že tak mohla znít."
+„Proč jsi mi to neřek?"
 
-„Nezněla."
+Ruce měl v kapsách a díval se před sebe. „Protože v červenci jsi potřebovala slyšet, že zůstávám. Ne jak blízko jsem byl tomu nezůstat."
 
-Šli jsme kus mlčky. U přechodu se zastavil, i když bylo volno.
+„A cizím lidem to říct jde."
 
-„Před rokem jsem tě měl rád jako plán," řekl. „Věc, co sedí na místě. Teď —" hledal to a nenašel hned „— teď jako osobu. U který nevím, co přijde."
+„Cizím je to jedno." Zastavil se na přechodu, i když nic nejelo. „Hele, já tě nechci trestat. Ale tys mi rok neříkala věci, protože jsi čekala na vhodnou chvíli. Já to udělal sedm měsíců s jednou. Nejsme si kvit. Jen abys věděla, že to umím taky."
 
-„A to je dobře?"
+Bolelo to přesně tolik, kolik mělo.
 
-Nepřikývl hned. To se mi na něm líbilo, že nepřikývl hned.
+„Nelíbí se mi to," řekla jsem.
 
-„Nevím. Je to pravdivější."
+„Nemusí."
 
-Naskočila zelená. Vzal mě za ruku a přešli jsme.
+Naskočila zelená. Nepřešli jsme.
+
+„Tam uvnitř jsi řek, že ti bylo v tý kuchyni smutno."
+
+„Bylo."
+
+„A teď?"
+
+Dlouho nic neříkal. To se mi na něm líbí, že nekývne hned.
+
+„Loni jsem tě měl rád jako plán. Jako věc, co je na svým místě. Teď tě mám rád jako člověka, u kterýho nevím, co přijde." Vytáhl ruku z kapsy. „Není to pohodlnější. Je to přesnější."
+
+Vzala jsem ho za ni. Byla studená. Přešli jsme na červenou.
 
 
-## Kapitola šestnáctá a půl: Jaro
+## 23. Jaro
 
-Nela napsala ve středu: *Přijď v sobotu, jestli můžeš. Chci ti něco říct. Nic zlýho.*
+Nela napsala ve středu v březnu: *Přijď v sobotu, jestli můžeš. Chci ti něco říct. Nic hroznýho.*
 
-Došla jsem v sobotu kolem jedenácti. Před dveřma jsem se zastavila. Klíče jsem měla v kapse — od loňskýho dubna, skoro rok. Vytáhla jsem je, přehodila v dlani. Nechala je tam. Zvedla jsem ruku a zmáčkla zvonek.
+Přišla jsem v jedenáct. Před domem jsem vytáhla z kapsy klíče, přehodila si je v dlani a zase je schovala. Zmáčkla jsem zvonek.
 
-Chvíli ticho. Uvnitř krok. Bzučák.
+Chvíli nic. Bzučák.
 
-Vešla jsem.
+Stála u okna se dvěma hrnky, jako by je nalila přesně na ten zvuk. Loft za ní byl stejný. Postel, křeslo, deka složená v rohu. Jen na parapetu chyběla sklenice od okurek a místo ní stál hrnek s cizím kartáčkem na zuby.
 
-Nela stála u okna se dvěma hrnkama kávy, jako by je nachystala přesně na tu chvíli, co zvoní zvonek. Loft byl za ní stejnej — velký okno skoro od podlahy, trám u stropu, deka složená v rohu. Podala mi hrnek.
+„Ta holka ze studia tu ještě je?"
 
-„Sedni si," řekla. „Nebudu chodit kolem."
+„Do konce měsíce. Dneska je u mámy." Podala mi kávu. „Sedni si. Nebudu kolem toho chodit."
 
-Sedla jsem si na kraj pohovky. Ona zůstala stát.
+Sedla jsem si na kraj postele. Ona zůstala stát.
 
-„Prodáváš," řekla jsem. Ne otázka.
+„Prodáváš."
 
-„Prodávám a neprodávám. To ti chci vysvětlit." Napila se. „Cizímu ho nedám. To mám vyřešený. Radši ho nechám stát prázdnej, než abych sem pustila někoho, kdo si do rohu postaví sedačku z akce a nad kabel pověsí telku."
+„Prodávám a neprodávám, a to ti právě chci vysvětlit." Napila se. „Cizímu ho nedám. To už vím. Radši ho nechám spadnout, než aby si sem někdo postavil rohovou sedačku a nad kabel pověsil televizi."
 
-„A držet ho dál?"
+„A nechat si ho?"
 
-„Sama už nechci." Postavila hrnek na parapet. „Vítek je v Berlíně, možná se vrátí, možná napůl. Já mám byt pár ulic odsud, mám práci, mám svůj život. A do loftu chodím jednou za čtrnáct dní zalejt kytku, co tady ani není." Zasmála se tomu sama, krátce. „Platím zálohy za vzduch."
+„Sama ne." Postavila hrnek. „Vítek tam zůstává do podzimu, ten podnik se chytil. Budu za ním jezdit. Možná tam budu půl roku taky, maj tam dobrý studia." Řekla to rychle, jako věc, kterou si ještě nahlas nezkoušela. „Nechci, aby tu mezitím byl prázdnej byt s kartáčkem."
 
 „Takže?"
 
-„Takže ty." Podívala se na mě rovně. „Odkup. Přepíšu ho na tebe. Notář, papíry, celá ta nuda. Cenu ti řeknu poctivou, ne pražskou."
+„Takže ty." Podívala se na mě rovně. „Kup ho. Přepíšu ho na tebe. Notář, papíry, celá ta otrava. Cenu ti dám poctivou, ne pražskou."
 
-Držela jsem hrnek oběma rukama, pálil do dlaní, a nic neříkala.
+Držela jsem hrnek v obou rukách. Pálil.
 
-„Rok jsi sem tahala lidi a hledala se v tom," dodala. „Ať to teda máš i na papíře. Aspoň bude jasný, čí ten roh je."
+„Rok jsi sem tahala lidi a hledala se tu," řekla. „Tak ať to máš i černý na bílým. Aspoň bude jasný, čí ten roh je."
 
-„To je od tebe nabídka, nebo účet?"
+„To je nabídka, nebo účet?"
 
 „Obojí. Jako všechno mezi náma."
 
-Vstala jsem a přešla k oknu. Dole cvakla tramvaj do výhybky, ten zvuk, kterej jsem si první rok pořád pletla s něčím svým. Holešovice byly za sklem jarní, střechy ještě mokrý od ranního deště, jeřáb v přístavu stál nehnutě nad vodou. Zkusila jsem si na vteřinu, že je to moje. Že sem nechodím na cizí klíč a nezvoním, ale odemykám svý.
+Vstala jsem a šla k oknu. Střechy byly mokré po ranním dešti, jeřáb stál nad vodou. Dole projela dvanáctka a zaskřípala v oblouku. Zkusila jsem si na vteřinu představit, že je to moje. Že sem nechodím na cizí klíč a nezvoním.
 
-„A kdybych řekla ne?" zeptala jsem se do okna.
+Bylo to příjemné. To mě na tom zarazilo.
 
-„Tak řekneš ne." Slyšela jsem, jak si sedla na paty. „Prodám ho přes realitku, dám ty peníze na barák pro sebe a Vítka a bude. Neurazím se. Nelakuj si to na růžovo — já to neberu jako zkoušku lásky. Beru to jako to, že se ptám tebe první."
+„A když řeknu ne?"
 
-„Proč mě první? Říkalas cizímu ne."
+„Tak řekneš ne." Slyšela jsem, jak si sedá na křeslo. „Dám to makléři, něco z toho pošlu mámě, ať dá pokoj, a zbytek bude na Berlín. Neurazím se. Nedělej z toho zkoušku, jestli tě mám ráda. Jen se ptám tebe první."
 
-„Ty nejsi cizí." Otočila jsem se. Dívala se na mě rovně, s tím teplem prošlým loňským listopadem. „Ty jsi ta nejmíň cizí, co mám. Půjčovala jsem ti roh s dekou, kdy jsi chtěla. Tak se ptám, jestli si ho chceš vzít celej."
+„Proč mě? Říkalas cizímu ne."
 
-Koutek úst jí cukl.
+„Ty nejsi cizí." Otočila jsem se. Dívala se na mě s teplem, které za sebou mělo listopad. „Seš ta nejmíň cizí, co mám. I když jsi někdy kráva."
 
-„A pak — vzpomínáš, cos tenkrát nakukala Martinovi? První jaro. Žes koupila prostor v Holešovicích. Investice." Naklonila hlavu. „Tak z tý lži udělej pravdu. Kup si ho fakt."
+Cukl jí koutek.
 
-„Nelo —"
+„A pak. Vzpomínáš, cos loni nakukala Martinovi? Žes koupila prostor v Holešovicích. Jako investici." Naklonila hlavu. „Tak z toho udělej pravdu."
 
-„Nemusíš teď." Zvedla ruku. „Ale nebudu ti to držet donekonečna. Do léta mi řekni. Ano, nebo ne."
+„Nelo…"
 
-„Dej mi čas," řekla jsem. „Do léta."
+„Nemusíš hned." Zvedla ruku. „Ale nebudu to držet věčně. Do léta. Ano, nebo ne."
 
-„Do léta." Přikývla. „Pak ho dám realitce."
+„Do léta."
 
-Řekla to jako termín uzávěrky — datum, do kterýho se něco odevzdá, nebo propadne. Žádný konejšení, žádný „ono to nějak dopadne". Do léta.
+„Pak to jde makléři."
 
----
+Řekla to jako termín uzávěrky. Žádné *ono se to nějak vyvrbí*.
 
-Jela jsem domů metrem. Béčko, sobota dopoledne, skoro prázdný vagon. Naproti mně seděla ženská, čtyřicátnice, kabát dobrej, obličej unavenej, a dívala se z okna do černý roury tunelu. Nebyla v telefonu. Nebyla nikde jinde. Jen tam.
+U dveří mě zastavila ještě jednou.
 
-Ten obličej jsem znala.
-
-Před rokem jsem sedávala ve dvě ráno v kuchyni se studenou kávou a otevřeným Excelem a nevěděla, co v něm počítám. Jednou v zimě jela naproti mně jiná ženská, na stejný lince, vystoupila na Andělu a vypadala, že ví, kam jde. Chtěla jsem tehdy to, co měla ona.
-
-Ta unavená naproti mně se dívala z okna přesně tak.
-
-*Já jsem přesedla.*
-
-Na Andělu vstala a vyšla ven. Dívala se přitom pod nohy, aby nezakopla o mezeru mezi vozem a nástupištěm.
+„Jo, a byla ses podívat na Brejchu? Má výstavu na Dukelských hrdinů. Do neděle." Dívala se na mě pozorně. „Seš tam."
 
 ---
 
-V neděli jsme jeli na Náměstí Míru, na trh pod kostelem. Stánky se sazenicema stály v řadě podél zábradlí, bedýnky s macešema, rajčatový sazenice v černých kelímkách, cedulky psaný fixou. Táhla od nich mokrá hlína a pošlapaná zeleň. Prodavačka v zelený zástěře, ruce od hlíny až po lokty, nám vysvětlovala, který rajčata jsou keříkový a který se musí vyvazovat. Martin poslouchal, jako by ho z toho zkoušeli.
+Šla jsem tam rovnou. Bylo to deset minut pěšky.
 
-Vzal dvě sazenice rajčat. Já jsem u vedlejšího stánku sáhla po bazalce, protože když jsem se jí dotkla, zavoněla ostře, skoro po hřebíčku.
+Galerie v přízemí bývalé pekárny, bílé zdi, betonová podlaha, u dveří stolek s cenami a holka s notebookem. *Tomáš Brejcha: Prázdná místa.* Byla sobota v poledne a kromě mě tam byl jeden starší pár s katalogem.
 
-U kaktusů jsem se zastavila. Tři malý, každej jinej, v plastových kelímkách po třiceti korunách.
+Poznávala jsem to postupně. Nádraží někde na severu. Vypuštěný bazén. Tělocvična se žebřinami. A potom jedna stěna celá naše: okno, trám, cihly, deka na betonu. Kabel. Sedmkrát, pokaždé jindy, a pokaždé visel blbě.
 
-„Na co kaktusy," řekl Martin.
+Uprostřed té stěny záda.
 
-„Vypadaj jako práce na pět minut."
+Moje, a přitom bych je nepoznala, kdybych nevěděla. Ženská u okna, ruka na parapetu, hlava trochu na stranu. Dívala se ven a nevěděla, že ji někdo vidí. Bylo to z května, z toho rána s kelímky. Vypadala, že na něco čeká.
 
-Koupili jsme rajčata, bazalku a tři kaktusy.
+Pod rámem štítek. *Bez názvu (Holešovice), 2/5.* A vedle štítku malé červené kolečko.
 
-Doma jsme je rozsadili na balkoně. Martin klečel nad květináčem, hlínu bral hrstma z pytle a cpal ji kolem kořenů, palcem přitlačoval kraje. Pod nehtama měl černo. Škrábl se přitom o čelo a zůstal mu tam pruh hlíny, kterej si neuvědomoval. A já jsem mu to chvíli nechtěla říct.
+Došla jsem ke stolku. „Ta červená tečka. To znamená co?"
 
-„Ty se budeš starat o rajčata," řekla jsem. „Já o kaktusy."
+Holka zvedla hlavu od notebooku. „Prodáno. Tahle šla hned na vernisáži. Dvojku si vzal nějakej pán z Vídně, sběratel." Usmála se. „Jestli máte zájem, autor má ještě tři kusy z edice."
 
-„A bazalka?"
+„Ne. Děkuju."
 
-„Bazalka je pro oba."
+Vrátila jsem se k té stěně. Někde ve Vídni bude viset moje páteř nad něčí pohovkou. Cizí člověk se na ni bude dívat u snídaně a říkat hostům: tohle jsem koupil v Praze, hezké, že. Nebude vědět, čí je, co se ten den odpoledne nestalo a co se stalo o týden později. Tomáš to prodal. Měl na to právo, zeptal se mě a já řekla *nevadí*.
 
-„Spravedlivý rozdělení." Přitlačil hlínu naposled a otřel si ruce o kalhoty. Pruh na čele mu zůstal.
+Stála jsem tam dlouho. Starší pár odešel. Holka u stolku se po mně dvakrát podívala.
 
-„Máš na čele hlínu," řekla jsem.
+V knize návštěv u dveří byly podpisy a vzkazy. Vzala jsem propisku. Nenapadlo mě nic, co by nebylo buď málo, nebo moc. Napsala jsem jen datum a *S.* a šla.
 
-„Nech ji tam." Sáhl si na to, rozmázl to víc. „Ať sousedi vědí, že se stará zahradník."
+Venku svítilo slunce a lidi nesli nákupy z tržnice. Na Strossmayerově jsem stála před tou benzínkou a pět minut jsem vážně zvažovala camelky.
 
-Nalila jsem víno. Seděli jsme na dvou židlích mezi květináči, hlína ještě vlhká z prvního zalití voněla po dešti, kterej nebyl. Martin si opřel bosý nohy o zábradlí.
-
-„Přežijou to?" kejvl bradou ke kaktusům.
-
-„Kaktusy přežijou i mě," řekla jsem. „Proto jsem si je vzala. Nechci nic, co se na mě bude koukat vyčítavě, když ho zapomenu zalejt."
-
-„Rajčata budou. Rajčata jsou citlivý." Napil se. „Ty budou vědět."
-
-Zasmála jsem se do skleničky. Slunce šlo z bílýho do žlutýho a Martinovi po ruce lezl mravenec, kterýho nechal dojít až na zápěstí, než ho sfoukl.
+Nekoupila jsem je. Ale bylo to o chlup.
 
 ---
 
-Večer, když se ochladilo, jsme na balkoně zůstali dýl, než jsme čekali. Martin přinesl svetr, hodil mi ho přes ramena, aniž se ptal, jestli mi je zima. Bylo. Devět let mu trvalo, než tohle dělal bez vyzvání; teď to dělal.
+V neděli jsme jeli na Jiřák pro sazenice. Stánky podél zábradlí, bedýnky s maceškami, rajčata v černých kelímcích, cedulky fixou. Prodavačka se zástěrou a rukama od hlíny po lokty vysvětlovala Martinovi, která rajčata jsou keříčková a která se musí vyvazovat. Poslouchal, jako by z toho měl být test.
 
-Chvíli jsme jen seděli. Dole klapaly něčí kroky, pak zmlkly.
+Vzal dvě. Já bazalku a tři kaktusy po třiceti korunách.
 
-„Nela mi nabídla loft," řekla jsem. „Že si ho můžu odkoupit. Přepsat na mě."
+„Na co kaktusy?"
 
-Martin nedožvýkl sousto do konce. „Za kolik."
+„Vypadaj, že přežijou i mě."
 
-Řekla jsem cenu.
+Sázeli jsme na balkoně. Martin klečel nad truhlíkem, bral hlínu z pytle hrstmi a palcem ji přimačkával kolem kořenů. Podrbal se na čele a zůstal mu tam černý pruh. Chvíli jsem mu to neřekla.
 
-Počítal nahlas, jak počítá vždycky, když se ho něco týká: hypotéka na byt doběhne za rok, na účtu je tolik, něco je vázaný do podzimu, na Sicílii padne půlka toho volnýho, ale utáhne se to z výplaty, když se rok potom nikam nepojede. Skládal položky vedle sebe jako člověk, kterej to umí a nechce se splíst.
+„Máš na čele hlínu."
 
-„Dalo by se to," řekl nakonec. „Není to zadarmo. Rok bysme pak seděli doma. Ale dalo."
+„Nech ji tam." Sáhl si na ni a rozmazal ji. „Ať sousedi viděj, že se tu maká."
 
-Odmlčel se. Otočil sklenku za nožku.
+Nalila jsem víno. Seděli jsme na dvou židlích mezi květináči, hlína voněla jako po dešti. Opřel si bosé nohy o zábradlí. Po ruce mu lezl mravenec a on ho nechal dojít až k zápěstí.
 
-„Legrační," řekl. „Před rokem sis vymyslela, žes ho koupila. Teď bys ho koupit fakt mohla." Nebylo to řečený zle. Byla to jenom ta ironie, kterou uviděl dřív než já.
+Když se ochladilo, přinesl svetr a hodil mi ho přes ramena. Nezeptal se, jestli mi je zima. Byla.
 
-Pak se na mě podíval.
+„Nela mi nabídla loft," řekla jsem. „Že ho můžu koupit."
 
-„A co chceš ty?"
+Přestal žvýkat. „Za kolik?"
 
-„Nevím," řekla jsem.
+Řekla jsem mu to.
 
-Čekala jsem, že zatlačí — že řekne, ať se rozhodnu, nebo ať to zvážíme spolu, nebo cokoli, co tu položku posune o řádek dál. Neřekl nic. Napil se, opřel hlavu o zeď za sebou a díval se dolů do ulice, kde někdo parkoval a pořád mu to nešlo. Nechal tu otázku ležet mezi náma na stole vedle sklenek a nesáhl na ni.
+Počítal nahlas, jak počítá, když se ho něco týká. Hypotéka na byt končí příští rok. Na spořicím je tolik a tolik. Něco je vázané do října. Sicílie spolkne půlku volných peněz. Skládal to vedle sebe jako člověk, který to umí a nechce se splést.
+
+„Šlo by to," řekl. „Rok bysme pak nikam nejeli. Ale šlo."
+
+Otáčel skleničkou za nožku.
+
+„Je to legrační. Loni sis vymyslela, žes ho koupila. Teď bys fakt mohla." Neřekl to zle. Jen tu ironii uviděl dřív než já. „A já bych do toho šel. Jen abys věděla. Mám to místo rád."
+
+„Ty? Po tom všem?"
+
+„Právě po tom všem."
+
+Potom se na mě podíval. „A co chceš ty?"
+
+Myslela jsem na červenou tečku. Na kartáček v hrnku. Na to, jak příjemné bylo představit si, že nezvoním.
+
+„Nevím."
+
+Čekala jsem, že zatlačí. Že řekne, ať se rozhodnu, ať si uděláme tabulku. Napil se, opřel hlavu o zeď a díval se dolů do ulice, kde někdo už popáté zkoušel zaparkovat mezi dvě dodávky.
+
+Nechal tu otázku ležet na stolku mezi skleničkami. Do léta.
+
+
+## 24. Sicílie
+
+Přistáli jsme v Palermu ve čtvrtek dopoledne. Červen. Vzduch byl hustší než v Praze a byly v něm citrusy, kerosin a moře. Martin se zastavil na pojízdných schodech od letadla, na těch plechových, co pálí přes podrážky, a stál.
+
+„Lidi za tebou chtěj dolů," řekla jsem.
+
+„Vím." Stál dál. „Tady to voní i na letišti."
+
+Taxík, hotýlek v centru, pokoj s balkonem, na který se vešly dvě židle a stolek velký jako podnos. Dole motorky. O dvě ulice dál bylo slyšet trh, nebo jen ulici, která se ráno jako trh chová.
+
+Sedli jsme si s vodou.
+
+„Proč jsme vlastně tady?" zeptala jsem se.
+
+„Kvůli chobotnicím."
+
+„Jako instalaci."
+
+„Jako instalaci."
+
+Před rokem bych si spočítala letenky, dny dovolené a cenu chobotnice za kus. Kývla jsem.
 
 ---
 
-Poslední neděli v dubnu jsem šla sama dolů k přístavu.
+Ballarò bylo v pátek v sedm ráno. Martin si ho nastudoval, jako si nastuduje všechno, co chce udělat pořádně. Věděl, kterou ulicí přijít, aby šlo slunce zezadu.
 
-Stromy na nábřeží měly první listy — ještě ne zelený, spíš nažloutlý, srolovaný, měkký, jak se ještě nerozhodly úplně vykašlat na zimu. Voda se hnula, tmavá, ale už ne ta lednová, co stála jak asfalt. U mola někdo stahoval z lodi plachtu, skládal ji do čtverce, klekal si na ni koleny, aby z ní vytlačil vzduch.
-
-Zastavila jsem se u zábradlí. Vítr šel od vody, vlažnej, a nesl to, co jaro v přístavu nese — naftu, mokrý dřevo, odněkud poblíž kafe.
-
-Termín ležel přede mnou. Do léta. Nerozhodla jsem se u tý vody a nechtěla jsem se rozhodnout jen proto, abych to měla odškrtnutý.
-
-Muž u mola dosložil plachtu, hodil si ji přes rameno a odešel po můstku k autu. Loď zůstala nahá, holý trup, lana srovnaný, připravená na vodu, jen ještě nikdo neodvázal. Voda jí pleskala o bok.
-
-Utrhla jsem jeden ten srolovanej list, promnula ho v prstech — byl lepkavej, mladej — a nechala ho spadnout dolů na hladinu. Chvíli plaval, pak ho vzal proud a odnesl ke druhýmu břehu. Otočila jsem se a šla nahoru zpátky do ulic.
-
-
-## Kapitola sedmnáctá: Sicílie
-
-Přistáli jsme v Palermu ve čtvrtek dopoledne. Červen — jinej vzduch než pražskej, hustší, cítit v něm citrusy, benzín a moře. Martin se zastavil na schůdcích z letadla, na těch kovovejch, co se rozpalují od slunce, a chvíli jenom stál.
-
-„Devět let jsem tě neviděla zastavit se na schodech," řekla jsem.
-
-„Vzduch tady nese víc." Šel dál. „V Praze nese míň."
-
-Taxík, hotel v centru, malej, rodinnej, s balkonem na ulici. Z balkonu bylo slyšet motorky a kdesi dole trh — nebo jen ulice, co ráno žije jako trh.
-
-Sedli jsme si se sklenicí vody.
-
-„Proč jsi sem vlastně chtěl?" zeptala jsem se.
-
-„Kvůli chobotnicím," řekl Martin.
-
-„Jako instalace."
-
-„Jo. Jako instalace."
-
-Před rokem bych to spočítala — kolik stála letenka, kolik dní volna, jestli chobotnice za to stojí. Teď to bylo jenom jo.
-
----
-
-Trh Ballarò byl v pátek v sedm. Martin si ho nastudoval, jak si nastudoval loft, jak si nastudoval všechno, co chce udělat pořádně.
-
-Chobotnice ležely na ledu, velký, s ramenem přes okraj bedny. Led pod nima tál a crčel mezi bedny, vzduch stál rybinou a slanou vodou, slunce už v sedm pálilo do zátylku.
+Ležely na ledu, velké, šedofialové, s chapadly přes okraj bedny. Led pod nimi tál a crčel mezi bednami do kanálu. Vzduch stál, ryby a slaná voda, slunce už v sedm pálilo do krku. Chlap o stánek dál vyvolával ceny hlasem, jakým se u nás volá o pomoc.
 
 „No," řekl Martin.
 
-„Jo?"
+„No?"
 
-„Jako instalace. Přesně, jak jsem říkal v lednu."
+„Jako instalace. Přesně jak jsem říkal."
 
-V lednu to řekl u večeře nad tím dokumentem o Palermu, vážně, s vidličkou v ruce. Teď stál nad bednou s ledem a měl v obličeji ten výraz, co dřív neměl.
+Stál nad bednou a měl výraz, který jsem na něm před rokem neviděla nikdy a od té doby čím dál častěji. Vypadal jako někdo, komu se něco líbí a nehledá k tomu důvod.
 
-Prodavač — šedesátník, bílý tričko, ruce rozpraskaný od soli a šupin — se po něm podíval. Slovu nerozuměl, ale výrazu jo.
+Prodavač, šedesátník v bílém tričku, ruce rozpraskané od soli, si ho změřil. Slovu nerozuměl. Výrazu ano.
 
 „Questo è il mio lavoro," řekl a poklepal na bednu. „Non una galleria."
 
-„Co říká?" zeptal se Martin.
+„Co říká?"
 
 „Že tohle je jeho práce. Ne galerie."
 
-Martin přikývl, jako by dostal za pravdu a lekci naráz. Koupili jsme dvě ryby, jmény, který neznám v italštině ani v češtině. Prodavač nás poslal do hospody naproti, kde nám je za dvě hodiny usmažili — celý, kůže od oleje křupavá, vedle plátek citronu a hrubá sůl.
+Martin přikývl jako člověk, který dostal za pravdu a přes prsty zároveň. Koupili jsme dvě ryby, jejichž jména neznám v žádném jazyce. Prodavač nás poslal do bufetu naproti, kde nám je usmažili celé, s kůží křupavou od oleje, a přidali půlku citronu a hrubou sůl na talířku.
 
-„Lepší v jídle než jako instalace," řekl Martin nad talířem.
+„V jídle lepší než jako instalace," řekl Martin s plnou pusou.
 
 „Ale jako instalace hezčí."
 
-„Obojí." Nabral si. „To jde."
+„Jde obojí." Olízl si prsty. „To jsem se loni naučil."
 
 ---
 
-V neděli nás taxík odvezl pár kilometrů za město, na skalnatý pobřeží, kde byl jeden bar a jinak kameny a voda. Nešli jsme plavat. Přišli jsme sedět. Kámen byl horkej skrz šaty, na rtech sůl, kterou jsem si tam nedala.
+V neděli nás taxík odvezl pár kilometrů za město, na skály, kde byl jeden bar pod rákosovou střechou a jinak kameny a voda. Nešli jsme plavat. Kámen hřál přes šaty a na rtech jsem měla sůl, i když jsem se moře nedotkla.
 
 „Martine."
 
-„Jo."
+„Hm."
 
-„Poprvý si to řekneme nahlas. Co ten rok byl."
+„Řekneme si to nahlas. Jednou a celý. Co to bylo."
 
-Chvíli neřekl nic. Pak: „Já začnu." Díval se na vodu, ne na mě, a to bylo správně, protože přes vodu se to říká líp. „Viděl jsem tě odjíždět na ten teambuilding. Věděl jsem, že je nesnášíš, a stejně jsi jela. Řekl jsem si, že je to práce, a přestal na to myslet."
+Chvíli nic. „Já první." Díval se na vodu. Přes vodu se to říká líp. „Viděl jsem tě loni odjíždět na ten teambuilding. Věděl jsem, že je nesnášíš, a jelas. Řek jsem si, že je to práce, a přestal jsem na to myslet."
 
 „Viděls víc."
 
-„Viděl. Viděl jsem tě chodit v úterý do Holešovic na schůzku, o který jsem věděl, že žádná schůzka není." Odmlčel se. „Neptal jsem se."
+„Viděl. Viděl jsem tě jezdit v úterý do Holešovic na schůzky, o kterejch jsem věděl, že nejsou. Viděl jsem ty vajgly ve sklenici." Hodil do vody kamínek. „Nezeptal jsem se."
 
-„Proč ne."
+„Proč ne?"
 
-„Protože kdybys odpověděla, musel bych něco udělat. A dělat něco —" hledal to „— znamenalo bejt u toho. A toho jsem se bál nejvíc."
+„Protože kdybys odpověděla, musel bych něco udělat. A dělat něco znamenalo bejt u toho. A toho jsem se bál nejvíc ze všeho." Druhý kamínek. „Nabízel jsem čaj a plán na víkend. Sebe jsem nenabíd. To si odsud odvezu."
 
-Nechala jsem to dosednout. Vlna došla ke kameni a nedotáhla.
+Čekala jsem starou vinu, tu svoji: *tys ho k tomu dohnala*. Přišla a nezdržela se.
 
-„Lituju těch let, co jsem nenabídl víc," řekl. „Nabídl jsem čaj a plán. Sebe jsem nenabídl."
-
-Čekala jsem na starou vinu, tu controllingovou — *tys ho musela přimět.* Přišla a šla dál.
-
-„A stačí to litovat?" zeptala jsem se. „Nebo se s tím má něco dělat?"
-
-„Nemyslím, že se dá něco dělat. Slíbit ti nic nechci, sliby jsem dával devět let." Sebral z kamene kamínek, hodil ho do vody. „Stačí to vědět. A žít jinak, ne protože jsem slíbil."
-
-„Teď já," řekla jsem. „Ať to není jenom tvůj účet."
+„Teď já. Ať to není jen tvůj účet."
 
 „Poslouchám."
 
-„Tomáš je pryč. Dala jsem mu přítomnost a on ji teď splácí tím, že se dívá z dálky."
+„Tomáš. Měl v březnu výstavu. Visela tam moje záda. Koupil si je nějakej chlap z Vídně." Slyšela jsem, jak mi u toho ztvrdl hlas. „Dala jsem mu tři tejdny a on z toho bude žít ještě dlouho, a ne dobře. A já nemám, jak mu to vrátit. Mohla jsem mu aspoň napsat do tý knihy návštěv něco pořádnýho. Napsala jsem S."
 
-„Toho jsem viděl. Na tom focení." Martin se nepohnul. „Věděl, co ztrácí, a stejně zmáčkl spoušť. To se dělá těžko."
+Martin se nepohnul. „Viděl jsem ho na tom focení. Věděl, o co přichází, a stejně to zmáčk. To se dělá blbě."
 
-„Nela mi řekla, ať zazvoním, dřív než vejdu. Klíče jsem měla od dubna a chodila jsem, jako by loft byl můj. Teď zvoním. A to se nevrátí do stavu, jakej byl."
+„Nela. Devět let jsem si myslela, že jsem dobrá kamarádka, a byla jsem dobrej posluchač vlastního hlasu. Teď zvoním. V lednu jsem zazvonila a řekla mi *dneska ne* a já šla k vodě. Bylo to správně a bylo mi z toho na blití."
 
-„A máma?"
+„Máma?"
 
-„Mámě jsem u oběda položila na stůl něco a přikryla to ubrouskem. Obě jsme věděly, že to tam leží, a ani jedna z nás to nezvedla."
+„Máma ví, že něco je. Položila jsem jí to na stůl a přikryla ubrouskem. Leží to tam. Možná jí to někdy řeknu. Možná umře a neřeknu jí to."
 
 „A v práci?"
 
-„V práci sedí ženská z HR, co ví, kde se scházím. Nezmizí. Čeká jako otevřená položka, na kterou nemám nápravný opatření."
+„V práci jsem přišla o projekt, kterej byl můj, a nemůžu nikomu říct proč. A ten, kdo to udělal, to může udělat znova, kdykoli se mu to hodí. Do důchodu." Sebrala jsem taky kamínek a nehodila ho. „Kdybych loni v dubnu zůstala doma a hledala svejch čtyřicet tisíc, tohle všechno není."
 
-Martin chvíli mlčel. „To je hodně čísel."
+„A chtěla bys?"
+
+„Ne." Řekla jsem to dřív, než jsem si to stačila rozmyslet. „To je na tom to hnusný. Ani jednou."
+
+Dlouho mlčel.
+
+„To je hodně položek."
 
 „To je ten rok."
 
 Podíval se na mě. „A my?"
 
-„My taky něco stojíme." Slyšela jsem, jak to zní, a neztlumila jsem to. „Něco z toho, co bylo *před*, se nevrátí, Martine. Ta samozřejmost, žes byl doma a já nemusela hlídat, jestli tam vážně seš. To je pryč. Můžeme mít lepší. Ale tohle jedno je pryč."
+Tohle jsem měla připravené nejmíň.
 
-Neřekl jo. Neřekl nic. Díval se na vodu a nechal to bolet, a já jsem ho nechala, protože zalepit to slovem by bylo horší než ticho. Moře se pohybovalo. Trvalo dlouho, než jeden z nás zase promluvil.
+„My taky něco stojíme." Neztlumila jsem to. „Něco z toho, co bylo předtím, se nevrátí, Martine. Ta samozřejmost. Žes byl doma a já nemusela zkoumat, jestli tam doopravdy seš. A žes ty nemusel zkoumat, jestli ti říkám všechno. To je pryč. Já teď vím, žes tři dny měřil cizí kuchyň. Ty víš, co umím udělat za tvejma zádama. Může to bejt lepší, než to bylo. Ale tohle jedno už mít nebudem."
 
-Nakonec řekl jenom: „Slyším tě." A víc nebylo potřeba.
+Neřekl *ale no tak*. Neřekl nic. Díval se na vodu a nechal to bolet. Nechala jsem ho. Zalepit to větou by bylo horší.
+
+Vlna došla ke kameni, nedosáhla a stáhla se.
+
+„A ještě jedna věc," řekl po dlouhé době. „Tvoje máma. *Dokud není babička.*"
+
+„Já vím."
+
+„Nemluvili jsme o tom tři roky."
+
+„Já vím." Kamínek mi hřál v dlani. „Loni bych řekla ne, a nemyslela bych to, jen bych to chtěla mít z krku. Teď nevím. Ale je to poprvý, co to nevím doopravdy."
+
+Kývl. Nedoptával se.
+
+„Slyším tě," řekl nakonec. Myslel to celé, děti i tu samozřejmost.
+
+Číšník z baru nám bez ptaní přinesl dvě sklenice vody s ledem a postavil je na kámen mezi nás. Nejspíš jsme vypadali jako lidi, co se rozvádějí.
 
 ---
 
-Večer bylo v pokoji horko i při otevřeným balkonu. Martin ležel na zádech, já na něm, jeho ruce na mých bocích.
+Večer bylo v pokoji vedro i při otevřeném balkonu. Leželi jsme na prostěradle, nic přes sebe.
 
-„Výkaz platí?" zeptal se — ne jako u Simony, ne jako v Salonu, jenom tak, protože se to mezi náma říká.
+„Výkaz platí?" zeptal se. Tentokrát to nebyla kontrola stavu. Říkáme si to, jako si jiní říkají dobrou noc.
 
 „Platí."
 
-Vešel do mě pomalu, zespoda, a já jsem se na něm hýbala v tom svým tempu, dlaně na jeho hrudníku. Bez pout, bez šátku, bez publika. Sicilský horko na zádech, jeho palec, co mi kroužil na klitorisu, dokud jsem se nezačala stahovat. Udělala jsem se s čelem opřeným o jeho, potichu, a on hned za mnou, ruka rozevřená mezi mýma lopatkama. Pak mi na záda nakreslil prstem ležatou osmičku, jako po každý.
+Sedla jsem si na něj. Žádné lano, žádný šátek, nikdo se nedíval. Vzala jsem si ho dovnitř pomalu a hýbala se po svém, dlaně na jeho hrudníku, a on mě nechal, ruce na mých bocích, a díval se. Venku někdo startoval skútr a nešlo mu to. Martin mi položil palec tam, kde jsem ho chtěla, a držel ho tam trpělivě, dokud se mi nezačala třást stehna. Udělala jsem se s čelem na jeho čele, potichu, a on za chvíli po mně, s rukou roztaženou mezi mými lopatkami.
+
+Zůstala jsem na něm ležet. Byli jsme slepení potem. A potom jsem mu, aniž jsem to plánovala, začala prstem kreslit na hrudní kost osmičku. Poprvé já jemu.
+
+Zadržel dech.
+
+„Kde jsi to vzal?" zeptala jsem se. „Loni v červenci. Nikdy jsem se nezeptala."
+
+„Z ničeho." Mluvil do stropu. „Tys brečela a já nevěděl, co s rukama. Tak jsem dělal něco, co nemá konec, abych nemusel přestat."
+
+Kreslila jsem dál.
 
 ---
 
-Poslední večer jsme zůstali v Palermu, na balkoně pokoje, s vínem. Dole hrála muzika, ne hlasitě.
+V úterý jsme jeli do Agrigenta. Chrámy stály v odpoledním světle, žluté a klidné. V suché trávě řvaly cikády.
 
-„Musíme se rozhodnout o loftu," řekl Martin. „Nela chce vědět do léta. Pak to dá realitce."
+„Dojímá tě to?" zeptal se před tím největším.
 
-„Rozhodla jsem se." Napila jsem se. „Neberu ho."
-
-Martin postavil sklenku. „Proč ne. Vždyť je tvůj — celej rok byl tvůj."
-
-„Právě že nebyl. Fungoval, protože nebyl můj. Kdybych ho koupila, byl by to byt s cihlama a starym kabelem v rohu, a já bych chodila kolem toho kabelu a čekala, že mi zase něco udělá."
-
-„Já bych ho koupil," řekl.
-
-„Ty?"
-
-„Jo. Vážně." Otočil sklenku v prstech. „Tu postel jsem tam šrouboval já, na kolenou, imbusem, a nadával jsem u toho. Líbí se mi bejt chlap, kterej někde jednou postavil postel a může se tam vrátit. Ty koukáš na kabel. Já na tu postel."
-
-„A to je důvod koupit barák?"
-
-„Lepší důvod, než si myslíš. Chci místo, kde jsem se to naučil." Nedopověděl co. Nemusel.
-
-„Mohli bysme ho nechat prázdnej a jezdit tam," řekl po chvíli. „Nedělat z něj nic. Jen aby byl."
-
-„Prázdnej loft, do kterýho jezdíme na výročí." Zavrtěla jsem hlavou. „To by byl pomník. A já nechci mít klíče od pomníku."
-
-„Já bych je nosil rád."
-
-„Já vím, že jo. A stejně ne." Dívala jsem se dolů na ulici. „Koupit ten loft by znamenalo zkusit si nechat rok, kterej skončil. Rok se nekupuje. Skončil dobře. Nechám ho skončit."
-
-„Takže ho dá realitce."
-
-„Nejspíš jo."
-
-„A cizí lidi tam budou bydlet a nebudou vědět o kabelu."
-
-„Nebudou." Řekla jsem to a bolelo to, a nechala jsem, ať to bolí. „To je cena. Beru ji."
-
-Martin se napil. Dole dohrála muzika a chvíli byla jen ulice.
-
----
-
-Druhej den jsme jeli do Agrigenta. Řecký chrámy stály v odpoledním světle, žlutý, starý, klidný. Cikády vrzaly v suché trávě, kámen sálal.
-
-„Co chceš nechat?" zeptal se Martin před tím velkým.
-
-„Paměť. A lidi, co budou jiný, protože jsme byli." Podívala jsem se na chrám. „Ten kámen tady bude, i když nás nebude. Mě to nedojímá tak, jak by asi mělo."
+„Moc ne. Mělo by?"
 
 „Mě jo."
 
 „Tak se dojímej za oba."
 
-Chvíli koukal na sloupy.
+Stál tam s rukama v kapsách a dojímal se. Koupila jsem mu v kiosku nanuk.
 
-„Sašo. Za rok kolik to bude?"
+„Sašo. Kolik to bude v září?"
 
-„Deset. Na konci léta."
+„Deset."
 
 „Deset let."
 
-„Jo." Řekla jsem to střízlivě a k tomu číslu jsem nepřidala nic, protože nechtělo komentář.
+„Jo."
+
+Nic jsem k tomu číslu nepřidala. Nechtělo komentář.
 
 ---
 
-Vrátili jsme se v pondělí. Praha nás přivítala deštěm — mírným, teplým, červnovým. Kočka nás vítala hlasitě, tím způsobem, kdy neví, jestli je naštvaná, nebo ráda. Martin ji vzal na ruce.
+Poslední večer jsme seděli na tom balkoně nad ulicí. Víno z lahve bez etikety, kterou nám prodala paní domácí. Dole někdo hrál na harmoniku, špatně a s chutí.
 
-„Bylo dobře?" zeptal se jí.
+„Musíme rozhodnout ten loft," řekl Martin. „Je léto."
 
-Kočka řekla něco neurčitýho.
+„Já vím. Rozhodla jsem." Napila jsem se. „Neberu ho."
 
-„Mně taky," řekl Martin.
+Postavil sklenici. „Proč? Vždyť je tvůj. Celej rok byl."
 
-Chvíli jsem stála v botách a dívala se na ten obraz: chlap, kočka, Holešovice za oknem v dešti. Za oknem cvakla tramvaj do výhybky, ten první zvuk, kterej jsem kdysi slyšela jako svůj.
+„Nebyl. Právě že nebyl. Fungoval, protože nebyl můj. Kdybych ho koupila, je to byt s cihlama a starým kabelem. Chodila bych kolem něj a čekala, že mi zase něco udělá."
 
-Postavila jsem tašku v předsíni a nad ní, ve stoje, napsala Nele. Nepsala jsem dlouho.
+„Já bych ho koupil."
 
-*Neberu ho. Je tvůj — prodej, nebo nech. Já zazvoním, dokud bude kam zvonit.*
+„Ty?"
 
-Odeslala jsem to. Pak jsem zvedla tašku a šla ji vybalit.
+„Říkal jsem ti to na balkoně." Točil sklenicí. „Tu postel jsem tam šrouboval já. Na kolenou, imbusem. A pak jsem se tam naučil…" Nedořekl co. „Líbí se mi, že někde je místo, kde jsem něco postavil a něco se naučil. Ty koukáš na kabel. Já na tu postel."
+
+„To je důvod koupit byt za osm milionů?"
+
+„Lepší než většina důvodů, proč lidi kupujou byty." Nebyl to vtip. „Mohli bysme ho nechat, jak je. Nic z něj nedělat. Jen aby byl."
+
+„A jezdit tam na výročí." Zavrtěla jsem hlavou. „To by byl pomník, Martine. Nechci nosit v kabelce klíče od pomníku."
+
+„Já bych je nosil rád."
+
+„Já vím. A stejně ne."
+
+Zamračil se. Bylo to poprvé za tu cestu, co jsme proti sobě stáli doopravdy, a ani jeden to nezačal uhlazovat.
+
+„Je to i moje místo," řekl. „Já tam taky něco nechal."
+
+„Je. A je Nelino a Irenino a tý holky, co tam měla kartáček. Proto ho nemůžu mít já." Dívala jsem se dolů na harmonikáře. „Kdybych ho koupila, zkoušela bych si nechat rok, kterej skončil. A z Nely bych udělala někoho, kdo mi ho prodal. To nechci ani jedno."
+
+„Takže to dá makléři."
+
+„Asi jo."
+
+„A někdo tam vybourá kuchyň a do rohu dá televizi."
+
+„Asi jo."
+
+„A ten kabel konečně někdo ustřihne."
+
+To zabolelo, přesně jak chtěl.
+
+„Jo," řekla jsem. „To je cena. Beru ji."
+
+Díval se na mě ještě chvíli. Potom dolil oběma.
+
+„Nesouhlasím," řekl. „Jen abys věděla."
+
+„Vím."
+
+„Ale je to tvoje ne."
+
+Dole harmonika dohrála a někdo jí zatleskal, jeden člověk, vytrvale.
+
+---
+
+Přiletěli jsme ve středu do deště, teplého a drobného. Kateřina nás uvítala řevem, ze kterého nebylo jasné, jestli je ráda, nebo nám to nikdy neodpustí. Martin ji zvedl.
+
+„Bylo ti dobře?"
+
+Kočka řekla něco dlouhého.
+
+„Nám taky," řekl Martin.
+
+Stála jsem v předsíni, ještě v botách, kufr u nohy. Napsala jsem to ve stoje, aby to nebylo dlouhé.
+
+*Neberu ho. Je tvůj. Udělej s ním, co potřebuješ ty. Budu zvonit, dokud bude kam.*
+
+Odeslala jsem to a šla vybalovat. Odpověď přišla, když jsem věšela šaty.
+
+*Dík, že to nebylo ano ze slušnosti. Zavolám ti z Berlína. Mám nápad a není o tobě.*
 
 
 ## Posledně
 
-Adama jsem naposledy viděla v září, v kavárně v Dejvicích. Ne v loftu — v kavárně. Ten rozdíl mi tehdy přišel podstatný, i když bych ho nebyla uměla vysvětlit.
+V neděli ráno, týden před výročím, mlel Martin kávu ručním mlýnkem. Koupil ho na jaře, protože elektrický prý „zabíjí to nejlepší", a od té doby trvá snídaně o šest minut déle. Kateřina seděla na okně a sledovala holuby, jako by jí neseděli v součtu.
 
-V létě dostal místo v architektonickém studiu v Brně a odstěhoval se za ním; v Holešovicích zůstal byt pod loftem prázdný a pak se do něj nastěhoval někdo, koho jsem nikdy nepotkala. V Praze byl na dva dny kvůli nějaké zakázce a napsal: *Přijdu za tebou na kafe?* Přišel.
+„Kolik cukru?"
 
-Seděli jsme u okna. Cihlové zdi, dřevěné stoly, muzika, co byla slyšet, ale nepřekážela. Číšník, kluk s culíkem a s propiskou zastrčenou za uchem, přinesl zelený čaj a moji kávu a zeptal se, jestli budeme jíst. Adam se podíval na mě, já zavrtěla hlavou. „Zatím ne, díky." Kluk kývl a nechal nás být.
+„Žádnej. S mlíkem."
 
-„Tak Brno," řekla jsem.
+„Já vím. Ptám se deset let ze slušnosti."
 
-„Brno." Pokrčil rameny. „Je to jiný. Menší. Všechno je blíž, což je někdy dobrý a někdy moc. V Praze zmizíš, když chceš. V Brně tě do týdne zná číšnice i soused i chlap z trafiky."
+Zalil ji, počkal, dolil. Postavil hrnek přede mě uchem k mojí pravé ruce. Všimla jsem si toho letos poprvé. Dělá to celou dobu.
 
-„A to ti vadí?"
+„Díky," řekla jsem.
 
-„Napůl. Druhá půlka je, že když se ti něco stane, hned je to vědět, a někdo se staví." Napil se čaje. „To v Holešovicích nebylo. Tam se lidi míjeli slušně, ale míjeli."
+Podíval se na mě, jako bych řekla něco cizí řečí. „Za kafe?"
 
-„A práce?"
+„Za kafe. Za deset let kafe."
 
-„Práce je dobrá. Dělám na rekonstrukci jednoho vnitrobloku. Půl roku papírování a pak najednou stojíš na place a ono to je." Otočil hrnek v dlaních. „To je na tom to nejlepší. Že to nakonec je."
+„Devět a padesát jedna tejdnů." Sedl si naproti. „Ale prosím."
 
-„A město? Jak vypadá Brno v září?"
+Kočka seskočila z okna a lehla si mu na nárt, což dělá jen jemu. Venku nejezdilo skoro nic. Seděli jsme. Loňský červenec seděl u stolu s námi, jako třetí hrnek, kterého si člověk po čase přestane všímat a který nikdo neodnese.
 
-Zamyslel se, doopravdy.
+„Co dneska?" zeptal se.
 
-„Žlutě," řekl. „Brno v září je žlutý. Holešovice jsou šedý."
+„Dopoledne mám kafe s Adamem. Je v Praze. Potom se stavím v Holešovicích."
 
-„Holešovice jsou holešovický. To je kategorie sama o sobě."
+„U Nely?"
 
-Zasmál se, tím svým smíchem bez zadržování.
+„Nela je v Berlíně. V loftu."
 
-„A ty? Ještě jezdíš?" Kývla jsem k jeho zápěstí. „Nebo tě to loni odradilo."
+Foukal do hrnku. Neřekl *mám jet s tebou* a já mu byla vděčná, že pozná, kdy ne.
 
-Ukázal na tu ruku, otočil ji dlaní vzhůru, dlaní dolů. „Zlomený zápěstí? Kdepak. Jezdím. Jenom opatrnějc." Pokrčil rameny. „Stejně se padá pořád. Jenom to většinou bolí míň, než se toho člověk bojí."
+„Tak ho pozdravuj," řekl. Nevěděla jsem, jestli myslí Adama, nebo ten byt, a nezeptala jsem se.
 
-„To jsi mi říkal na jaře. Na schodech."
+---
 
-„Protože to platí." Usmál se do čaje.
+Adam seděl v kavárně na Dejvické u okna a měl před sebou rozložené papíry. Rok jsem ho neviděla. Loni v červenci dostal místo v ateliéru v Brně a odstěhoval se během jednoho víkendu; krabice KITCHEN jsem potkala na schodech podruhé, v opačném směru.
 
-Zeptal se na Martina, na práci, jako se ptají lidi, co chtějí vědět, ne jenom zaplnit ticho. Odpovídala jsem — věcně, po položkách, jak to umím. Neptal se na detaily, o kterých věděl, že mu je neřeknu. Jen jednou, když jsem se odmlčela, řekl: „Něco se ti tenhle rok stalo. Nevím co. Ale je to na tobě vidět." A nechal to být, protože Adam byl vždycky člověk bez plánu — řekl, co viděl, a netlačil to dál.
+Vstal, když mě uviděl, a shodil lžičku.
 
-„Chodíš ještě do loftu?" zeptal se pak.
+„Čau. Ty jo. Vypadáš dobře."
 
-„Míň. Nela s Vítkem bydlí kousek, loft je pořád otevřenej. Ale chodím míň."
+„Ty taky." Vypadal starší. Ostříhal se a tetování na předloktí mu někdo dodělal, kruhy teď na sebe navazovaly. „Co to máš?"
 
-„Škoda. Byl to dobrej prostor." Otočil hrnek. „Pamatuješ, jak jsem to tenkrát řekl na tom čaji? Že je to místo, kde nejsi nikomu nic dlužná."
+„Ale." Shrnul papíry na hromadu. „Sorry, já tě vlastně nevytáh jen na kafe. Ten majitel z Holešovic mi rok nevrátil kauci. Čtyřicet tisíc. Tvrdí, že jsme zničili podlahu, což je kravina, ta podlaha byla zničená už za Rakouska." Poškrábal se vzadu na krku. „A ty děláš finance, tak jsem si říkal, jestli nevíš, jak se píše takovej ten dopis. Než se to dá právníkovi."
+
+Čtyřicet tisíc. Zasmála jsem se nahlas a on se zatvářil dotčeně.
+
+„Promiň. To není tobě. Ukaž."
+
+Půl hodiny jsme psali předžalobní výzvu. Měl předávací protokol, to bylo dobré. Neměl fotky, to bylo horší. Diktovala jsem mu věty, které začínají *vyzývám Vás tímto* a končí lhůtou patnácti dnů, a on je psal do telefonu oběma palci a po každé se zeptal: „A tohle se fakt takhle říká?"
+
+„Fakt."
+
+„Zní to jak z první republiky."
+
+„Proto to funguje."
+
+Odložil telefon. Číšnice přinesla jeho zelený čaj a moje druhé kafe.
+
+„A Brno?"
+
+„Brno dobrý. Menší. Do tejdne tě zná trafikant." Usrkl. „Dělám na jednom vnitrobloku. Rok papírů, a teď tam stojej lešení a je to fakt tam. To mě na tom baví nejvíc. Že to pak někde stojí."
+
+„Jezdíš ještě?"
+
+Otočil zápěstím. „Jo. Míň. Mám strach o ruce, kreslím s nima." Ušklíbl se. „Stárnu."
+
+„Je ti šestadvacet."
+
+„No právě."
+
+Zeptal se na Martina, na práci. Řekla jsem mu, že jsem v červenci podala výpověď a od října nastupuju jinam, do menší firmy, kde nikoho neznám. Neřekla jsem proč. Neptal se. Jen řekl: „To je dobře, ne? Že nikoho neznáš."
+
+„Uvidíme."
+
+„A chodíš ještě nahoru? Do loftu?"
+
+„Skoro ne."
+
+„Škoda. To bylo dobrý místo." Točil hrnkem. „Pamatuješ, jak jsem ti tam vykládal, že chci něco, kde nejsem nikomu nic dlužnej?"
 
 „Pamatuju."
 
-„Pořád si to myslím. Takový místa jsou vzácný." Napil se. „V Brně zatím žádný nemám. Ale hledám. Zatím čekám, až se najde samo."
+„Tak to pořád nemám. V Brně bydlím se dvěma klukama a jeden mi dluží za elektriku." Zasmál se. „Ale už mi to tolik nevadí. Asi to bylo spíš o mně než o bytě."
 
-„Ono se to takhle většinou najde," řekla jsem. „Když to nehledáš moc nahlas."
+Potom si prohrábl vlasy, dlaní odpředu dozadu, tím pohybem, který měl loni s delšími. A něco se ve mně na vteřinu pohnulo. Tah v podbřišku, ta stará hloupost, kdy jsem u něj vážila každé slovo a styděla se za to. Vteřinu. Potom to přešlo a přede mnou seděl kluk, kterému nevrátili kauci.
 
-Přikývl, jako by si to ukládal.
+„Víš, žes mi tehdy dost pomoh?" řekla jsem. „S tím čajem. Ani o tom nevíš."
 
-A pak si přehrnul vlasy z čela — dlaní odshora dozadu, tím pohybem, co měl loni — a ta věc, které jsem se kdysi naučila říkat limerence, se na vteřinu vrátila. Napětí v podbřišku, ten dávný stav, kdy jsem u něj vážila každé slovo. Vteřinu. Pak to bylo pryč a přede mnou seděl člověk, se kterým piju kávu.
+„Já? Čím?"
 
-„Saša," řekl potom. „Jak jdeš."
+„Řeks jednu větu mezi košem a internetem."
 
-„Dobře. Jinak než dřív."
+Díval se na mě a čekal pointu. Žádná nepřišla.
 
-„Jinak jak?"
+„Tak to jsem rád," řekl nejistě. „A ty mně s tímhle." Poklepal na telefon. „Takže jsme si kvit."
 
-„Klidnějc."
+„To nejsme," řekla jsem. „Ale to nevadí."
 
-Přikývl. Chvíli si mě prohlížel, jako by srovnával dvě verze téhož výkazu.
-
-„Jde to cítit," řekl. „Dřív jsi měla klid jako disciplínu. Teď to vypadá jako stav."
-
-„Jo," řekla jsem. „To je přesný rozdíl."
-
-„A Martin? Ten je do toho klidu započítanej?"
-
-„Jo. Ale jinak, než bys čekal."
-
-„Já nečekám nic," řekl. „Já se jenom ptám."
-
-„To je na tobě to nejlepší, Adame. Že se opravdu jenom ptáš." Napila jsem se studené kávy. „Loni jsem si myslela, žes byl kvůli něčemu důležitej. A byl. Ale nebyls to ty. Bylo to to, k čemu jsi mě dostal."
-
-Zvedl obočí. „To zní, jako bych byl dveře."
-
-„Něco jako dveře. Dobrý dveře."
-
-Chvíli o tom přemýšlel. Pak se pobaveně usmál. „To beru. Dveře jsou užitečný. Pustí tě dál a pak si dělaj svý."
-
-Vstal, zaplatil — jako vždycky; přestala jsem to namítat už loni. U dveří se otočil.
-
-„Budeš se ozvat?"
-
-„Jo. Nebo ty mně."
-
-„Jo."
-
-Ještě chvíli stál s rukou na klice, jako by chtěl něco dodat. Nedodal — Adam nikdy neříkal věci kvůli symetrii; když neměl co říct, mlčel. Zvedl ruku a odešel.
-
-Dívala jsem se za ním oknem, jak přechází ulici, ruce v kapsách, culík číšníka se mihl u pultu, pára z konvice někde vzadu. Adam došel k druhému chodníku, počkal na zelenou, i když nic nejelo, a zmizel za rohem. Nebylo v tom nic. Žádný stesk, žádná úleva. Dopila jsem kávu a chvíli ještě seděla u okna sama, protože se mi nikam nechtělo, a to bylo taky nové.
+Zaplatil za oba a nedal si to vymluvit. Venku mi podal ruku, rozmyslel si to a objal mě, krátce a neohrabaně, bradou mi narazil do ucha. Šel k metru. Na přechodu čekal na zelenou, i když nic nejelo.
 
 ---
 
-Holešovice v zimě jsou šedé a tišší. Přístav zamrzne do ledového klidu, tramvaj za sebou vydechuje páru, továrny svítí žlutě do šedého rána. Město, které pracuje.
+Nela mi to řekla v červenci po telefonu a mluvila čtyřicet minut. Loft neprodala. Založila s dvěma lidmi ze studia spolek, kterému ho pronajímá za korunu, a spolek ho půjčuje. Na týden, na měsíc. Lidem, co potřebují někde chvíli být a jinam se nevejdou. Jmenuje se to Irena, protože nic lepšího je nenapadlo. Na starosti to má Bára, ta třiadvacetiletá s kartáčkem, která se mezitím přestala bát chodit ven.
 
----
+„Není to pro tebe," řekla tehdy Nela. „Chápeš. Ty už jsi tam svoje měla."
 
-V únoru, druhý rok, v neděli ráno, jsme s Martinem stáli v kuchyni a nedělali skoro nic. Mlel kávu ručním mlýnkem, co koupil na podzim, protože prý elektrický „zabíjí to nejlepší". Kočka seděla na okně a sledovala holuby jako výkaz, který nesedí.
+„Chápu."
 
-„Kolik?" zeptal se a myslel lžičky cukru.
+„Ale jednou se tam ještě stav. Řeknu Báře."
 
-„Žádnou. S mlíkem."
+Zazvonila jsem ve čtvrt na jednu. Na zvoncích už nebylo *Pokorná*. Byl tam proužek malířské pásky a na něm propiskou IRENA.
 
-„Já vím. Ptám se devět let ze slušnosti."
+„Jo?" ozvalo se z mřížky.
 
-Nalil vodu, počkal, dolil zbytek; kuchyní se rozešla čerstvá káva. Postavil hrnek přede mě tak, aby ucho směřovalo k mojí ruce.
+„Dobrý den. Saša. Nela říkala…"
 
-„Co dneska," řekl.
+„Jo jo. Pojďte."
 
-„Nic. Chtěla bych nic."
+Čtyři patra. V trojce hrálo rádio. Nahoře stála ve dveřích malá holka v teplákách, s mokrými vlasy a s hrnkem.
 
-„Dobrá volba." Sedl si naproti. „Já mám ve dvanáct squash s Pavlem. Jinak nic."
+„Já zrovna jdu pro rohlíky," řekla. „Tak tu buďte, jak dlouho chcete. Jen pak zabouchněte." Protáhla se kolem mě. Na schodech se otočila. „Vy jste ta s tou postelí, že jo? Dík. Je dobrá. Trochu vrže."
 
-„Vyhraj."
+Seběhla dolů.
 
-„To se neděje." Foukl do kávy. „Pavel je o deset let mladší a nemá kolena z betonu. Já chodím prohrávat. Chodím rád."
+Vešla jsem.
 
-Seděli jsme a pili kávu a venku bylo to nedělní ticho, kdy i aut jezdí míň. Kočka seskočila z okna, obešla nohu stolu a lehla si Martinovi na bosé chodidlo, jak dělá jenom jemu. Obyčejný stůl, obyčejná káva, muž, kterého znám líp než kohokoli a který loni tři noci spal na gauči, než se rozhodl zůstat. To se nesmazalo. Sedělo to u stolu s námi jako třetí hrnek. Ale drželo.
+Bylo tam světlo, to polední, co leží na betonu v pruzích. Jinak bylo všechno o kus vedle. Křeslo stálo u druhé zdi a přes opěradlo měl někdo přehozenou mikinu. Na parapetu tři květináče s něčím, co vypadalo jako rajčata. V rohu u dveří srolovaná karimatka. Na pultu cizí hrnky, rýžovar a papír se jmény a daty, kdo tu kdy bude, do listopadu plný. Malm měl povlečení s liškami.
 
-„Na co myslíš," zeptal se.
+Sklenice od okurek stála na polici. Byly v ní pastelky.
 
-„Na to, že je neděle a nic se nemusí."
+Tomášova fotka visela na svých čtyřech hřebíčcích, pořád nakřivo. Někdo pod ni tužkou na zeď napsal: *→ to je támhleten*.
 
-Přikývl. „To je můj nejoblíbenější druh myšlenky."
+Přešla jsem k oknu. Střechy, jeřáby, řeka. Dole zaskřípala dvanáctka. Stála jsem tam jako loni v dubnu s cigaretou a všimla si, že už neumím stát tak, jak jsem stávala. Opírala jsem se tehdy čelem o sklo. Teď jsem měla ruce v kapsách.
 
----
+Potom jsem došla do rohu.
 
-Holešovice na jaře otevřou nábřeží. Stromy nasadí první křehké zelené vlasy, lidi vylezou v bundách, co by mohly chybět, ale ještě je nesundají — jaro nezačne, dokud je nesundáte. V létě je přístav plný, kavárny plné, výrobny na půl plynu; čtvrť, co se na dva měsíce dělá rekreační a pak se zase vzpamatuje.
+Visel tam. Vlevo, skoro u stropu, růžový od prachu, bez zástrčky. Nikdo ho neustřihl. Někdo na něj pověsil na nitce papírového jeřába, který se pomalu otáčel v průvanu.
 
----
+Stoupla jsem si na špičky a dotkla se ho. Byl chladný a hladký. Na bříšku prstu mi zůstal šedý otisk.
 
-Po Sicílii, koncem léta, jsem napsala Nele.
+„Ahoj," řekla jsem.
 
-*Můžu se zastavit v loftu? Sama.*
+Jeřáb se otočil na druhou stranu.
 
-*Jdi,* přišlo za chvíli. *Klíče máš. Já tam nebudu.*
+Vytáhla jsem z kabelky klíče. Dva, na kroužku, který mi Nela dala loni v dubnu na prahu. Držela jsem je. Nela řekla *nech si je* a myslela to dobře, a kdybych si je nechala, měla bych je v šuplíku a jednou za rok bych je vyndala a podívala se na ně.
 
-Přišla jsem dopoledne. Odemkla jsem a loft byl prázdný a plný světla — toho dopoledního, co jde velkým oknem skoro od podlahy ke stropu a leží na betonu v pruzích. V pruzích visel prach a nehýbal se.
+Položila jsem je na pult vedle toho papíru se jmény. Vzala jsem propisku, co tam ležela, a připsala dolů na okraj: *Klíče navíc. Pro toho, kdo přijde bez nich. S.*
 
-Věci zůstaly. Bílá postel z IKEA u zdi, přehozená dekou. Staré křeslo z Vinohrad. Lampa u okna. Deka na podlaze, srovnaná do obdélníku. Prostor, který jsem nepřevzala, když se nabízel — Nela ho zatím nechává, jak je. Pro lidi. Pro kohokoli, kdo bude jednou potřebovat jinak.
+Chvíli jsem se na to dívala. Bylo to moc. Přeškrtla jsem to *S.*
 
-Stoupla jsem si k oknu, jako jsem tam stávala loni s cigaretou, kterou už nekouřím. Střechy, jeřáby v přístavu, řeka za nimi. Jeřáby stály jako vždycky, nehnuté, jako by čekaly na instrukce, které nepřijdou. Dole zazvonila tramvaj. Okno jsem neotevřela, jen jsem chvíli stála a dívala se, a pak jsem přešla přes betonovou podlahu. Pod podrážkou zaskřípala zrnka na betonu. Kroky se v prázdném loftu rozléhaly jinak než dřív — dřív tu byly deky, těla, hlasy, a zvuk se neměl kam vracet.
+Zabouchla jsem za sebou a zalomcovala klikou, jestli drží. Držela. Šla jsem dolů po schodech, které voněly vápnem a cizím obědem, kolem trojky s rádiem, ven. Na chodníku jsem potkala Báru se sáčkem rohlíků. Kývla mi a já jí.
 
-Došla jsem k rohu.
+Kapsa byla lehčí. Sáhla jsem do ní třikrát, než jsem došla na zastávku.
 
-Kabel byl tam, kde vždycky — vlevo, skoro u stropu, narůžovělá izolace, žádná zástrčka, žádná žárovka. Sáhla jsem na něj. Chladný. Hladký. Na bříšku prstu zůstal prach.
-
-„Ahoj," řekla jsem nahlas.
-
-Ticho.
-
-*Vím.*
-
-Zavřela jsem za sebou. Zamkla. Klíče jsem strčila do kapsy.
-
-Na schodišti bylo chladno a byl tam ten pach starého domu, vápno a dřevo, který si nesu z každé návštěvy až domů. Prošla jsem kolem dveří v patře pod loftem, za nimiž teď bydlel někdo cizí; zevnitř hrálo rádio a vonila káva. Nezastavila jsem se.
-
-Venku bylo pozdní léto, dopoledne, ostré světlo a teplo, co po chladném schodišti padlo na ruce. Dole skřípala tramvaj do zatáčky. Podzim se teprve chystal — listí drželo, mlhy ještě nechodily, přístav byl ještě plný. Sešla jsem po schodech a šla ulicí dolů, k zastávce.
-
----
-
-*Finis.*
+Dvanáctka přijela za čtyři minuty. Sedla jsem si k oknu po směru jízdy.
 
