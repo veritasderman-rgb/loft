@@ -30,31 +30,31 @@ Jenže lidi nejsou položky. Věděla jsem to a počítala jsem dál.
 
 Vítkovi jsem zavolala. Tohle se nepíše.
 
-„Mám otázku. Nestandardní."
+„Mám otázku. Nestandardní.“
 
-„Povídej."
+„Povídej.“
 
-„Spím ještě s jedním člověkem. Tomáš, fotograf, jednatřicet. A chtěla bych vědět, jestli bys byl ochotnej sejít se s náma oběma. V loftu. Najednou."
+„Spím ještě s jedním člověkem. Tomáš, fotograf, jednatřicet. A chtěla bych vědět, jestli bys byl ochotnej sejít se s náma oběma. V loftu. Najednou.“
 
 Ticho. Slyšela jsem za ním kuchyň, digestoř a někoho, kdo volal čísla stolů.
 
-„Dej mi den."
+„Dej mi den.“
 
 Druhý den zavolal sám, v sedm ráno, cestou z tržnice.
 
-„Jestli do toho půjdem, tak pomalu. Hodně gelu. Gumy, a měnit je mezi vším, nechci si nic odnýst a ty taky ne. A když kdokoli z nás tří řekne stop, je stop. Nikdo se neptá proč a nikdo se neurazí. Bereš?"
+„Jestli do toho půjdem, tak pomalu. Hodně gelu. Gumy, a měnit je mezi vším, nechci si nic odnýst a ty taky ne. A když kdokoli z nás tří řekne stop, je stop. Nikdo se neptá proč a nikdo se neurazí. Bereš?“
 
-„Beru."
+„Beru.“
 
-„On to ví?"
+„On to ví?“
 
-„Ještě ne. Volám napřed tobě."
+„Ještě ne. Volám napřed tobě.“
 
-„Tak mu zavolej. A Sašo." Slyšela jsem, jak pokládá bednu. „Jestli to chceš proto, že si mezi náma neumíš vybrat, tak to nedělej. Tohle není místo rozhodnutí. To se dělá, když člověk chce přesně tohle a nic jinýho."
+„Tak mu zavolej. A Sašo.“ Slyšela jsem, jak pokládá bednu. „Jestli to chceš proto, že si mezi náma neumíš vybrat, tak to nedělej. Tohle není místo rozhodnutí. To se dělá, když člověk chce přesně tohle a nic jinýho.“
 
 Chvíli jsem mlčela, protože se trefil do věci, kterou jsem si nepřiznala. Zkusila jsem si ji přiznat teď, rychle, s telefonem u ucha.
 
-„Chci přesně tohle."
+„Chci přesně tohle.“
 
 Tomášovi jsem napsala. Nevěděla jsem, jak mu to říct nahlas. *Spím ještě s jedním mužem. Vítek, kuchař, čtyřicet. Chtěla bych vás oba. V loftu, najednou. Ví o tom a souhlasí.*
 
@@ -70,19 +70,19 @@ A za půl minuty ještě: *Pro tebe cokoli.*
 
 Tomáš přišel první. V papírovém sáčku měl tři červená jablka a položil je na pult.
 
-„Po víně bys byla napůl pryč," řekl. „Po jablku jsi tady."
+„Po víně bys byla napůl pryč,“ řekl. „Po jablku jsi tady.“
 
 Vítek dorazil o deset minut později a zazvonil, i když bylo odemčeno. Stáli jsme v loftu tři. Dva muži, co se nikdy neviděli, a mezi nimi já v šatech, které jsem si oblékla proto, že se dají sundat jedním pohybem.
 
 Podali si ruce. Vítek vzal ze sáčku jablko, otřel ho o tričko a kousl.
 
-„Dobrý. Odkud?"
+„Dobrý. Odkud?“
 
-„Z trhu na Jiřáku. Ta paní s dodávkou."
+„Z trhu na Jiřáku. Ta paní s dodávkou.“
 
-„Tu znám. Bere od ní půlka Letný."
+„Tu znám. Bere od ní půlka Letný.“
 
-A tím to nějak povolilo. Sedli jsme si na deku. Nalila jsem každému prst vína do hrnku, víc ne. Tomáš postavil batoh ke dveřím, zipem ke zdi, a řekl spíš mně, ale tak, aby to slyšel i Vítek: „Foťák zůstal doma."
+A tím to nějak povolilo. Sedli jsme si na deku. Nalila jsem každému prst vína do hrnku, víc ne. Tomáš postavil batoh ke dveřím, zipem ke zdi, a řekl spíš mně, ale tak, aby to slyšel i Vítek: „Foťák zůstal doma.“
 
 Potom se oba podívali na mě. Bylo to moje a čekali, až řeknu kdy.
 
@@ -102,31 +102,31 @@ Leželi jsme na dece, zpocení a zamotaní do sebe. Vítek mi podal jablko. Bylo
 
 Tomáš vstal první a oblékal se zády k nám. Vítek ležel a díval se do stropu.
 
-„Musím ti něco říct," řekl Tomáš.
+„Musím ti něco říct,“ řekl Tomáš.
 
 Stál u pultu a díval se na sáček. Zbylo v něm jedno jablko.
 
-„Já jsem se do tebe zamiloval." Řekl to rovně, jako když se hlásí závada. „Vím, že o tomhle dohoda nebyla. Nic po tobě nechci. Jen jsem to nemoh neříct, protože by to tu pak leželo a bylo by to horší."
+„Já jsem se do tebe zamiloval.“ Řekl to rovně, jako když se hlásí závada. „Vím, že o tomhle dohoda nebyla. Nic po tobě nechci. Jen jsem to nemoh neříct, protože by to tu pak leželo a bylo by to horší.“
 
 Vítek se nepohnul. Jen zavřel oči. Poznala jsem na něm, že to věděl dřív než já.
 
-„Tomáši…"
+„Tomáši…“
 
-„Ne, počkej. Nic neříkej. Fakt." Usmál se a nevyšlo mu to. „Potřebuju pár tejdnů. Aby si to sedlo. Pak se ozvu."
+„Ne, počkej. Nic neříkej. Fakt.“ Usmál se a nevyšlo mu to. „Potřebuju pár tejdnů. Aby si to sedlo. Pak se ozvu.“
 
 Ulevilo se mi, že nemusím odpovídat. Hned za tou úlevou přišel stud. Tři týdny jsem si od něj brala po hrstech a teď jsem pro něj neměla jedinou větu. Vyjednala jsem pravidla. Stop, kondomy, gel. Na tohle pravidlo nebylo. Chtěla jsem sečíst položky z různých kategorií a jedna z nich byla živá.
 
-„A potom?" zeptala jsem se.
+„A potom?“ zeptala jsem se.
 
-„Potom se uvidí." Zvedl batoh. U dveří se otočil. „Fotím chvíle, ne lidi. To jsem ti říkal, viď." Zavrtěl hlavou. „Tak to vidíš."
+„Potom se uvidí.“ Zvedl batoh. U dveří se otočil. „Fotím chvíle, ne lidi. To jsem ti říkal, viď.“ Zavrtěl hlavou. „Tak to vidíš.“
 
 Dveře za sebou zavřel potichu.
 
-Vítek ještě chvíli ležel. „Je to dobrý?" zeptal se stropu.
+Vítek ještě chvíli ležel. „Je to dobrý?“ zeptal se stropu.
 
-„Nevím."
+„Nevím.“
 
-„Já taky ne." Otočil se ke mně. „Mně se to líbilo. Vážně. A jemu se nedivím." Vstal, beze spěchu se oblékl, dal mi pusu na spánek. „Vyspi se."
+„Já taky ne.“ Otočil se ke mně. „Mně se to líbilo. Vážně. A jemu se nedivím.“ Vstal, beze spěchu se oblékl, dal mi pusu na spánek. „Vyspi se.“
 
 Odešel celý. Tomáš ne.
 
@@ -134,6 +134,6 @@ Zůstala jsem na dece. Mezi nohama mě hřáli oba a v hrudi mě něco táhlo do
 
 ---
 
-Ráno přišla od Tomáše zpráva. Žádný text, jen fotka. Jedna z těch prvních: kabel v rohu, za ním okno a ráno.
+V pondělí ráno přišla od Tomáše zpráva. Žádný text, jen fotka. Jedna z těch prvních: kabel v rohu, za ním okno a ráno.
 
-Zavřela jsem se v práci na záchodě a brečela pět minut podle hodinek. Potom jsem si opláchla obličej a šla na poradu ve dvě. Někdo v té zasedačce ten den mluvil o nákladech a já si v duchu zapisovala vlastní: tentokrát zaplatil někdo jiný než já.
+Zavřela jsem se v práci na záchodě a brečela pět minut podle hodinek. Potom jsem si opláchla obličej a šla na poradu. Někdo v té zasedačce ten den mluvil o nákladech a já si v duchu zapisovala vlastní: tentokrát zaplatil někdo jiný než já.

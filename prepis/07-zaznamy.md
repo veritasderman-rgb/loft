@@ -14,23 +14,23 @@ Chtít je práce. Nikdo mi neřekl, kolik hodin denně to zabere.
 
 V pondělí jsem byla s Nelou na pho na Vinohradech. Ona s tofu, já s krevetami. Mluvily jsme o všem možném, dokud jsem to neřekla sama.
 
-„Tomáš se neozval."
+„Tomáš se neozval.“
 
-Nela lovila hůlkami houbu. „Víš, čeho se bojíš? Ne jeho. Toho, co k němu máš."
+Nela lovila hůlkami houbu. „Víš, čeho se bojíš? Ne jeho. Toho, co k němu máš.“
 
-„To zní moc chytře, aby to byla pravda."
+„To zní moc chytře, aby to byla pravda.“
 
-„Nebo je to pravda, a proto to zní chytře." Vzdala houbu a vzala lžíci. „Tak co k němu máš?"
+„Nebo je to pravda, a proto to zní chytře.“ Vzdala houbu a vzala lžíci. „Tak co k němu máš?“
 
-Přemýšlela jsem poctivě. „Je mi, jako bych o něj přišla. A on přitom ještě nikam neodešel."
+Přemýšlela jsem poctivě. „Je mi, jako bych o něj přišla. A on přitom ještě nikam neodešel.“
 
-„Truchlíš dopředu." Dívala se na mě přes páru z misky. „Saško, tohle děláš, co tě znám. Ostatním teprv začíná docházet, že je něco trochu blbě, a ty už máš po pohřbu. Odžiješ si to předem, aby tě to nepřekvapilo. A pak to přijde doopravdy a máš to podruhý."
+„Truchlíš dopředu.“ Dívala se na mě přes páru z misky. „Saško, tohle děláš, co tě znám. Ostatním teprv začíná docházet, že je něco trochu blbě, a ty už máš po pohřbu. Odžiješ si to předem, aby tě to nepřekvapilo. A pak to přijde doopravdy a máš to podruhý.“
 
-Neměla jsem co namítnout. A vedle Tomáše mi v tu chvíli naskočilo ještě jedno jméno, kvůli kterému jsem truchlila dopředu. Zaklapla jsem to. Oplakávat vlastní manželství nad polívkou bylo nad moje síly.
+Neměla jsem co namítnout. A vedle Tomáše mi v tu chvíli naskočilo ještě jedno jméno, kvůli kterému jsem truchlila dopředu. Zaklapla jsem to. Oplakávat vlastní manželství nad polévkou bylo nad moje síly.
 
-„Je to špatně?"
+„Je to špatně?“
 
-„Co já vím. Aspoň nikdy nejsi zaskočená." Usrkla vývar. „Jen ti mezitím utíká to, co se děje teď. Třeba že ti stydne oběd."
+„Co já vím. Aspoň nikdy nejsi zaskočená.“ Usrkla vývar. „Jen ti mezitím utíká to, co se děje teď. Třeba že ti stydne oběd.“
 
 ---
 
@@ -46,7 +46,7 @@ Přeškrtla jsem to. Přečetla jsem si to přeškrtnuté a napsala to znovu, pr
 
 *Co nechci. Aby to skončilo jen proto, že se bojím.*
 
-*Co nevím. Jestli je to fér k Martinovi. (Není. Vím to. Píšu „nevím", protože se to líp čte.)*
+*Co nevím. Jestli je to fér k Martinovi. (Není. Vím to. Píšu „nevím“, protože se to líp čte.)*
 
 A pod to, menším písmem, jako když člověk sahá na plotnu, jestli ještě pálí:
 
@@ -60,29 +60,29 @@ V devět jsem zavolala mamince do České Lípy.
 
 Maminka mi vždycky udělá dobře a nevím čím. Mluví o malých věcech a ty mě drží na hladině, když ty velké přestanou dávat smysl. Sousedka Božena má nového kocoura. Okurky letos jedna radost, rajčata nic moc. Táta potřebuje s koleny k doktorovi a nejde, protože doktoři prý chtějí každého hned řezat. Říkala jsem jo, jo, to je hrozný, a seděla u toho na dece, na které jsem za poslední dva měsíce spala se dvěma chlapy.
 
-„A co Martin?"
+„A co Martin?“
 
-„Dobrý. Byl s klukama z práce ve Vídni."
+„Dobrý. Byl s klukama z práce ve Vídni.“
 
-„A ty?"
+„A ty?“
 
-„Taky dobrý."
+„Taky dobrý.“
 
-„Ty říkáš vždycky dobrý."
+„Ty říkáš vždycky dobrý.“
 
-„Protože většinou je."
+„Protože většinou je.“
 
-Chvíli bylo slyšet jen televizi, co jim běží v kuchyni. „Saško." Řekla to tím hlasem z dětství, kdy moje jméno byla celá věta. „Ty mi od jara zníš jinak."
+Chvíli bylo slyšet jen televizi, co jim běží v kuchyni. „Saško.“ Řekla to tím hlasem z dětství, kdy moje jméno byla celá věta. „Ty mi od jara zníš jinak.“
 
-Ztuhla jsem. „Jak jinak?"
+Ztuhla jsem. „Jak jinak?“
 
-„Tak nějak plnějc." Hledala to. „Když jsi byla malá a něco jsi přede mnou schovávala, mluvilas zrovna takhle. Jako bys měla v puse bonbon a nechtěla, aby se to poznalo."
+„Tak nějak plnějc.“ Hledala to. „Když jsi byla malá a něco jsi přede mnou schovávala, mluvilas zrovna takhle. Jako bys měla v puse bonbon a nechtěla, aby se to poznalo.“
 
-Zavřela jsem oči. Dvě stě kilometrů daleko, mezi kocourem a okurkami, mě přečetla líp než můj vlastní muž za devět let. Nevěděla co. Věděla, že něco.
+Zavřela jsem oči. Sto kilometrů daleko, mezi kocourem a okurkami, mě přečetla líp než můj vlastní muž za devět let. Nevěděla co. Věděla, že něco.
 
-„Možná," řekla jsem. „Ale je to dobrej bonbon, mami."
+„Možná,“ řekla jsem. „Ale je to dobrej bonbon, mami.“
 
-„No, hlavně ať se jím nezadusíš," řekla a začala o tom, že jim obec bude kopat chodník.
+„No, hlavně ať se jím nezadusíš,“ řekla a začala o tom, že jim obec bude kopat chodník.
 
 ---
 
@@ -90,25 +90,25 @@ Zavřela jsem oči. Dvě stě kilometrů daleko, mezi kocourem a okurkami, mě p
 
 *Jo.*
 
-Přinesl fotky v deskách, zvětšené na barytu, černobílé. Deset snímků loftu a dva, na kterých jsem já: záda u okna, ruka na parapetu. Sedli jsme si na zem a desky leželi mezi námi. Nedotkli jsme se. Bolely mě z toho dlaně.
+Přinesl fotky v deskách, zvětšené na barytu, černobílé. Deset snímků loftu a dva, na kterých jsem já: záda u okna, ruka na parapetu. Sedli jsme si na zem a desky ležely mezi námi. Nedotkli jsme se. Bolely mě z toho dlaně.
 
-„Jak se máš?" zeptal se.
+„Jak se máš?“ zeptal se.
 
-„Dobře. Ty?"
+„Dobře. Ty?“
 
-„Jde to." Rovnal rohy fotek, aby lícovaly. „To, co jsem tehdy řek, platí. Neberu to zpátky. A pořád nic nechci. Jen abys věděla, že to nebylo z toho večera. Že to nebylo tím, co jsme dělali."
+„Jde to.“ Rovnal rohy fotek, aby lícovaly. „To, co jsem tehdy řek, platí. Neberu to zpátky. A pořád nic nechci. Jen abys věděla, že to nebylo z toho večera. Že to nebylo tím, co jsme dělali.“
 
-„Já vím." A potom, protože si zasloužil víc než dvě slova: „Nevím, co s tím. Možná k tobě mám míň, než by sis zasloužil. Možná víc, než si troufnu. Obojí je ode mě sobecký. Stydím se, že ti neumím říct nic lepšího."
+„Já vím.“ A potom, protože si zasloužil víc než dvě slova: „Nevím, co s tím. Možná k tobě mám míň, než by sis zasloužil. Možná víc, než si troufnu. Obojí je ode mě sobecký. Stydím se, že ti neumím říct nic lepšího.“
 
-„Stačí mi to," řekl.
+„Stačí mi to,“ řekl.
 
 Nemělo mu to stačit. Věděli jsme to oba.
 
 Vzala jsem do ruky snímek s kabelem. Tmavá čára na světlé zdi, kus od středu.
 
-„Tady ho máš."
+„Tady ho máš.“
 
-„Jo." Naklonil se. „Visí blbě a drží to. Začínám mít pocit, že fotím pořád to samý. Jen jsem do teďka nevěděl co."
+„Jo.“ Naklonil se. „Visí blbě a drží to. Začínám mít pocit, že fotím pořád to samý. Jen jsem do teďka nevěděl co.“
 
 Odešel brzo. Desky nechal ležet na zemi.
 

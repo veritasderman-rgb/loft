@@ -383,17 +383,17 @@ Platí pro `prepis/` a `_finalni.md`; přebíjí vše výše.
 - **Tomášova fotka kabelu:** od června roku 1 přibitá čtyřmi hřebíčky mezi
   oknem a rohem. Sklenice od okurek: popelník, později pastelky.
 - **Časová osa roku 1:** duben Pokřtiny, teambuilding; květen Tomáš, Adam,
-  Vítek, trojka; červen ticho, Terka, konec června Druhá strana; červenec
-  Přiznání, Gauč, Nela+Vítek spolu; srpen Salon; září Lenka, Karla; říjen
+  Vítek, trojka; červen ticho; červenec Terka, Druhá strana, konec července
+  Přiznání; srpen Gauč, Salon, Nela+Vítek spolu; září Lenka, Karla; říjen
   Simona, sestěhování Nely a Vítka (Tusarova), konec října focení; listopad
   Střecha, Vítek do Berlína, Trhlina; prosinec Průsak, Matka, Noc doma.
   **Rok 2:** leden ztracený projekt, „dneska ne"; únor workshop; březen
   nabídka loftu, Tomášova výstava; červen Sicílie; červenec výpověď, spolek;
   září kóda, desáté výročí.
-- **Martin:** v červenci roku 1 zarezervoval byt na Palmovce (5 000 Kč) a
+- **Martin:** koncem července roku 1 zarezervoval byt na Palmovce (5 000 Kč) a
   pátý den to zrušil; Saša se to dozví až na workshopu. Poslouchá Root.
   Futsal a squash s Pavlem.
-- **Osmička:** vznikla v červenci „z ničeho", aby nemusel přestat (kap. 24).
+- **Osmička:** vznikla v srpnu „z ničeho", aby nemusel přestat (kap. 24).
 - **Práce:** David žádal posun bonusů 400 tis. do ledna, Saša odmítla;
   v lednu projekt dostal Libor Žák. Hana to nebyla. Saša v červenci roku 2
   podala výpověď, od října jinde.
@@ -405,3 +405,6 @@ Platí pro `prepis/` a `_finalni.md`; přebíjí vše výše.
 - **Vypuštěno:** Radek z Vídně, číslo 386, sen o zástrčce, Petřina nabídka
   z jiné firmy, žena z metra.
 - **Otevřené:** děti (kap. 24), matka a „ubrousek", David.
+- **Korektura po kontrole konzistence:** svatba v šestadvaceti (ne v 25); Saša je
+  ve firmě 8 let; domov je za Letnou; o Davidovi řekne Saša Martinovi až
+  v prosinci (kap. 18); cena loftu se neuvádí.

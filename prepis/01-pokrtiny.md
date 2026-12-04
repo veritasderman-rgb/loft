@@ -22,17 +22,17 @@ Loft nebyl můj.
 
 Musím to říct hned, protože tehdy jsem to říkala obráceně.
 
-Patřil Nele. Zdědila ho po tetě Ireně, scénografce, kterou jsem nikdy nepoznala a která podle Nely „bydlela ve třech bytech a v žádným" a měla ráda lidi způsobem, co se nevejde do oddacího listu. Irena umřela loni na podzim a nechala Nele jednu velkou místnost ve čtvrtém patře bývalé tiskárny v Holešovicích. Nela nevěděla, co s ní. Prodat ji nechtěla, bydlet v ní taky ne. Tak ji nechala být a půjčovala mi klíče, kdykoli jsem si řekla.
+Patřil Nele. Zdědila ho po tetě Ireně, scénografce, kterou jsem nikdy nepoznala a která podle Nely „bydlela ve třech bytech a v žádným“ a měla ráda lidi způsobem, co se nevejde do oddacího listu. Irena umřela loni na podzim a nechala Nele jednu velkou místnost ve čtvrtém patře bývalé tiskárny v Holešovicích. Nela nevěděla, co s ní. Prodat ji nechtěla, bydlet v ní taky ne. Tak ji nechala být a půjčovala mi klíče, kdykoli jsem si řekla.
 
-Začala jsem tam chodit. Nejdřív jednou za čtrnáct dní, pak každý týden. Pak jsem si tam začala nosit věci: staré křeslo z bazaru na Vinohradech, lampu z výprodeje, deku na podlahu pro případ, že bych si chtěla lehnout. Chtěla jsem si lehnout pořád. Začátkem dubna mi Nela na prahu, s lahví v ruce, podala vlastní svazek. „Máš klíče, choď si, kdy chceš. Stejně tam nikdo není."
+Začala jsem tam chodit. Nejdřív jednou za čtrnáct dní, pak každý týden. Pak jsem si tam začala nosit věci: staré křeslo z bazaru na Vinohradech, lampu z výprodeje, deku na podlahu pro případ, že bych si chtěla lehnout. Chtěla jsem si lehnout pořád. Začátkem dubna mi Nela na prahu, s lahví v ruce, podala vlastní svazek. „Máš klíče, choď si, kdy chceš. Stejně tam nikdo není.“
 
 A potom jsem si usmyslela, že tam potřebuju postel, a místo Nele jsem to řekla Martinovi.
 
 Martinovi jsem řekla, že jsem koupila prostor v Holešovicích.
 
-„Jako investici?" zeptal se.
+„Jako investici?“ zeptal se.
 
-„Jako investici."
+„Jako investici.“
 
 Záleží, jak to počítáte. Investice je něco, od čeho čekáte výnos, a já od loftu výnos čekala. Jen ne takový, jaký by Martin uměl zaúčtovat. Dala jsem mu slovo, kterému rozumí, a on ho vzal, protože Martin bere slova, kterým rozumí, a po těch ostatních se neptá.
 
@@ -52,15 +52,15 @@ Kdybych ho dostala do inventury, odepsala bych ho jedním řádkem. Majetek bez 
 
 Martin dotáhl poslední šroub, vstal a otřel si ruce o džíny.
 
-„Hotovo." Obešel postel, zalomcoval rohem, vyzkoušel šuplík, jestli dojede. Dojel. „Vypadá dobře, ne?"
+„Hotovo.“ Obešel postel, zalomcoval rohem, vyzkoušel šuplík, jestli dojede. Dojel. „Vypadá dobře, ne?“
 
 Podívala jsem se. Bílá, symetrická, správná. V obchodě mi připadala jako slib, ten hloupý, který si člověk dává, když nakupuje do nového místa: tady to bude jiné, tady budu jiná. Teď to byla postel z IKEA.
 
-„Jo. Vypadá dobře."
+„Jo. Vypadá dobře.“
 
-„Máš hlad? Můžem si něco objednat."
+„Máš hlad? Můžem si něco objednat.“
 
-„Ne." Chtěla jsem říct, že bych radši zjistila, jestli to místo udělá, co od něj čekám, ale to se vysvětluje špatně a Martinovi obzvlášť. „Vyzkoušíme ji?"
+„Ne.“ Chtěla jsem říct, že bych radši zjistila, jestli to místo udělá, co od něj čekám, ale to se vysvětluje špatně a Martinovi obzvlášť. „Vyzkoušíme ji?“
 
 Tomu obratu jsem nikdy nerozuměla. Vyzkoušet postel, jako by šlo o nosnost. Řekla jsem to stejně, protože jsem doufala, že nová postel v novém prostoru udělá z dvou lidí jejich novější verzi.
 
@@ -74,19 +74,19 @@ Končil kvartál a v mém výkazu neseděla jedna položka. Čtyřicet tisíc. V
 
 Martin zrychlil, vydechl mi do vlasů, zůstal ležet.
 
-„Bylo to dobrý," řekl po chvíli.
+„Bylo to dobrý,“ řekl po chvíli.
 
-„Jo. Bylo."
+„Jo. Bylo.“
 
 Nelhala jsem. Bylo to to, co vždycky: v pořádku, čisté, hotové. Devět let odpovídám, že to bylo dobré, a devět let je to pravda zaokrouhlená nahoru.
 
 Vstal, šel si umýt ruce, vždycky si jde umýt ruce. Vrátil se v boxerkách, lehl si vedle mě a vzal telefon.
 
-„Jak se jmenuje wifina?"
+„Jak se jmenuje wifina?“
 
-„LOFT_01. Heslo loft2024."
+„LOFT_01. Heslo loft2024.“
 
-„Jo." Naťukal to. Za čtyři minuty dýchal pravidelně.
+„Jo.“ Naťukal to. Za čtyři minuty dýchal pravidelně.
 
 ---
 
@@ -98,7 +98,7 @@ Opřela jsem dlaň o sklo. Venku bylo jaro, ale okno si ještě pamatovalo zimu.
 
 Stála jsem nahá v cizím bytě, kde spal můj muž na posteli, kterou postavil v dobré víře, a věděla jsem o tom všem víc než on. Nebylo mi z toho silněji. Bylo mi jako účetní, která našla chybu v cizí knize a neví, komu ji nahlásit.
 
-Martina jsem si vzala v pětadvaceti. Nepřišlo mi to tehdy jako rozhodnutí, spíš jako součet. Slušný, spolehlivý, bude doma. Prošlo to bez jediné výhrady. Jenže audit nezkoumá, jestli jste šťastní. Zkoumá, jestli sedí čísla, a naše seděla devět let na korunu.
+Martina jsem si vzala v šestadvaceti. Nepřišlo mi to tehdy jako rozhodnutí, spíš jako součet. Slušný, spolehlivý, bude doma. Prošlo to bez jediné výhrady. Jenže audit nezkoumá, jestli jste šťastní. Zkoumá, jestli sedí čísla, a naše seděla devět let na korunu.
 
 Otočila jsem se. Martin spal na zádech, jednu ruku na břiše. Spí dobře, protože nedělá věci, ze kterých by se nespalo. Vždycky jsem si říkala, že to na něm obdivuju. Ten večer mi to poprvé nepřipadalo jako ctnost, spíš jako úzký rozsah.
 
@@ -108,21 +108,21 @@ Kabel byl ve stínu, kam poslední světlo z okna nedosáhlo.
 
 Ráno uvařil dvě kávy. Tu moji přinesl k oknu: bez cukru, s trochou mléka. Devět let a nikdy to nespletl.
 
-„Jak ses vyspala?"
+„Jak ses vyspala?“
 
-„Dobře."
+„Dobře.“
 
-„Já taky." Mrkl do mailu. „V devět máš poradu, viď."
+„Já taky.“ Mrkl do mailu. „V devět máš poradu, viď.“
 
-„Vím."
+„Vím.“
 
-„Jo. Já mám večer futsal s Pavlem. Budu kolem sedmý."
+„Jo. Já mám večer futsal s Pavlem. Budu kolem sedmý.“
 
 U dveří se zastavil, což nedělá. Díval se na parapet. Místo popelníku jsem tam měla sklenici od okurek a v ní tři vajgly. Díval se na ni o vteřinu déle, než se člověk dívá na věc, která ho nezajímá. Potom se podíval na mě.
 
 Čekala jsem otázku. Ty zase kouříš? Měl na ni právo, byla logická, zeptal by se každý.
 
-„Tak v sedm," řekl a zavřel za sebou.
+„Tak v sedm,“ řekl a zavřel za sebou.
 
 Stála jsem s hrnkem uprostřed místnosti a poprvé mě napadlo, že Martin možná vidí víc, než dává najevo. A že mlčet umíme oba.
 

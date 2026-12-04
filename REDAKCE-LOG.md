@@ -1310,7 +1310,7 @@ právě viděl. K tomu:
 | 9 | Nela nechá Vítkovi ruku na hrudi o chvíli déle; Saša si toho všimne a nic nevyvodí | seed Nela+Vítek |
 | 11 | Martin byl na prohlídce bytu na Palmovce; na „zůstals" odpoví „zatím" | zůstat není zadarmo |
 | 12 | žena v šedých šatech u schodů (= Hana) | seed Průsaku |
-| 13 | Lenka čekala Nelu. Saša je vykázána na schody (rozloučení bez diváka, bez sexu). Od Vítka se dozví, že je s Nelou od července. Neleně nenapíše. | kauzalita do Trhliny; Saša poprvé není střed; selhání činem |
+| 13 | Lenka čekala Nelu. Saša je vykázána na schody (rozloučení bez diváka, bez sexu). Od Vítka se dozví, že je s Nelou od srpna. Neleně nenapíše. | kauzalita do Trhliny; Saša poprvé není střed; selhání činem |
 | 14 | po scéně se Simonou Martin: „mě takhle nečteš… pořád se jen dívám" | tlak na manželství, motor pro 15 a 16 |
 | 15 | Martin jde na focení „naučit se dívat"; Tomáš ohlásí výstavu; „je hezkej, to jsi mi neřekla" | navazuje na 14; setup 23 |
 | 16 | Lucie má vlastní život (špunty na krku, telefon dceři, „na pusu ne", ráno zvučí); Radek vypuštěn; Saša v autě: „Tak co, chutnal Berlín?"; v loftu stojí čtyři kartony | Lucie není funkce; žárlivost má ošklivý tvar; seed Trhliny |
@@ -1370,5 +1370,23 @@ samostatně; uvádím ta, u kterých si nejsem jistý autorským záměrem:
    místo. Nový konec je důslednější vůči „Neberu ho", ale je to změna gesta.
 4. **Lenka bez sexu** (kap. 13), viz výše.
 5. **Spolek „Irena"** místo loftu ponechaného „zatím, jak je".
-6. **Loft je ve čtvrtém patře bývalé tiskárny bez výtahu** a za 8 milionů:
-   konkretizace, kterou původní text neměl.
+6. **Loft je ve čtvrtém patře bývalé tiskárny bez výtahu:** konkretizace,
+   kterou původní text neměl.
+
+### Korektura po nezávislé kontrole konzistence (2026-12-03)
+
+Kontrolní čtení celku našlo 58 položek; opraveno 50, zbytek ponechán záměrně.
+Hlavní opravy:
+- **Časová osa léta:** červen byl přeplněný. Terka a Druhá strana posunuty do
+  července, Přiznání na konec července, Gauč do srpna, Nela+Vítek „od srpna".
+- **Věk:** svatba v šestadvaceti (při 35 letech a devíti letech manželství).
+- **David:** Martin se o teambuildingu dozví až v prosinci (kap. 18); v přiznání
+  ho Saša vynechala, což teď text říká.
+- **Lenka** Nelu zná („Čekala jsem Nelu").
+- Fyzické nesrovnalosti ve scénách (kap. 16, 18, 20, 23, 25), cesta ze Salonu,
+  vzdálenost do České Lípy, trh v neděli, edice fotografie, nealko před řízením.
+- „Celý rok" tam, kde uplynulo pár měsíců, nahrazeno přesnějším údajem.
+- Uvozovky sjednoceny na „…“; proředěn obrat „déle, než bylo třeba".
+
+Ponecháno: opakované „devět let" (refrén), Brno jako společné „jinde",
+název „Posledně", Jana přechází z vykání na tykání mezi kap. 12 a 18.
